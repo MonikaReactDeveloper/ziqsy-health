@@ -35,8 +35,7 @@ export default function HeroSection() {
               </span>
             </h1>
             <p className="text-xl text-slate-600 mb-8 leading-relaxed">
-              Effortless longevity, vitality management, and wellness optimization. 
-              Take control of your health journey with intelligent insights and personalized recommendations.
+              Time is the biggest barrier to better health. Ziqsy removes that friction with auto-updating plans that seamlessly adapt to your calendar, lifestyle, and biomarkers.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
               <Button 

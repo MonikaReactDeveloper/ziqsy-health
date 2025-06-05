@@ -7,27 +7,27 @@ import { motion } from "framer-motion";
 const blogPosts = [
   {
     id: 1,
-    title: "The Science of Longevity Nutrition",
-    excerpt: "Discover how specific nutrients and eating patterns can significantly impact your healthspan and longevity potential.",
-    category: "Nutrition",
+    title: "Why Your Health Plan Should Adapt to Your Schedule",
+    excerpt: "Traditional health tracking fails because it doesn't fit real life. Learn how dynamic, calendar-integrated plans deliver better results.",
+    category: "Personalization",
     categoryColor: "bg-primary/10 text-primary",
     date: "Dec 15, 2024",
     image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=300"
   },
   {
     id: 2,
-    title: "Stress Management for Optimal Health",
-    excerpt: "Learn evidence-based techniques to manage stress and improve your overall wellbeing through mindful practices.",
-    category: "Wellness",
+    title: "The Future of Biomarker-Based Medicine",
+    excerpt: "How combining traditional wisdom from Ayurveda and TCM with modern genetics creates precision health plans tailored to you.",
+    category: "Science",
     categoryColor: "bg-secondary/10 text-secondary",
     date: "Dec 12, 2024",
     image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=300"
   },
   {
     id: 3,
-    title: "Exercise Strategies for Healthy Aging",
-    excerpt: "Explore the most effective exercise protocols for maintaining strength, mobility, and cognitive function as you age.",
-    category: "Longevity",
+    title: "Beyond Wearables: Visual Health Analysis",
+    excerpt: "Advanced imaging and AI-powered visual analysis reveal health patterns that traditional tracking methods miss entirely.",
+    category: "Technology",
     categoryColor: "bg-accent/10 text-accent",
     date: "Dec 10, 2024",
     image: "https://images.unsplash.com/photo-1559757175-0eb30cd8c063?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=300"
@@ -46,10 +46,10 @@ export default function BlogSection() {
           className="text-center mb-16"
         >
           <h2 className="text-4xl font-bold text-slate-800 mb-4">
-            Health & Longevity Insights
+            Personalized Health Insights
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-            Stay informed with the latest research and trends in health optimization
+            Discover how modern science meets traditional wisdom to create health plans that actually work for your lifestyle
           </p>
         </motion.div>
         

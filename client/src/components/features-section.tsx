@@ -5,20 +5,20 @@ import { motion } from "framer-motion";
 const features = [
   {
     icon: Heart,
-    title: "Vitality Tracking",
-    description: "Real-time monitoring of your energy levels, sleep quality, and overall vitality metrics with AI-powered insights.",
+    title: "Auto-Updating Plans",
+    description: "Dynamic health plans that seamlessly adapt to your calendar, biomarkers, and lifestyle changes without manual tracking.",
     color: "text-primary bg-primary/10"
   },
   {
     icon: Brain,
-    title: "Smart Recommendations",
-    description: "Personalized health recommendations based on your unique biomarkers, lifestyle, and wellness goals.",
+    title: "Multi-Modal Analysis",
+    description: "Combines biomarkers, visual analysis, Ayurveda, TCM, genetics, and pharmacogenomics for personalized insights.",
     color: "text-secondary bg-secondary/10"
   },
   {
     icon: TrendingUp,
-    title: "Longevity Analytics",
-    description: "Advanced analytics to track your aging process and optimize your path to healthy longevity.",
+    title: "Success Probability",
+    description: "Clear probability metrics for achieving your health goals with scheduled tests and evidence-based recommendations.",
     color: "text-accent bg-accent/10"
   }
 ];
@@ -35,10 +35,10 @@ export default function FeaturesSection() {
           className="text-center mb-16"
         >
           <h2 className="text-4xl font-bold text-slate-800 mb-4">
-            Revolutionizing Health Management
+            Health That Fits Your Life
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-            Intelligent technology meets personalized wellness to create your ultimate health companion
+            No more time-consuming health tracking. Ziqsy automatically creates and updates your personalized health plan based on your unique profile and schedule.
           </p>
         </motion.div>
         
