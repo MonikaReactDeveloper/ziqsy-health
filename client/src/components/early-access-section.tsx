@@ -155,9 +155,9 @@ export default function EarlyAccessSection() {
                   <div className="flex items-start space-x-3">
                     <Checkbox
                       id="newsletter"
-                      checked={earlyAccessForm.watch("newsletter")}
+                      checked={earlyAccessForm.watch("newsletter") || false}
                       onCheckedChange={(checked) => 
-                        earlyAccessForm.setValue("newsletter", checked as boolean)
+                        earlyAccessForm.setValue("newsletter", Boolean(checked))
                       }
                     />
                     <Label htmlFor="newsletter" className="text-sm leading-5">

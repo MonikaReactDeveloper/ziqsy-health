@@ -60,8 +60,10 @@ export class MemStorage implements IStorage {
   async createEarlyAccessSignup(insertSignup: InsertEarlyAccessSignup): Promise<EarlyAccessSignup> {
     const id = this.currentSignupId++;
     const signup: EarlyAccessSignup = { 
-      ...insertSignup, 
       id, 
+      email: insertSignup.email,
+      userType: insertSignup.userType,
+      newsletter: insertSignup.newsletter ?? false,
       createdAt: new Date() 
     };
     this.earlyAccessSignups.set(id, signup);
@@ -81,8 +83,11 @@ export class MemStorage implements IStorage {
   async createInvestorInterest(insertInterest: InsertInvestorInterest): Promise<InvestorInterest> {
     const id = this.currentInterestId++;
     const interest: InvestorInterest = { 
-      ...insertInterest, 
       id, 
+      name: insertInterest.name,
+      email: insertInterest.email,
+      investmentRange: insertInterest.investmentRange,
+      message: insertInterest.message ?? null,
       createdAt: new Date() 
     };
     this.investorInterests.set(id, interest);
