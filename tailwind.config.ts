@@ -8,7 +8,7 @@ export default {
       fontFamily: {
         'serif-modern': ['Playfair Display', 'serif'],
         'poppins': ['Poppins', 'sans-serif'],
-        'recoleta': ['Recoleta', 'serif'],
+        'crimson': ['Crimson Text', 'serif'],
         'inter': ['Inter', 'sans-serif'],
       },
       borderRadius: {
