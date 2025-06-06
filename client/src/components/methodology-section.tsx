@@ -7,7 +7,7 @@ const methodologies = [
   {
     icon: TestTube,
     title: "Biomarker Analysis",
-    description: "Comprehensive blood work and metabolic testing for precise health insights",
+    description: "Advanced blood and metabolic testing for sharper, smarter health insights",
     badge: "Free & Paid Tests"
   },
   {
