@@ -12,7 +12,7 @@ const blogPosts = [
     category: "Personalization",
     categoryColor: "bg-primary/10 text-primary",
     date: "Dec 15, 2024",
-    image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=300&sat=-20&sepia=20"
+    image: "/calendar-image.jpeg"
   },
   {
     id: 2,
