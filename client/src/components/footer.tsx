@@ -15,15 +15,15 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="col-span-1 md:col-span-2">
             <h3 className="text-3xl font-bold bg-gradient-to-r from-[#d3a38c] to-[#7e5b48] bg-clip-text text-transparent mb-4 flex items-center">
-              <span>Z</span><span className="relative inline-block w-4 h-8">
+              <span>Z</span><span className="relative inline-block w-3 h-6">
                 <svg className="absolute inset-0 w-full h-full" viewBox="0 0 12 24" fill="none">
                   <path d="M3 2C3 2 6 4 9 2C9 2 6 6 3 8C3 8 6 10 9 12C9 12 6 14 3 16C3 16 6 18 9 20C9 20 6 22 3 24" 
-                        stroke="url(#dnaGradientFooter)" strokeWidth="1.5" fill="none"/>
-                  <circle cx="3" cy="4" r="1" fill="url(#dnaGradientFooter)"/>
-                  <circle cx="9" cy="8" r="1" fill="url(#dnaGradientFooter)"/>
-                  <circle cx="3" cy="12" r="1" fill="url(#dnaGradientFooter)"/>
-                  <circle cx="9" cy="16" r="1" fill="url(#dnaGradientFooter)"/>
-                  <circle cx="3" cy="20" r="1" fill="url(#dnaGradientFooter)"/>
+                        stroke="url(#dnaGradientFooter)" strokeWidth="1.2" fill="none"/>
+                  <circle cx="3" cy="4" r="0.8" fill="url(#dnaGradientFooter)"/>
+                  <circle cx="9" cy="8" r="0.8" fill="url(#dnaGradientFooter)"/>
+                  <circle cx="3" cy="12" r="0.8" fill="url(#dnaGradientFooter)"/>
+                  <circle cx="9" cy="16" r="0.8" fill="url(#dnaGradientFooter)"/>
+                  <circle cx="3" cy="20" r="0.8" fill="url(#dnaGradientFooter)"/>
                   <defs>
                     <linearGradient id="dnaGradientFooter" x1="0%" y1="0%" x2="100%" y2="100%">
                       <stop offset="0%" stopColor="#d3a38c"/>
