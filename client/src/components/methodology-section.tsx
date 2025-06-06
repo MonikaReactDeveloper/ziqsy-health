@@ -86,7 +86,7 @@ export default function MethodologySection() {
                         </div>
                         <div className="flex-1">
                           <div className="flex items-center justify-between mb-2">
-                            <h4 className="text-lg font-semibold text-slate-800 font-inter">
+                            <h4 className="text-lg font-semibold text-slate-800">
                               {method.title}
                             </h4>
                             <Badge variant="secondary" className="text-xs">
@@ -112,7 +112,7 @@ export default function MethodologySection() {
             transition={{ duration: 0.8, delay: 0.2 }}
             viewport={{ once: true }}
           >
-            <h3 className="text-2xl font-bold text-slate-800 mb-8 flex items-center font-serif-modern">
+            <h3 className="text-2xl font-bold text-slate-800 mb-8 flex items-center">
               <Clock className="mr-3 h-6 w-6 text-secondary" />
               Effortless Health Management
             </h3>

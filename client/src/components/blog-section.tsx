@@ -45,7 +45,7 @@ export default function BlogSection() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl font-bold text-slate-800 mb-4 font-poppins">
+          <h2 className="text-4xl font-bold text-slate-800 mb-4">
             Personalized Health Insights
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto">
@@ -79,7 +79,7 @@ export default function BlogSection() {
                       {post.date}
                     </span>
                   </div>
-                  <h3 className="text-xl font-semibold text-slate-800 mb-3 font-serif-modern">
+                  <h3 className="text-xl font-semibold text-slate-800 mb-3">
                     {post.title}
                   </h3>
                   <p className="text-slate-600 mb-4">
