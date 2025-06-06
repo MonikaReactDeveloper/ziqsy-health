@@ -18,7 +18,7 @@ const features = [
   {
     icon: TrendingUp,
     title: "Success Probability",
-    description: "Clear probability metrics for achieving your health goals with scheduled tests and evidence-based recommendations.",
+    description: "Clear metrics, smart tests, and real results, making your health goals within reach.",
     color: "text-accent bg-accent/10"
   }
 ];
