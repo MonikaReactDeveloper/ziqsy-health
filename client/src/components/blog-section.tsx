@@ -12,7 +12,7 @@ const blogPosts = [
     category: "Personalization",
     categoryColor: "bg-primary/10 text-primary",
     date: "Dec 15, 2024",
-    image: "/first-image.jpeg"
+    image: "/diary-image.jpg"
   },
   {
     id: 2,
