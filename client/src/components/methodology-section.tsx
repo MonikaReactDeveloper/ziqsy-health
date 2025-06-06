@@ -31,11 +31,11 @@ const methodologies = [
 ];
 
 const benefits = [
-  "No manual tracking or reminder notifications",
-  "Plans automatically update based on your schedule",
-  "Clear probability scores for goal achievement", 
-  "Seamless test scheduling and result integration",
-  "Dynamic lifestyle adaptation without user input"
+  "No manual tracking or reminders",
+  "Auto-updating plans that fit your schedule",
+  "Goal progress shown with clear scores", 
+  "Effortless test booking and results",
+  "Lifestyle plans adapt automatically"
 ];
 
 export default function MethodologySection() {
