@@ -3,51 +3,71 @@
 @tailwind utilities;
 
 :root {
-  --background: 40 36% 96%;
-  --foreground: 24 14% 12%;
-  --muted: 28 23% 85%;
-  --muted-foreground: 25 5% 45%;
+  --background: 40 36% 96%;          /* #f6f3ee – soft beige */
+  --foreground: 24 14% 12%;          /* #2a2a2a – rich text color */
+
+  --muted: 28 23% 85%;               /* #d3c5b2 – light taupe */
+  --muted-foreground: 25 5% 45%;     /* #7a5842 – warm brown text */
+
   --popover: 40 36% 96%;
   --popover-foreground: 24 14% 12%;
+
   --card: 40 36% 96%;
   --card-foreground: 24 14% 12%;
-  --border: 28 20% 88%;
+
+  --border: 28 20% 88%;              /* soft border */
   --input: 28 20% 88%;
-  --primary: 88 30% 53%;
-  --primary-foreground: 0 0% 100%;
-  --secondary: 12 27% 75%;
+
+  --primary: 88 30% 53%;             /* #a6b382 – sage green CTA */
+  --primary-foreground: 0 0% 100%;   /* white text */
+
+  --secondary: 12 27% 75%;           /* #d3a38c – peachy neutral */
   --secondary-foreground: 24 9% 12%;
-  --accent: 36 40% 70%;
+
+  --accent: 36 40% 70%;              /* #c2b09c – tan/beige */
   --accent-foreground: 24 9% 12%;
-  --destructive: 0 70% 50%;
+
+  --destructive: 0 70% 50%;          /* standard red */
   --destructive-foreground: 60 10% 96%;
-  --ring: 24 14% 12%;
+
+  --ring: 24 14% 12%;                /* for focus styles */
   --radius: 0.5rem;
-  --neutral: 210 20% 98%;
+
+  --neutral: 210 20% 98%;            /* #f8fafc – light neutral */
 }
 
 .dark {
-  --background: 220 10% 10%;
-  --foreground: 0 0% 98%;
-  --muted: 220 9% 20%;
+  --background: 220 10% 10%;         /* deep charcoal */
+  --foreground: 0 0% 98%;            /* near-white */
+
+  --muted: 220 9% 20%;               /* dark taupe gray */
   --muted-foreground: 240 4% 70%;
+
   --popover: 220 10% 10%;
   --popover-foreground: 0 0% 98%;
+
   --card: 220 10% 10%;
   --card-foreground: 0 0% 98%;
+
   --border: 220 8% 18%;
   --input: 220 8% 18%;
-  --primary: 88 30% 53%;
+
+  --primary: 88 30% 53%;             /* #a6b382 – keep brand CTA color */
   --primary-foreground: 0 0% 100%;
-  --secondary: 12 27% 75%;
+
+  --secondary: 12 27% 75%;           /* same warm accent */
   --secondary-foreground: 0 0% 10%;
+
   --accent: 36 40% 70%;
   --accent-foreground: 0 0% 10%;
+
   --destructive: 0 65% 45%;
   --destructive-foreground: 0 0% 98%;
+
   --ring: 240 4.9% 83.9%;
   --radius: 0.5rem;
-  --neutral: 220 8% 18%;
+
+  --neutral: 220 8% 18%;             /* dark neutral base */
 }
 
 @layer base {
