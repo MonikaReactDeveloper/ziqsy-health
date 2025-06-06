@@ -3,15 +3,27 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
-    <title>Ziqsy - Your Health Controller | Effortless Longevity & Vitality Management</title>
-    <meta name="description" content="Join the future of health management with Ziqsy. Effortless longevity, vitality tracking, and wellness optimization in one powerful app. Sign up for early access today." />
-    
+    <title> Ziqsy - Your Health Controller | Effortless Longevity & Vitality Management </title>
+    <meta name="description" content="Join the future of health management with Ziqsy. Effortless longevity, vitality tracking, and wellness optimization in one powerful app. Sign up for early access today."/>
+  
     <!-- Open Graph Meta Tags -->
     <meta property="og:title" content="Ziqsy - Your Health Controller" />
     <meta property="og:description" content="Revolutionary health management app for longevity and vitality tracking" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://ziqsy.com" />
     
+    <div class="bg-background text-foreground">
+      <button class="fixed top-6 right-6 z-50 bg-primary text-primary-foreground hover:bg-secondary transition">
+        Book Now
+      </button>
+      <button class="bg-primary text-white px-4 py-2 rounded-md hover:bg-secondary hover:scale-105 transition-all" data-hover="true">
+        Hover Me
+      </button>
+
+      <a href="#" class="underline hover:text-secondary transition" data-hover="true">Hover Link</a>
+
+    </div>
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,5 +34,20 @@
     <script type="module" src="/src/main.tsx"></script>
     <!-- This is a replit script which adds a banner on the top of the page when opened in development mode outside the replit environment -->
     <script type="text/javascript" src="https://replit.com/public/js/replit-dev-banner.js"></script>
+    <script>
+      const hoverables = document.querySelectorAll('[data-hover="true"]');
+      let scrollTimeout;
+
+      window.addEventListener('scroll', () => {
+        hoverables.forEach(el => el.classList.add('force-hover'));
+
+        clearTimeout(scrollTimeout);
+        scrollTimeout = setTimeout(() => {
+          hoverables.forEach(el => el.classList.remove('force-hover'));
+        }, 300);
+      });
+    </script>
+
+
   </body>
 </html>
