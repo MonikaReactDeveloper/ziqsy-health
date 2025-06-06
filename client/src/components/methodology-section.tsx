@@ -53,7 +53,7 @@ export default function MethodologySection() {
             Why Time is No Longer a Barrier
           </h2>
           <p className="text-xl text-slate-600 max-w-4xl mx-auto">
-            Health is deeply personal, but traditional approaches demand too much time. Ziqsy combines multiple scientific methodologies to create effortless, automatically-updating health plans that fit your life.
+            Health is personal, but traditional methods take too long. Ziqsy uses smart science and automation to deliver effortless, evolving health plans that fit your life.
           </p>
         </motion.div>
 
