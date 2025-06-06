@@ -35,7 +35,7 @@ export default function HeroSection() {
               </span>
             </h1>
             <p className="text-xl text-slate-600 mb-8 leading-relaxed">
-              No time for health? Ziqsy syncs with your life—"Dynamic plans that follow your routine, not fight it"
+              No time for health? Ziqsy syncs with your life - "Dynamic plans that follow your routine, not fight it"
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
               <Button 
