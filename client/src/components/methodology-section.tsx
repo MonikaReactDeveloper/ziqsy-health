@@ -129,7 +129,7 @@ export default function MethodologySection() {
                       className="flex items-start space-x-3"
                     >
                       <div className="bg-primary rounded-full w-2 h-2 mt-2 flex-shrink-0"></div>
-                      <p className="text-slate-700 leading-relaxed">
+                      <p className="text-slate-700 leading-relaxed font-inter">
                         {benefit}
                       </p>
                     </motion.div>
@@ -147,7 +147,7 @@ export default function MethodologySection() {
                     <Calendar className="h-5 w-5 text-accent" />
                     <h4 className="font-semibold text-slate-800">Smart Scheduling</h4>
                   </div>
-                  <p className="text-slate-600 text-sm">
+                  <p className="text-slate-600 text-sm font-inter">
                     Ziqsy automatically schedules your tests, tracks results, and updates your health plan without requiring any manual input or time from you.
                   </p>
                 </motion.div>

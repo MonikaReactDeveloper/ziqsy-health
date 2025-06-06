@@ -107,7 +107,7 @@ export default function EarlyAccessSection() {
                   <h3 className="text-3xl font-bold text-slate-800 mb-4 font-serif-modern">
                     Stop Wasting Time on Health Tracking
                   </h3>
-                  <p className="text-slate-600">
+                  <p className="text-slate-600 font-inter">
                     Join early access for personalized health plans that automatically adapt to your life
                   </p>
                 </div>
@@ -198,7 +198,7 @@ export default function EarlyAccessSection() {
                   <h3 className="text-3xl font-bold text-white mb-4 font-serif-modern">
                     Investor Interest
                   </h3>
-                  <p className="text-slate-300">
+                  <p className="text-slate-300 font-inter">
                     Partner with us to revolutionize global health management
                   </p>
                 </div>
