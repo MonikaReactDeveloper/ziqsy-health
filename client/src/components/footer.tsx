@@ -14,9 +14,17 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="col-span-1 md:col-span-2">
-            <h3 className="text-3xl font-bold bg-gradient-to-r from-[#d3a38c] to-[#7e5b48] bg-clip-text text-transparent mb-4">
-              Ziqsy
-            </h3>
+            <div className="flex items-center mb-4">
+              <h3 className="text-3xl font-bold bg-gradient-to-r from-[#d3a38c] to-[#7e5b48] bg-clip-text text-transparent font-serif-modern tracking-wider">
+                Z
+                <span className="inline-flex flex-col text-sm font-medium leading-none mx-1 -mt-1">
+                  <span>D</span>
+                  <span>O</span>
+                  <span>C</span>
+                </span>
+                qsy
+              </h3>
+            </div>
             <p className="text-slate-300 mb-6 max-w-md">
               Empowering individuals to take control of their health journey through intelligent technology and personalized insights.
             </p>

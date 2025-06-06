@@ -48,9 +48,17 @@ export default function Navigation() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <div className="flex items-center">
-            <h1 className="text-2xl font-bold bg-gradient-to-r from-[#d3a38c] to-[#7e5b48] bg-clip-text text-transparent font-serif-modern">
-              Ziqsy
-            </h1>
+            <div className="flex items-center">
+              <h1 className="text-2xl font-bold bg-gradient-to-r from-[#d3a38c] to-[#7e5b48] bg-clip-text text-transparent font-serif-modern tracking-wider">
+                Z
+                <span className="inline-flex flex-col text-xs font-medium leading-none mx-0.5 -mt-1">
+                  <span>D</span>
+                  <span>O</span>
+                  <span>C</span>
+                </span>
+                qsy
+              </h1>
+            </div>
           </div>
           
           {/* Desktop Navigation */}
