@@ -34,7 +34,7 @@ export default function FeaturesSection() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl font-bold text-slate-800 mb-4 font-poppins">
+          <h2 className="text-4xl font-bold text-slate-800 mb-4 font-serif">
             Care that adapts to you
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto font-inter">
