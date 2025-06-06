@@ -22,14 +22,14 @@ export default function Footer() {
                         stroke="url(#dnaGradientFooter)" strokeWidth="1.4" fill="none" strokeLinecap="round"/>
                   <path d="M10 0 Q6 3 2 6 Q6 9 10 12 Q6 15 2 18 Q6 21 10 24" 
                         stroke="url(#dnaGradientFooter)" strokeWidth="1.4" fill="none" strokeLinecap="round"/>
-                  {/* Base pair rungs */}
-                  <line x1="4" y1="3" x2="8" y2="3" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.8"/>
-                  <line x1="6" y1="6" x2="6" y2="6" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.8"/>
-                  <line x1="4" y1="9" x2="8" y2="9" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.8"/>
-                  <line x1="6" y1="12" x2="6" y2="12" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.8"/>
-                  <line x1="4" y1="15" x2="8" y2="15" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.8"/>
-                  <line x1="6" y1="18" x2="6" y2="18" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.8"/>
-                  <line x1="4" y1="21" x2="8" y2="21" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.8"/>
+                  {/* Base pair rungs with slight curves */}
+                  <path d="M4 3 Q6 2.8 8 3" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.8" fill="none"/>
+                  <path d="M6 6 Q6 5.8 6 6" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.8" fill="none"/>
+                  <path d="M4 9 Q6 9.2 8 9" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.8" fill="none"/>
+                  <path d="M6 12 Q6 11.8 6 12" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.8" fill="none"/>
+                  <path d="M4 15 Q6 14.8 8 15" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.8" fill="none"/>
+                  <path d="M6 18 Q6 18.2 6 18" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.8" fill="none"/>
+                  <path d="M4 21 Q6 21.2 8 21" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.8" fill="none"/>
                   {/* Junction points */}
                   <circle cx="4" cy="3" r="0.5" fill="url(#dnaGradientFooter)"/>
                   <circle cx="8" cy="3" r="0.5" fill="url(#dnaGradientFooter)"/>
