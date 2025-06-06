@@ -12,7 +12,7 @@ const features = [
   {
     icon: Brain,
     title: "Multi-Modal Analysis",
-    description: "Combines biomarkers, visual analysis, Ayurveda, TCM, genetics, and pharmacogenomics for personalized insights.",
+    description: "We combine biomarkers, DNA, Ayurveda, and TCM for insights as unique as you.",
     color: "text-secondary bg-secondary/10"
   },
   {
