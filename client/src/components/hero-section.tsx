@@ -29,9 +29,8 @@ export default function HeroSection() {
             className="text-center lg:text-left"
           >
             <h1 className="text-5xl lg:text-7xl font-bold leading-tight mb-6">
-              Your Health{" "}
               <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
-                Controller
+                Guiding Your Wellness Effortlessly
               </span>
             </h1>
             <p className="text-xl text-slate-600 mb-8 leading-relaxed">
