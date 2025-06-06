@@ -148,7 +148,7 @@ export default function MethodologySection() {
                     <h4 className="font-semibold text-slate-800">Smart Scheduling</h4>
                   </div>
                   <p className="text-slate-600 text-sm">
-                    Ziqsy automatically schedules your tests, tracks results, and updates your health plan without requiring any manual input or time from you.
+                    Ziqsy handles test scheduling, tracks results, and updates your health plan with no effort or input needed from you.
                   </p>
                 </motion.div>
               </CardContent>
