@@ -37,7 +37,7 @@ export default function VideoSection() {
           <h2 className="text-4xl font-bold text-slate-800 mb-4 font-poppins">
             See Ziqsy in Action
           </h2>
-          <p className="text-xl text-slate-600 max-w-3xl mx-auto">
+          <p className="text-xl text-slate-600 max-w-3xl mx-auto font-inter">
             Discover how Ziqsy transforms your health management experience
           </p>
         </motion.div>
@@ -80,7 +80,7 @@ export default function VideoSection() {
                     <h3 className="text-lg font-semibold text-slate-800 mb-2">
                       {card.title}
                     </h3>
-                    <p className="text-slate-600">
+                    <p className="text-slate-600 font-inter">
                       {card.description}
                     </p>
                   </CardContent>
