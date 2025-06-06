@@ -101,7 +101,7 @@ export default function BlogSection() {
           viewport={{ once: true }}
           className="text-center mt-12"
         >
-          <Button className="bg-primary text-white px-8 py-3 rounded-xl font-semibold hover:bg-green-600 transition-colors">
+          <Button className="bg-primary text-white px-8 py-3 rounded-xl font-semibold hover:bg-[#7e5b48] transition-colors">
             View All Articles <ArrowRight className="ml-2 h-4 w-4" />
           </Button>
         </motion.div>

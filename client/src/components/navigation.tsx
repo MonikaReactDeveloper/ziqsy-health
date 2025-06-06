@@ -36,7 +36,7 @@ export default function Navigation() {
       </button>
       <Button
         onClick={() => scrollToSection("early-access")}
-        className="bg-primary text-white hover:bg-green-600"
+        className="bg-primary text-white hover:bg-[#7e5b48]"
       >
         Join Beta
       </Button>

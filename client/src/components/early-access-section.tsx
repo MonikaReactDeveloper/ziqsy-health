@@ -168,7 +168,7 @@ export default function EarlyAccessSection() {
                   <Button
                     type="submit"
                     disabled={earlyAccessMutation.isPending}
-                    className="w-full bg-primary text-white hover:bg-green-600 h-12"
+                    className="w-full bg-primary text-white hover:bg-[#7e5b48] h-12"
                   >
                     {earlyAccessMutation.isPending ? (
                       <Loader2 className="mr-2 h-4 w-4 animate-spin" />
