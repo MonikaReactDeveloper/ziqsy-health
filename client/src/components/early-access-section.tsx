@@ -280,7 +280,7 @@ export default function EarlyAccessSection() {
                   <Button
                     type="submit"
                     disabled={investorMutation.isPending}
-                    className="w-full bg-secondary text-white hover:bg-blue-600 h-12"
+                    className="w-full bg-secondary text-white hover:bg-[#7e5b48] h-12"
                   >
                     {investorMutation.isPending ? (
                       <Loader2 className="mr-2 h-4 w-4 animate-spin" />
