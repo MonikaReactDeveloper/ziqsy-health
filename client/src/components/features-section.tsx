@@ -56,7 +56,7 @@ export default function FeaturesSection() {
                   <div className={`w-16 h-16 rounded-xl flex items-center justify-center mb-6 ${feature.color}`}>
                     <feature.icon className="h-8 w-8" />
                   </div>
-                  <h3 className="text-xl font-semibold text-slate-800 mb-4 font-recoleta">
+                  <h3 className="text-xl font-semibold text-slate-800 mb-4 font-serif-modern">
                     {feature.title}
                   </h3>
                   <p className="text-slate-600">

@@ -79,7 +79,7 @@ export default function BlogSection() {
                       {post.date}
                     </span>
                   </div>
-                  <h3 className="text-xl font-semibold text-slate-800 mb-3">
+                  <h3 className="text-xl font-semibold text-slate-800 mb-3 font-serif-modern">
                     {post.title}
                   </h3>
                   <p className="text-slate-600 mb-4">
