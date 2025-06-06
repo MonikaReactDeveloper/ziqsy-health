@@ -21,7 +21,7 @@ const blogPosts = [
     category: "Science",
     categoryColor: "bg-secondary/10 text-secondary",
     date: "Dec 12, 2024",
-    image: "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=300&sat=-30&sepia=30"
+    image: "https://images.unsplash.com/photo-1582719471384-894fbb16e074?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=300"
   },
   {
     id: 3,
@@ -30,7 +30,7 @@ const blogPosts = [
     category: "Technology",
     categoryColor: "bg-accent/10 text-accent",
     date: "Dec 10, 2024",
-    image: "https://images.unsplash.com/photo-1559757175-0eb30cd8c063?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=300&sat=-25&sepia=25"
+    image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=300"
   }
 ];
 
