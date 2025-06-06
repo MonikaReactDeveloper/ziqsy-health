@@ -6,7 +6,7 @@ const features = [
   {
     icon: Heart,
     title: "Auto-Updating Plans",
-    description: "Dynamic health plans that seamlessly adapt to your calendar, biomarkers, and lifestyle changes without manual tracking.",
+    description: "Ziqsy reads your schedule, follows your body, and updates your dynamic plan—so you can just live.",
     color: "text-primary bg-primary/10"
   },
   {
