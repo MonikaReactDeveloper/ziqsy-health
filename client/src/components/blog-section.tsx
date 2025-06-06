@@ -30,7 +30,7 @@ const blogPosts = [
     category: "Technology",
     categoryColor: "bg-accent/10 text-accent",
     date: "Dec 10, 2024",
-    image: "/cookies-image.jpeg"
+    image: "/eye-image.jpg"
   }
 ];
 
