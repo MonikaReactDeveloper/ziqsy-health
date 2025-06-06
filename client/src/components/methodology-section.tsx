@@ -52,7 +52,7 @@ export default function MethodologySection() {
           <h2 className="text-4xl font-bold text-slate-800 mb-4 font-poppins">
             Why Time is No Longer a Barrier
           </h2>
-          <p className="text-xl text-slate-600 max-w-4xl mx-auto">
+          <p className="text-xl text-slate-600 max-w-4xl mx-auto font-inter">
             Health is deeply personal, but traditional approaches demand too much time. Ziqsy combines multiple scientific methodologies to create effortless, automatically-updating health plans that fit your life.
           </p>
         </motion.div>
@@ -93,7 +93,7 @@ export default function MethodologySection() {
                               {method.badge}
                             </Badge>
                           </div>
-                          <p className="text-slate-600">
+                          <p className="text-slate-600 font-inter">
                             {method.description}
                           </p>
                         </div>

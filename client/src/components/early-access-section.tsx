@@ -160,7 +160,7 @@ export default function EarlyAccessSection() {
                         earlyAccessForm.setValue("newsletter", Boolean(checked))
                       }
                     />
-                    <Label htmlFor="newsletter" className="text-sm leading-5">
+                    <Label htmlFor="newsletter" className="text-sm leading-5 font-poppins">
                       I agree to receive updates about Ziqsy and health optimization content
                     </Label>
                   </div>
@@ -280,7 +280,7 @@ export default function EarlyAccessSection() {
                   <Button
                     type="submit"
                     disabled={investorMutation.isPending}
-                    className="w-full bg-secondary text-white hover:bg-[#7e5b48] h-12"
+                    className="w-full bg-secondary text-white hover:bg-[#7e5b48] h-12 font-inter font-bold"
                   >
                     {investorMutation.isPending ? (
                       <Loader2 className="mr-2 h-4 w-4 animate-spin" />
