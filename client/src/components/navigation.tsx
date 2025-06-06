@@ -48,10 +48,9 @@ export default function Navigation() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <div className="flex items-center">
-            <h1 className="text-2xl font-bold bg-gradient-to-r from-[#d3a38c] to-[#7e5b48] bg-clip-text text-transparent font-serif-modern">
-              Z<span className="relative inline-block">
-                <span className="opacity-0">i</span>
-                <svg className="absolute inset-0 w-3 h-6 top-0" viewBox="0 0 12 24" fill="none">
+            <h1 className="text-2xl font-bold bg-gradient-to-r from-[#d3a38c] to-[#7e5b48] bg-clip-text text-transparent font-serif-modern flex items-center">
+              <span>Z</span><span className="relative inline-block w-3 h-6">
+                <svg className="absolute inset-0 w-full h-full" viewBox="0 0 12 24" fill="none">
                   <path d="M3 2C3 2 6 4 9 2C9 2 6 6 3 8C3 8 6 10 9 12C9 12 6 14 3 16C3 16 6 18 9 20C9 20 6 22 3 24" 
                         stroke="url(#dnaGradient)" strokeWidth="1.5" fill="none"/>
                   <circle cx="3" cy="4" r="1" fill="url(#dnaGradient)"/>
@@ -66,7 +65,7 @@ export default function Navigation() {
                     </linearGradient>
                   </defs>
                 </svg>
-              </span>qsy
+              </span><span>qsy</span>
             </h1>
           </div>
           

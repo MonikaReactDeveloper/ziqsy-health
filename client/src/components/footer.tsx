@@ -14,10 +14,9 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="col-span-1 md:col-span-2">
-            <h3 className="text-3xl font-bold bg-gradient-to-r from-[#d3a38c] to-[#7e5b48] bg-clip-text text-transparent mb-4">
-              Z<span className="relative inline-block">
-                <span className="opacity-0">i</span>
-                <svg className="absolute inset-0 w-4 h-8 top-0" viewBox="0 0 12 24" fill="none">
+            <h3 className="text-3xl font-bold bg-gradient-to-r from-[#d3a38c] to-[#7e5b48] bg-clip-text text-transparent mb-4 flex items-center">
+              <span>Z</span><span className="relative inline-block w-4 h-8">
+                <svg className="absolute inset-0 w-full h-full" viewBox="0 0 12 24" fill="none">
                   <path d="M3 2C3 2 6 4 9 2C9 2 6 6 3 8C3 8 6 10 9 12C9 12 6 14 3 16C3 16 6 18 9 20C9 20 6 22 3 24" 
                         stroke="url(#dnaGradientFooter)" strokeWidth="1.5" fill="none"/>
                   <circle cx="3" cy="4" r="1" fill="url(#dnaGradientFooter)"/>
@@ -32,7 +31,7 @@ export default function Footer() {
                     </linearGradient>
                   </defs>
                 </svg>
-              </span>qsy
+              </span><span>qsy</span>
             </h3>
             <p className="text-slate-300 mb-6 max-w-md">
               Empowering individuals to take control of their health journey through intelligent technology and personalized insights.
