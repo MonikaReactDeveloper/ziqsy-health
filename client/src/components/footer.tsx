@@ -17,24 +17,31 @@ export default function Footer() {
             <h3 className="text-3xl font-bold bg-gradient-to-r from-[#d3a38c] to-[#7e5b48] bg-clip-text text-transparent mb-4 flex items-center">
               <span>Z</span><span className="relative inline-block w-3 h-6">
                 <svg className="absolute inset-0 w-full h-full" viewBox="0 0 12 24" fill="none">
-                  {/* Left DNA strand */}
-                  <path d="M3 1 Q4 4 3 7 Q2 10 3 13 Q4 16 3 19 Q2 22 3 25" 
-                        stroke="url(#dnaGradientFooter)" strokeWidth="1.2" fill="none"/>
-                  {/* Right DNA strand */}
-                  <path d="M9 1 Q8 4 9 7 Q10 10 9 13 Q8 16 9 19 Q10 22 9 25" 
-                        stroke="url(#dnaGradientFooter)" strokeWidth="1.2" fill="none"/>
-                  {/* Base pairs */}
-                  <line x1="3" y1="4" x2="9" y2="6" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.7"/>
-                  <line x1="3" y1="8" x2="9" y2="10" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.7"/>
-                  <line x1="3" y1="12" x2="9" y2="12" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.7"/>
-                  <line x1="3" y1="16" x2="9" y2="14" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.7"/>
-                  <line x1="3" y1="20" x2="9" y2="18" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.7"/>
-                  {/* Minor groove indicators */}
-                  <circle cx="3" cy="5" r="0.6" fill="url(#dnaGradientFooter)" opacity="0.8"/>
-                  <circle cx="9" cy="7" r="0.6" fill="url(#dnaGradientFooter)" opacity="0.8"/>
-                  <circle cx="3" cy="13" r="0.6" fill="url(#dnaGradientFooter)" opacity="0.8"/>
-                  <circle cx="9" cy="15" r="0.6" fill="url(#dnaGradientFooter)" opacity="0.8"/>
-                  <circle cx="3" cy="21" r="0.6" fill="url(#dnaGradientFooter)" opacity="0.8"/>
+                  {/* DNA double helix with more pronounced twisting */}
+                  <path d="M2 0 Q6 3 10 6 Q6 9 2 12 Q6 15 10 18 Q6 21 2 24" 
+                        stroke="url(#dnaGradientFooter)" strokeWidth="1.4" fill="none" strokeLinecap="round"/>
+                  <path d="M10 0 Q6 3 2 6 Q6 9 10 12 Q6 15 2 18 Q6 21 10 24" 
+                        stroke="url(#dnaGradientFooter)" strokeWidth="1.4" fill="none" strokeLinecap="round"/>
+                  {/* Base pair rungs */}
+                  <line x1="4" y1="3" x2="8" y2="3" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.8"/>
+                  <line x1="6" y1="6" x2="6" y2="6" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.8"/>
+                  <line x1="4" y1="9" x2="8" y2="9" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.8"/>
+                  <line x1="6" y1="12" x2="6" y2="12" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.8"/>
+                  <line x1="4" y1="15" x2="8" y2="15" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.8"/>
+                  <line x1="6" y1="18" x2="6" y2="18" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.8"/>
+                  <line x1="4" y1="21" x2="8" y2="21" stroke="url(#dnaGradientFooter)" strokeWidth="1" opacity="0.8"/>
+                  {/* Junction points */}
+                  <circle cx="4" cy="3" r="0.5" fill="url(#dnaGradientFooter)"/>
+                  <circle cx="8" cy="3" r="0.5" fill="url(#dnaGradientFooter)"/>
+                  <circle cx="6" cy="6" r="0.5" fill="url(#dnaGradientFooter)"/>
+                  <circle cx="4" cy="9" r="0.5" fill="url(#dnaGradientFooter)"/>
+                  <circle cx="8" cy="9" r="0.5" fill="url(#dnaGradientFooter)"/>
+                  <circle cx="6" cy="12" r="0.5" fill="url(#dnaGradientFooter)"/>
+                  <circle cx="4" cy="15" r="0.5" fill="url(#dnaGradientFooter)"/>
+                  <circle cx="8" cy="15" r="0.5" fill="url(#dnaGradientFooter)"/>
+                  <circle cx="6" cy="18" r="0.5" fill="url(#dnaGradientFooter)"/>
+                  <circle cx="4" cy="21" r="0.5" fill="url(#dnaGradientFooter)"/>
+                  <circle cx="8" cy="21" r="0.5" fill="url(#dnaGradientFooter)"/>
                   <defs>
                     <linearGradient id="dnaGradientFooter" x1="0%" y1="0%" x2="100%" y2="100%">
                       <stop offset="0%" stopColor="#d3a38c"/>
