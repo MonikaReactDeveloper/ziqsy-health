@@ -45,10 +45,10 @@ export default function BlogSection() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl font-bold text-slate-800 mb-4 font-serif-modern">
+          <h2 className="text-4xl font-bold text-slate-800 mb-4 font-poppins">
             Personalized Health Insights
           </h2>
-          <p className="text-xl text-slate-600 max-w-3xl mx-auto font-inter">
+          <p className="text-xl text-slate-600 max-w-3xl mx-auto">
             Discover how modern science meets traditional wisdom to create health plans that actually work for your lifestyle
           </p>
         </motion.div>
@@ -75,17 +75,17 @@ export default function BlogSection() {
                     <Badge className={post.categoryColor}>
                       {post.category}
                     </Badge>
-                    <span className="text-slate-500 text-sm font-inter">
+                    <span className="text-slate-500 text-sm">
                       {post.date}
                     </span>
                   </div>
                   <h3 className="text-xl font-semibold text-slate-800 mb-3 font-serif-modern">
                     {post.title}
                   </h3>
-                  <p className="text-slate-600 mb-4 font-inter">
+                  <p className="text-slate-600 mb-4">
                     {post.excerpt}
                   </p>
-                  <button className="text-primary font-semibold hover:text-[#7e5b48] transition-colors flex items-center font-inter font-bold">
+                  <button className="text-primary font-semibold hover:text-green-600 transition-colors flex items-center">
                     Read More <ArrowRight className="ml-1 h-4 w-4" />
                   </button>
                 </CardContent>

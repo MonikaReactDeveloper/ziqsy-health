@@ -34,10 +34,10 @@ export default function FeaturesSection() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl font-bold text-slate-800 mb-4 font-serif-modern">
+          <h2 className="text-4xl font-bold text-slate-800 mb-4 font-poppins">
             Care that adapts to you
           </h2>
-          <p className="text-xl text-slate-600 max-w-3xl mx-auto font-inter">
+          <p className="text-xl text-slate-600 max-w-3xl mx-auto">
             No tracking, No hassle! Your life, your data, your biomarkers - Ziqsy does the rest
           </p>
         </motion.div>
@@ -59,7 +59,7 @@ export default function FeaturesSection() {
                   <h3 className="text-xl font-semibold text-slate-800 mb-4 font-serif-modern">
                     {feature.title}
                   </h3>
-                  <p className="text-slate-600 font-inter">
+                  <p className="text-slate-600">
                     {feature.description}
                   </p>
                 </CardContent>

@@ -36,11 +36,6 @@
   --neutral: 210 20% 98%;            /* #f8fafc – light neutral */
 }
 
-/* Global font settings */
-* {
-  font-family: 'Inter', sans-serif;
-}
-
 .dark {
   --background: 220 10% 10%;         /* deep charcoal */
   --foreground: 0 0% 98%;            /* near-white */

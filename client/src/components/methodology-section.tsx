@@ -49,10 +49,10 @@ export default function MethodologySection() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl font-bold text-slate-800 mb-4 font-serif-modern">
+          <h2 className="text-4xl font-bold text-slate-800 mb-4 font-poppins">
             Why Time is No Longer a Barrier
           </h2>
-          <p className="text-xl text-slate-600 max-w-4xl mx-auto font-inter">
+          <p className="text-xl text-slate-600 max-w-4xl mx-auto">
             Health is deeply personal, but traditional approaches demand too much time. Ziqsy combines multiple scientific methodologies to create effortless, automatically-updating health plans that fit your life.
           </p>
         </motion.div>
@@ -93,7 +93,7 @@ export default function MethodologySection() {
                               {method.badge}
                             </Badge>
                           </div>
-                          <p className="text-slate-600 font-inter">
+                          <p className="text-slate-600">
                             {method.description}
                           </p>
                         </div>
@@ -129,7 +129,7 @@ export default function MethodologySection() {
                       className="flex items-start space-x-3"
                     >
                       <div className="bg-primary rounded-full w-2 h-2 mt-2 flex-shrink-0"></div>
-                      <p className="text-slate-700 leading-relaxed font-inter">
+                      <p className="text-slate-700 leading-relaxed">
                         {benefit}
                       </p>
                     </motion.div>
@@ -147,7 +147,7 @@ export default function MethodologySection() {
                     <Calendar className="h-5 w-5 text-accent" />
                     <h4 className="font-semibold text-slate-800">Smart Scheduling</h4>
                   </div>
-                  <p className="text-slate-600 text-sm font-inter">
+                  <p className="text-slate-600 text-sm">
                     Ziqsy automatically schedules your tests, tracks results, and updates your health plan without requiring any manual input or time from you.
                   </p>
                 </motion.div>

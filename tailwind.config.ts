@@ -9,8 +9,6 @@ export default {
         'serif-modern': ['Playfair Display', 'serif'],
         'poppins': ['Poppins', 'sans-serif'],
         'inter': ['Inter', 'sans-serif'],
-        'lato': ['Lato', 'sans-serif'],
-        'georgia': ['Georgia', 'serif'],
       },
       borderRadius: {
         lg: "var(--radius)",

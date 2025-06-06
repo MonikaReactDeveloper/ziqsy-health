@@ -107,14 +107,14 @@ export default function EarlyAccessSection() {
                   <h3 className="text-3xl font-bold text-slate-800 mb-4 font-serif-modern">
                     Stop Wasting Time on Health Tracking
                   </h3>
-                  <p className="text-slate-600 font-inter">
+                  <p className="text-slate-600">
                     Join early access for personalized health plans that automatically adapt to your life
                   </p>
                 </div>
                 
                 <form onSubmit={earlyAccessForm.handleSubmit(onEarlyAccessSubmit)} className="space-y-6">
                   <div className="space-y-2">
-                    <Label htmlFor="earlyAccessEmail" className="font-poppins">Email Address</Label>
+                    <Label htmlFor="earlyAccessEmail">Email Address</Label>
                     <Input
                       id="earlyAccessEmail"
                       type="email"
@@ -130,7 +130,7 @@ export default function EarlyAccessSection() {
                   </div>
                   
                   <div className="space-y-2">
-                    <Label htmlFor="userType" className="font-poppins">I'm interested as a...</Label>
+                    <Label htmlFor="userType">I'm interested as a...</Label>
                     <Select 
                       value={earlyAccessForm.watch("userType")} 
                       onValueChange={(value) => earlyAccessForm.setValue("userType", value)}
@@ -160,7 +160,7 @@ export default function EarlyAccessSection() {
                         earlyAccessForm.setValue("newsletter", Boolean(checked))
                       }
                     />
-                    <Label htmlFor="newsletter" className="text-sm leading-5 font-poppins">
+                    <Label htmlFor="newsletter" className="text-sm leading-5">
                       I agree to receive updates about Ziqsy and health optimization content
                     </Label>
                   </div>
@@ -168,7 +168,7 @@ export default function EarlyAccessSection() {
                   <Button
                     type="submit"
                     disabled={earlyAccessMutation.isPending}
-                    className="w-full bg-primary text-white hover:bg-[#7e5b48] h-12 font-inter font-bold"
+                    className="w-full bg-primary text-white hover:bg-[#7e5b48] h-12"
                   >
                     {earlyAccessMutation.isPending ? (
                       <Loader2 className="mr-2 h-4 w-4 animate-spin" />
@@ -198,14 +198,14 @@ export default function EarlyAccessSection() {
                   <h3 className="text-3xl font-bold text-white mb-4 font-serif-modern">
                     Investor Interest
                   </h3>
-                  <p className="text-slate-300 font-inter">
+                  <p className="text-slate-300">
                     Partner with us to revolutionize global health management
                   </p>
                 </div>
                 
                 <form onSubmit={investorForm.handleSubmit(onInvestorSubmit)} className="space-y-6">
                   <div className="space-y-2">
-                    <Label htmlFor="investorName" className="text-slate-300 font-poppins">
+                    <Label htmlFor="investorName" className="text-slate-300">
                       Full Name / Organization
                     </Label>
                     <Input
@@ -222,7 +222,7 @@ export default function EarlyAccessSection() {
                   </div>
                   
                   <div className="space-y-2">
-                    <Label htmlFor="investorEmail" className="text-slate-300 font-poppins">
+                    <Label htmlFor="investorEmail" className="text-slate-300">
                       Contact Email
                     </Label>
                     <Input
@@ -240,7 +240,7 @@ export default function EarlyAccessSection() {
                   </div>
                   
                   <div className="space-y-2">
-                    <Label htmlFor="investmentRange" className="text-slate-300 font-poppins">
+                    <Label htmlFor="investmentRange" className="text-slate-300">
                       Investment Range
                     </Label>
                     <Select 
@@ -265,7 +265,7 @@ export default function EarlyAccessSection() {
                   </div>
                   
                   <div className="space-y-2">
-                    <Label htmlFor="message" className="text-slate-300 font-poppins">
+                    <Label htmlFor="message" className="text-slate-300">
                       Message
                     </Label>
                     <Textarea
@@ -280,7 +280,7 @@ export default function EarlyAccessSection() {
                   <Button
                     type="submit"
                     disabled={investorMutation.isPending}
-                    className="w-full bg-secondary text-white hover:bg-[#7e5b48] h-12 font-inter font-bold"
+                    className="w-full bg-secondary text-white hover:bg-[#7e5b48] h-12"
                   >
                     {investorMutation.isPending ? (
                       <Loader2 className="mr-2 h-4 w-4 animate-spin" />
