@@ -39,7 +39,7 @@ export default function HeroSection() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
               <Button 
                 onClick={() => scrollToSection("early-access")}
-                className="bg-primary text-white px-8 py-4 rounded-xl text-lg font-semibold hover:bg-[#7e5b48] transition-all transform hover:scale-105 shadow-lg h-auto"
+                className="bg-primary text-white px-8 py-4 rounded-xl text-lg font-semibold hover:bg-[#7e5b48] transition-all transform hover:scale-105 shadow-lg h-auto font-inter font-bold"
               >
                 <Rocket className="mr-2 h-5 w-5" />
                 Join Early Access
@@ -47,7 +47,7 @@ export default function HeroSection() {
               <Button 
                 onClick={() => scrollToSection("videos")}
                 variant="outline"
-                className="bg-white/80 backdrop-blur text-slate-700 px-8 py-4 rounded-xl text-lg font-semibold hover:bg-white transition-all border border-slate-200 h-auto"
+                className="bg-white/80 backdrop-blur text-slate-700 px-8 py-4 rounded-xl text-lg font-semibold hover:bg-white transition-all border border-slate-200 h-auto font-inter font-bold"
               >
                 <Play className="mr-2 h-5 w-5" />
                 Watch Demo

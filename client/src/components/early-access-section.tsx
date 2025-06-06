@@ -114,7 +114,7 @@ export default function EarlyAccessSection() {
                 
                 <form onSubmit={earlyAccessForm.handleSubmit(onEarlyAccessSubmit)} className="space-y-6">
                   <div className="space-y-2">
-                    <Label htmlFor="earlyAccessEmail">Email Address</Label>
+                    <Label htmlFor="earlyAccessEmail" className="font-poppins">Email Address</Label>
                     <Input
                       id="earlyAccessEmail"
                       type="email"
@@ -130,7 +130,7 @@ export default function EarlyAccessSection() {
                   </div>
                   
                   <div className="space-y-2">
-                    <Label htmlFor="userType">I'm interested as a...</Label>
+                    <Label htmlFor="userType" className="font-poppins">I'm interested as a...</Label>
                     <Select 
                       value={earlyAccessForm.watch("userType")} 
                       onValueChange={(value) => earlyAccessForm.setValue("userType", value)}
@@ -168,7 +168,7 @@ export default function EarlyAccessSection() {
                   <Button
                     type="submit"
                     disabled={earlyAccessMutation.isPending}
-                    className="w-full bg-primary text-white hover:bg-[#7e5b48] h-12"
+                    className="w-full bg-primary text-white hover:bg-[#7e5b48] h-12 font-inter font-bold"
                   >
                     {earlyAccessMutation.isPending ? (
                       <Loader2 className="mr-2 h-4 w-4 animate-spin" />
@@ -205,7 +205,7 @@ export default function EarlyAccessSection() {
                 
                 <form onSubmit={investorForm.handleSubmit(onInvestorSubmit)} className="space-y-6">
                   <div className="space-y-2">
-                    <Label htmlFor="investorName" className="text-slate-300">
+                    <Label htmlFor="investorName" className="text-slate-300 font-poppins">
                       Full Name / Organization
                     </Label>
                     <Input
@@ -222,7 +222,7 @@ export default function EarlyAccessSection() {
                   </div>
                   
                   <div className="space-y-2">
-                    <Label htmlFor="investorEmail" className="text-slate-300">
+                    <Label htmlFor="investorEmail" className="text-slate-300 font-poppins">
                       Contact Email
                     </Label>
                     <Input
@@ -240,7 +240,7 @@ export default function EarlyAccessSection() {
                   </div>
                   
                   <div className="space-y-2">
-                    <Label htmlFor="investmentRange" className="text-slate-300">
+                    <Label htmlFor="investmentRange" className="text-slate-300 font-poppins">
                       Investment Range
                     </Label>
                     <Select 
@@ -265,7 +265,7 @@ export default function EarlyAccessSection() {
                   </div>
                   
                   <div className="space-y-2">
-                    <Label htmlFor="message" className="text-slate-300">
+                    <Label htmlFor="message" className="text-slate-300 font-poppins">
                       Message
                     </Label>
                     <Textarea
