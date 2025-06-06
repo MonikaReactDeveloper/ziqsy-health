@@ -29,7 +29,7 @@ export default function HeroSection() {
             className="text-center lg:text-left"
           >
             <h1 className="text-5xl lg:text-7xl font-bold leading-tight mb-6 font-serif-modern">
-              <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-slate-800 to-slate-700 bg-clip-text text-transparent drop-shadow-lg">
                 Guiding Your Wellness Effortlessly
               </span>
             </h1>
