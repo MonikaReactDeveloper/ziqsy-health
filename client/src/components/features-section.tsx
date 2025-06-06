@@ -35,7 +35,7 @@ export default function FeaturesSection() {
           className="text-center mb-16"
         >
           <h2 className="text-4xl font-bold text-slate-800 mb-4">
-            Care That Adapts to You
+            Care that adapts to you
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto">
             No tracking, No hassle! Your life, your data, your biomarkers - Ziqsy does the rest
