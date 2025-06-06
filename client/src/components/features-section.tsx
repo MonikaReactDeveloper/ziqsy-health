@@ -6,7 +6,7 @@ const features = [
   {
     icon: Heart,
     title: "Auto-Updating Plans",
-    description: "Ziqsy reads your schedule, follows your body, and updates your dynamic plan—so you can just live.",
+    description: "We reads your schedule, follows your body, and updates your plan - so you can just live.",
     color: "text-primary bg-primary/10"
   },
   {
