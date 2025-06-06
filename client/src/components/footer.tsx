@@ -49,7 +49,7 @@ export default function Footer() {
                     </linearGradient>
                   </defs>
                 </svg>
-              </span><span>qsy</span>
+              </span><span>QSY</span>
             </h3>
             <p className="text-slate-300 mb-6 max-w-md">
               Empowering individuals to take control of their health journey through intelligent technology and personalized insights.

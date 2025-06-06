@@ -83,7 +83,7 @@ export default function Navigation() {
                     </linearGradient>
                   </defs>
                 </svg>
-              </span><span>qsy</span>
+              </span><span>QSY</span>
             </h1>
           </div>
           
