@@ -67,7 +67,7 @@ export default function BlogSection() {
                   <img 
                     src={post.image} 
                     alt={post.title} 
-                    className="w-full h-48 object-cover"
+                    className="w-full h-48 object-cover object-top"
                   />
                 </div>
                 <CardContent className="p-6">
