@@ -28,7 +28,7 @@ export default function HeroSection() {
             transition={{ duration: 0.8 }}
             className="text-center lg:text-left"
           >
-            <h1 className="text-5xl lg:text-7xl font-bold leading-tight mb-6 font-serif-modern">
+            <h1 className="text-5xl lg:text-7xl font-bold leading-tight mb-6">
               <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
                 Guiding Your Wellness Effortlessly
               </span>

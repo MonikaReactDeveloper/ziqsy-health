@@ -49,7 +49,7 @@ export default function MethodologySection() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl font-bold text-slate-800 mb-4 font-poppins">
+          <h2 className="text-4xl font-bold text-slate-800 mb-4">
             Why Time is No Longer a Barrier
           </h2>
           <p className="text-xl text-slate-600 max-w-4xl mx-auto">
@@ -65,7 +65,7 @@ export default function MethodologySection() {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <h3 className="text-2xl font-bold text-slate-800 mb-8 flex items-center font-serif-modern">
+            <h3 className="text-2xl font-bold text-slate-800 mb-8 flex items-center">
               <TestTube className="mr-3 h-6 w-6 text-primary" />
               Our Multi-Modal Approach
             </h3>

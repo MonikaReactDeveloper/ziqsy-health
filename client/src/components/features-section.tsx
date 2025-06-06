@@ -34,7 +34,7 @@ export default function FeaturesSection() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl font-bold text-slate-800 mb-4 font-poppins">
+          <h2 className="text-4xl font-bold text-slate-800 mb-4">
             Care that adapts to you
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto">
@@ -56,7 +56,7 @@ export default function FeaturesSection() {
                   <div className={`w-16 h-16 rounded-xl flex items-center justify-center mb-6 ${feature.color}`}>
                     <feature.icon className="h-8 w-8" />
                   </div>
-                  <h3 className="text-xl font-semibold text-slate-800 mb-4 font-serif-modern">
+                  <h3 className="text-xl font-semibold text-slate-800 mb-4">
                     {feature.title}
                   </h3>
                   <p className="text-slate-600">
