@@ -49,7 +49,7 @@ export default function MethodologySection() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl font-bold text-slate-800 mb-4 font-poppins">
+          <h2 className="text-4xl font-bold text-slate-800 mb-4 font-serif-modern">
             Why Time is No Longer a Barrier
           </h2>
           <p className="text-xl text-slate-600 max-w-4xl mx-auto">
