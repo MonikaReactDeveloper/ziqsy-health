@@ -38,7 +38,7 @@ export default function FeaturesSection() {
             Health That Fits Your Life
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-            No more time-consuming health tracking. Ziqsy automatically creates and updates your personalized health plan based on your unique profile and schedule.
+            No tracking, No hassle! Your life, your data, your biomarkers - Ziqsy does the rest
           </p>
         </motion.div>
         
