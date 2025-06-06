@@ -21,7 +21,7 @@ const blogPosts = [
     category: "Science",
     categoryColor: "bg-secondary/10 text-secondary",
     date: "Dec 12, 2024",
-    image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=300"
+    image: "https://images.unsplash.com/photo-1505576391880-b3f9d713dc4f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=300"
   },
   {
     id: 3,
