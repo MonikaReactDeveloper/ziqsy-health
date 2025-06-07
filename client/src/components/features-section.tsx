@@ -9,6 +9,7 @@ import trackerImage from "@assets/tracker-3735862_1280.jpg";
 import bloodTestImage from "@assets/blood-test-5601437_1280.jpg";
 import labImage from "@assets/lab-2815639_1280.jpg";
 import doctorImage from "@assets/doctor-4303020_1280.jpg";
+import mobileImage from "@assets/on-hand-mobile-4603315_1280.jpg";
 
 const features = [
   {
@@ -71,7 +72,7 @@ const features = [
     subtitle: "Catch Problems Before They Catch You",
     description: "BREAKTHROUGH TECH: Your personal early warning system. Ziqsy flags health risks and triggers interventions months before you'd visit a doctor. Prevention isn't just better—it's everything.",
     color: "text-primary bg-primary/10",
-    bgImage: "https://images.unsplash.com/photo-1559757175-0eb30cd8c063?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    bgImage: mobileImage,
     textColor: "text-white"
   },
   {
