@@ -18,65 +18,37 @@ export default function Navigation() {
     <>
       <button
         onClick={() => scrollToSection("features")}
-        style={{ 
-          background: 'transparent',
-          border: 'none',
-          color: '#737373',
-          fontFamily: 'var(--font-primary)',
-          fontWeight: 'var(--weight-normal)',
-          fontSize: '15px',
-          letterSpacing: '-0.01em',
-          padding: '8px 16px',
-          cursor: 'pointer',
-          transition: 'color 0.2s ease'
-        }}
-        onMouseEnter={(e) => e.target.style.color = '#1a1a1a'}
-        onMouseLeave={(e) => e.target.style.color = '#737373'}
+        className="text-pure-black hover:text-primary px-3 py-2 rounded-md text-sm transition-colors"
       >
         Features
       </button>
       <button
-        onClick={() => scrollToSection("blog")}
-        style={{ 
-          background: 'transparent',
-          border: 'none',
-          color: '#737373',
-          fontFamily: 'var(--font-primary)',
-          fontWeight: 'var(--weight-normal)',
-          fontSize: '15px',
-          letterSpacing: '-0.01em',
-          padding: '8px 16px',
-          cursor: 'pointer',
-          transition: 'color 0.2s ease'
-        }}
-        onMouseEnter={(e) => e.target.style.color = '#1a1a1a'}
-        onMouseLeave={(e) => e.target.style.color = '#737373'}
+        onClick={() => scrollToSection("videos")}
+        className="text-pure-black hover:text-primary px-3 py-2 rounded-md text-sm transition-colors"
       >
-        Research
+        Videos
       </button>
       <button
-        onClick={() => scrollToSection("early-access")}
-        className="btn btn-primary"
+        onClick={() => scrollToSection("blog")}
+        className="text-pure-black hover:text-primary px-3 py-2 rounded-md text-sm transition-colors"
       >
-        Get Started
+        Blog
       </button>
+      <Button
+        onClick={() => scrollToSection("early-access")}
+        className="bg-primary text-pure-white hover:bg-[#7e5b48]"
+      >
+        Join Beta
+      </Button>
     </>
   );
 
   return (
-    <nav className="fixed top-0 w-full z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
+    <nav className="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-white/20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <div className="flex items-center">
-            <h1 style={{ 
-              fontFamily: 'var(--font-primary)', 
-              fontWeight: 'var(--weight-medium)',
-              fontSize: '24px',
-              color: '#1a1a1a',
-              letterSpacing: '-0.01em',
-              display: 'flex',
-              alignItems: 'center'
-            }}>
+            <h1 className="text-2xl font-bold bg-gradient-to-r from-[#d3a38c] to-[#7e5b48] bg-clip-text text-transparent font-serif-modern flex items-center">
               <span>Z</span><span className="relative inline-block w-2.5 h-5">
                 <svg className="absolute inset-0 w-full h-full" viewBox="0 0 12 24" fill="none">
                   {/* DNA double helix with more pronounced twisting */}
@@ -106,8 +78,8 @@ export default function Navigation() {
                   <circle cx="8" cy="21" r="0.4" fill="url(#dnaGradient)"/>
                   <defs>
                     <linearGradient id="dnaGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                      <stop offset="0%" stopColor="#1a1a1a"/>
-                      <stop offset="100%" stopColor="#1a1a1a"/>
+                      <stop offset="0%" stopColor="#d3a38c"/>
+                      <stop offset="100%" stopColor="#7e5b48"/>
                     </linearGradient>
                   </defs>
                 </svg>

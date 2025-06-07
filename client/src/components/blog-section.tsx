@@ -7,67 +7,50 @@ import { motion } from "framer-motion";
 const blogPosts = [
   {
     id: 1,
-    title: "Adaptive Health Plans That Follow Your Life",
-    excerpt: "Discover how personalized wellness strategies seamlessly integrate with your daily routine for sustainable health outcomes.",
-    category: "Wellness",
-    categoryColor: "bg-white/80 text-black",
+    title: "Why Your Health Plan Should Adapt to Your Schedule",
+    excerpt: "Traditional health tracking fails because it doesn't fit real life. Learn how dynamic, calendar-integrated plans deliver better results.",
+    category: "Personalization",
+    categoryColor: "bg-primary/10 text-primary",
     date: "Dec 15, 2024",
-    image: "@assets/diary-2116244_1280.jpg"
+    image: "/diary-image.jpg"
   },
   {
     id: 2,
-    title: "Precision Medicine Through Biomarker Analysis",
-    excerpt: "Advanced testing methods reveal unique health patterns, enabling targeted interventions for optimal wellness results.",
+    title: "The Future of Biomarker-Based Medicine",
+    excerpt: "How combining traditional wisdom from Ayurveda and TCM with modern genetics creates precision health plans tailored to you.",
     category: "Science",
-    categoryColor: "bg-white/80 text-black", 
+    categoryColor: "bg-secondary/10 text-secondary",
     date: "Dec 12, 2024",
-    image: "@assets/microscope-385364_1280.jpg"
+    image: "/microscope-image.jpg"
   },
   {
     id: 3,
-    title: "Visual Health Assessment Technology",
-    excerpt: "Next-generation imaging analysis provides comprehensive health insights beyond traditional monitoring approaches.",
-    category: "Innovation",
-    categoryColor: "bg-white/80 text-black",
-    date: "Dec 10, 2024", 
-    image: "@assets/eye-2681783_1280.jpg"
+    title: "Beyond Wearables: Visual Health Analysis",
+    excerpt: "Advanced imaging and AI-powered visual analysis reveal health patterns that traditional tracking methods miss entirely.",
+    category: "Technology",
+    categoryColor: "bg-accent/10 text-accent",
+    date: "Dec 10, 2024",
+    image: "/eye-image.jpg"
   }
 ];
 
 export default function BlogSection() {
   return (
-    <section id="blog" className="section section-light full-width">
+    <section id="blog" className="full-width-bg section-spacing" style={{ background: 'linear-gradient(135deg, #e8e5e2 0%, #d4d0cc 100%)' }}>
       <div className="container">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
-          className="text-center content-block"
+          className="text-center"
+          style={{ marginBottom: 'var(--space-3xl)' }}
         >
-          <h2 style={{ 
-            fontFamily: 'var(--font-primary)',
-            fontWeight: 'var(--weight-thin)',
-            fontSize: 'clamp(32px, 6vw, 48px)',
-            lineHeight: '1.2',
-            letterSpacing: '-0.01em',
-            color: '#000000',
-            textAlign: 'center',
-            marginBottom: 'var(--space-lg)'
-          }}>
-            Wellness Insights & Research
+          <h2 style={{ color: '#000000', marginBottom: 'var(--space-lg)' }}>
+            Personalized Health Insights
           </h2>
-          <p style={{ 
-            fontFamily: 'var(--font-primary)',
-            fontWeight: 'var(--weight-thin)',
-            fontSize: 'clamp(16px, 2.5vw, 18px)',
-            lineHeight: '1.8',
-            letterSpacing: '0.01em',
-            color: '#000000',
-            maxWidth: '600px', 
-            margin: '0 auto'
-          }}>
-            Discover the latest advances in personalized wellness technology and adaptive health optimization.
+          <p style={{ color: '#000000', maxWidth: '48rem', margin: '0 auto' }}>
+            Discover how modern science meets traditional wisdom to create health plans that actually work for your lifestyle
           </p>
         </motion.div>
         

@@ -11,35 +11,41 @@ export default function HeroSection() {
   };
 
   return (
-    <section className="section" style={{ backgroundColor: '#ffffff' }}>
+    <section className="full-width-bg section-spacing bg-white min-h-screen flex items-center">
       <div className="container">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-          className="text-center"
-          style={{ maxWidth: '720px', margin: '0 auto' }}
+          transition={{ duration: 0.8 }}
+          className="text-center max-w-4xl mx-auto"
         >
-          <h1 style={{ marginBottom: 'var(--space-lg)' }}>
-            Wellness that adapts to your life
+          <h1 style={{ color: '#000000', marginBottom: 'var(--space-lg)' }}>
+            Guiding Your Wellness{" "}
+            <span className="bg-gradient-to-r from-[#d3a38c] to-[#7e5b48] bg-clip-text text-transparent">
+              Effortlessly
+            </span>
           </h1>
-          <p style={{ 
-            fontSize: '18px',
-            lineHeight: '1.6',
-            color: '#737373',
-            marginBottom: 'var(--space-3xl)',
-            maxWidth: '580px',
-            margin: '0 auto var(--space-3xl) auto'
-          }}>
-            Personalized health insights and adaptive plans that seamlessly integrate with your daily routine for sustainable wellness outcomes.
+          <p style={{ color: '#000000', marginBottom: 'var(--space-3xl)', maxWidth: '48rem', margin: '0 auto var(--space-3xl) auto' }}>
+            No time for health? Ziqsy syncs with your life - Dynamic plans that follow your routine, not fight it
           </p>
-          <div>
-            <button 
+          <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
+            <Button 
               onClick={() => scrollToSection("early-access")}
-              className="btn btn-primary"
+              className="bg-primary hover:bg-[#7e5b48] transition-all transform hover:scale-105 shadow-lg"
+              style={{ color: '#ffffff', padding: 'var(--space-lg) var(--space-3xl)', fontSize: '18px' }}
             >
-              Get Started
-            </button>
+              <Rocket className="mr-2 h-5 w-5" />
+              Join Early Access
+            </Button>
+            <Button 
+              onClick={() => scrollToSection("videos")}
+              variant="outline"
+              className="border-black hover:bg-black transition-all"
+              style={{ color: '#000000', padding: 'var(--space-lg) var(--space-3xl)', fontSize: '18px', borderColor: '#000000' }}
+            >
+              <Play className="mr-2 h-5 w-5" />
+              Watch Demo
+            </Button>
           </div>
         </motion.div>
       </div>

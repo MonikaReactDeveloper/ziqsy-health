@@ -40,38 +40,21 @@ const benefits = [
 
 export default function MethodologySection() {
   return (
-    <section className="section section-soft full-width">
+    <section className="full-width-bg section-spacing" style={{ background: 'linear-gradient(135deg, #3a3835 0%, #2c2a27 100%)' }}>
       <div className="container">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
-          className="text-center content-block"
+          className="text-center"
+          style={{ marginBottom: 'var(--space-3xl)' }}
         >
-          <h2 style={{ 
-            fontFamily: 'var(--font-primary)',
-            fontWeight: 'var(--weight-thin)',
-            fontSize: 'clamp(32px, 6vw, 48px)',
-            lineHeight: '1.2',
-            letterSpacing: '-0.01em',
-            color: '#000000',
-            textAlign: 'center',
-            marginBottom: 'var(--space-lg)'
-          }}>
-            Simple. Intuitive. Effective.
+          <h2 style={{ color: '#ffffff', marginBottom: 'var(--space-lg)' }}>
+            Why Time is No Longer a Barrier
           </h2>
-          <p style={{ 
-            fontFamily: 'var(--font-primary)',
-            fontWeight: 'var(--weight-thin)',
-            fontSize: 'clamp(16px, 2.5vw, 18px)',
-            lineHeight: '1.8',
-            letterSpacing: '0.01em',
-            color: '#000000',
-            maxWidth: '600px', 
-            margin: '0 auto'
-          }}>
-            Our multi-modal approach combines cutting-edge science with time-tested wisdom for optimal health outcomes.
+          <p style={{ color: '#ffffff', maxWidth: '64rem', margin: '0 auto' }}>
+            Health is personal, but traditional methods take too long. Ziqsy uses smart science and automation to deliver effortless, evolving health plans that fit your life.
           </p>
         </motion.div>
 
