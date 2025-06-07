@@ -136,9 +136,9 @@ export default function FeaturesSection() {
                   className="flex-shrink-0 w-[200px] h-[200px] md:w-[220px] md:h-[220px]"
                 >
                   <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 border-0 h-full aspect-square">
-                    <CardContent className="p-4 lg:p-5 h-full flex flex-col">
+                    <CardContent className="p-4 lg:p-5 h-full flex flex-col justify-between">
                       {/* Icon and title in one line */}
-                      <div className="flex items-center gap-3 mb-4">
+                      <div className="flex items-center gap-3">
                         <div className={`w-8 h-8 lg:w-9 lg:h-9 rounded-lg flex items-center justify-center ${feature.color} flex-shrink-0`}>
                           <feature.icon className="h-4 w-4 lg:h-4 lg:w-4" />
                         </div>
@@ -147,15 +147,17 @@ export default function FeaturesSection() {
                         </h3>
                       </div>
                       
-                      {feature.subtitle && (
-                        <p className="text-primary text-xs lg:text-sm font-medium mb-4 leading-tight">
-                          {feature.subtitle}
+                      <div className="mb-3">
+                        {feature.subtitle && (
+                          <p className="text-primary text-xs lg:text-sm font-medium mb-3 leading-tight">
+                            {feature.subtitle}
+                          </p>
+                        )}
+                        
+                        <p className="text-black/70 text-xs lg:text-sm leading-relaxed">
+                          {feature.description}
                         </p>
-                      )}
-                      
-                      <p className="text-black/70 text-xs lg:text-sm leading-relaxed flex-1">
-                        {feature.description}
-                      </p>
+                      </div>
                     </CardContent>
                   </Card>
                 </motion.div>
