@@ -138,7 +138,7 @@ export default function FeaturesSection() {
                   <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 border-0 h-full aspect-square">
                     <CardContent className="p-4 lg:p-5 h-full flex flex-col">
                       {/* Icon and title in one line */}
-                      <div className="flex items-center gap-3 mb-2">
+                      <div className="flex items-center gap-3 mb-4">
                         <div className={`w-8 h-8 lg:w-9 lg:h-9 rounded-lg flex items-center justify-center ${feature.color} flex-shrink-0`}>
                           <feature.icon className="h-4 w-4 lg:h-4 lg:w-4" />
                         </div>
@@ -148,7 +148,7 @@ export default function FeaturesSection() {
                       </div>
                       
                       {feature.subtitle && (
-                        <p className="text-primary text-xs lg:text-sm font-medium mb-3 leading-tight">
+                        <p className="text-primary text-xs lg:text-sm font-medium mb-4 leading-tight">
                           {feature.subtitle}
                         </p>
                       )}
