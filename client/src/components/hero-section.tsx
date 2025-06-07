@@ -26,7 +26,7 @@ export default function HeroSection() {
           transform: 'scale(1.1)'
         }}
       />
-      <div className="container relative z-10 pb-48">
+      <div className="container relative z-10 pb-80">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
