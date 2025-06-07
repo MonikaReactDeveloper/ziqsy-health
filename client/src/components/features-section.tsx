@@ -1,27 +1,37 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Heart, Brain, TrendingUp, ChevronLeft, ChevronRight } from "lucide-react";
+import { Brain, Eye, Target, Activity, ChevronLeft, ChevronRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { useRef, useState, useEffect } from "react";
 
 const features = [
   {
-    icon: Heart,
-    title: "Auto-Updating Plans",
-    description: "We reads your schedule, follows your body, and updates your plan - so you can just live.",
+    icon: Brain,
+    title: "Intelligent Adaptation",
+    description: "Ziqsy continuously adapts your personalized health improvement plan based on your unique biology, lifestyle patterns, and daily schedule, ensuring optimal results even when life gets in the way.",
+    subtitle: "Your health plan that evolves with you",
     color: "text-primary bg-primary/10"
   },
   {
-    icon: Brain,
-    title: "Multi-Modal Analysis",
-    description: "We combine biomarkers, DNA, Ayurveda, and TCM for insights as unique as you.",
+    icon: Eye,
+    title: "Visual Biomarker Tracking",
+    description: "Proprietary AI analyzes facial features, skin tone, tongue appearance, and other visual indicators to detect subtle health changes that conventional tests often overlook.",
+    subtitle: "Seeing what traditional tests miss",
     color: "text-secondary bg-secondary/10"
   },
   {
-    icon: TrendingUp,
-    title: "Success Probability",
-    description: "Clear metrics, smart tests, and real results, making your health goals within reach.",
+    icon: Target,
+    title: "Personalized Response Prediction",
+    description: "Advanced algorithms predict how your unique body will respond to specific interventions with unprecedented accuracy, eliminating the guesswork from your health journey.",
+    subtitle: "Interventions tailored to your biology",
     color: "text-accent bg-accent/10"
+  },
+  {
+    icon: Activity,
+    title: "Pattern Detection & Deviation Analysis",
+    description: "Tracks subtle variations across multiple health markers and identifies when your body begins drifting from your personal \"best state\" long before clinical symptoms appear.",
+    subtitle: "Catching issues before they become problems",
+    color: "text-primary bg-primary/10"
   }
 ];
 
@@ -107,7 +117,7 @@ export default function FeaturesSection() {
                   <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 border-0 h-full aspect-square">
                     <CardContent className="p-4 lg:p-5 h-full flex flex-col">
                       {/* Icon and title in one line */}
-                      <div className="flex items-center gap-3 mb-3">
+                      <div className="flex items-center gap-3 mb-2">
                         <div className={`w-8 h-8 lg:w-9 lg:h-9 rounded-lg flex items-center justify-center ${feature.color} flex-shrink-0`}>
                           <feature.icon className="h-4 w-4 lg:h-4 lg:w-4" />
                         </div>
@@ -115,8 +125,12 @@ export default function FeaturesSection() {
                           {feature.title}
                         </h3>
                       </div>
-                      {/* Description below */}
-                      <p className="text-black text-xs lg:text-sm leading-relaxed flex-1">
+                      
+                      <p className="text-primary text-xs lg:text-sm font-medium mb-3 leading-tight">
+                        {feature.subtitle}
+                      </p>
+                      
+                      <p className="text-black/70 text-xs lg:text-sm leading-relaxed flex-1">
                         {feature.description}
                       </p>
                     </CardContent>
