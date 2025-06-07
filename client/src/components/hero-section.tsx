@@ -21,7 +21,7 @@ export default function HeroSection() {
         backgroundAttachment: 'fixed'
       }}
     >
-      <div className="container relative z-10 pb-20">
+      <div className="container relative z-10 pb-32">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
