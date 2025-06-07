@@ -114,7 +114,7 @@ export default function EarlyAccessSection() {
                 
                 <form onSubmit={earlyAccessForm.handleSubmit(onEarlyAccessSubmit)} className="flex flex-col gap-4 md:gap-6 flex-1">
                   <div className="flex flex-col gap-2">
-                    <Label htmlFor="earlyAccessEmail" className="text-black text-sm md:text-base">Email Address</Label>
+                    <Label htmlFor="earlyAccessEmail" className="text-black text-sm md:text-base">Email Address <span className="text-black">*</span></Label>
                     <Input
                       id="earlyAccessEmail"
                       type="email"
@@ -130,7 +130,7 @@ export default function EarlyAccessSection() {
                   </div>
                   
                   <div className="space-y-2">
-                    <Label htmlFor="userType">I'm interested as a...</Label>
+                    <Label htmlFor="userType">I'm interested as a... <span className="text-black">*</span></Label>
                     <Select 
                       value={earlyAccessForm.watch("userType")} 
                       onValueChange={(value) => earlyAccessForm.setValue("userType", value)}
@@ -207,7 +207,7 @@ export default function EarlyAccessSection() {
                 <form onSubmit={investorForm.handleSubmit(onInvestorSubmit)} className="space-y-6">
                   <div className="space-y-2">
                     <Label htmlFor="investorName" className="text-slate-300">
-                      Full Name / Organization <span className="text-red-400">*</span>
+                      Full Name / Organization <span className="text-white">*</span>
                     </Label>
                     <Input
                       id="investorName"
@@ -224,7 +224,7 @@ export default function EarlyAccessSection() {
                   
                   <div className="space-y-2">
                     <Label htmlFor="investorEmail" className="text-slate-300">
-                      Contact Email <span className="text-red-400">*</span>
+                      Contact Email <span className="text-white">*</span>
                     </Label>
                     <Input
                       id="investorEmail"

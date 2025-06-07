@@ -32,6 +32,9 @@ export const insertUserSchema = createInsertSchema(users).pick({
 export const insertEarlyAccessSignupSchema = createInsertSchema(earlyAccessSignups).omit({
   id: true,
   createdAt: true,
+}).extend({
+  email: z.string().email("Valid email is required"),
+  userType: z.string().min(1, "Please select your interest"),
 });
 
 export const insertInvestorInterestSchema = createInsertSchema(investorInterests).omit({
