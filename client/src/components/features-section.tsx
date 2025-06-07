@@ -159,15 +159,23 @@ export default function FeaturesSection() {
                   >
                     <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 border-0 h-full overflow-hidden">
                       <CardContent className="p-4 h-full flex flex-col">
-                        {/* Icon and title section - moves up on hover */}
-                        <div className={`flex flex-col items-center text-center transition-all duration-300 ${isHovered ? 'mb-2' : 'mb-4'}`}>
-                          <div className={`w-12 h-12 rounded-lg flex items-center justify-center ${feature.color} mb-3`}>
-                            <feature.icon className="h-6 w-6" />
+                        {/* Icon and title section - repositioned based on hover */}
+                        {isHovered ? (
+                          <div className="flex flex-col items-center text-center mb-2">
+                            <div className={`w-12 h-12 rounded-lg flex items-center justify-center ${feature.color} mb-3`}>
+                              <feature.icon className="h-6 w-6" />
+                            </div>
+                            <h3 className="text-black text-sm font-bold leading-tight">
+                              {feature.title}
+                            </h3>
                           </div>
-                          <h3 className="text-black text-sm font-bold leading-tight">
-                            {feature.title}
-                          </h3>
-                        </div>
+                        ) : (
+                          <div className="flex justify-center mb-4">
+                            <div className={`w-12 h-12 rounded-lg flex items-center justify-center ${feature.color}`}>
+                              <feature.icon className="h-6 w-6" />
+                            </div>
+                          </div>
+                        )}
                         
                         {/* Expandable content - only shown on hover */}
                         {isHovered && (
@@ -191,9 +199,12 @@ export default function FeaturesSection() {
                           </motion.div>
                         )}
                         
-                        {/* Hover indicator for non-hovered state */}
+                        {/* Title at bottom when not hovered */}
                         {!isHovered && (
                           <div className="mt-auto text-center">
+                            <h3 className="text-black text-sm font-bold leading-tight mb-2">
+                              {feature.title}
+                            </h3>
                             <div className="text-xs text-primary/60 font-medium">
                               Hover for details
                             </div>
