@@ -162,8 +162,8 @@ export default function FeaturesSection() {
             <div className="flex gap-4 pb-4" style={{ width: 'max-content' }}>
               {features.map((feature, index) => {
                 const isHovered = hoveredIndex === index;
-                const baseWidth = "w-[189px]";
-                const expandedWidth = "w-[368px]";
+                const baseWidth = "w-[217px]";
+                const expandedWidth = "w-[423px]";
                 
                 return (
                   <motion.div
@@ -172,7 +172,7 @@ export default function FeaturesSection() {
                     whileInView={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.8, delay: index * 0.1 }}
                     viewport={{ once: true }}
-                    className={`flex-shrink-0 h-[301px] transition-all duration-300 ${isHovered ? expandedWidth : baseWidth}`}
+                    className={`flex-shrink-0 h-[346px] transition-all duration-300 ${isHovered ? expandedWidth : baseWidth}`}
                     onMouseEnter={() => setHoveredIndex(index)}
                     onMouseLeave={() => setHoveredIndex(null)}
                   >
@@ -185,51 +185,45 @@ export default function FeaturesSection() {
                       />
                       <div className="absolute inset-0 bg-black/40" />
                       <CardContent className="p-4 h-full flex flex-col relative z-10">
-                        {/* Icon and title section - repositioned based on hover */}
-                        {isHovered ? (
-                          <div className="flex flex-col items-center text-center mb-2">
-                            <div className={`w-12 h-12 rounded-lg flex items-center justify-center bg-white/20 backdrop-blur-sm mb-3`}>
-                              <feature.icon className={`h-6 w-6 ${feature.textColor}`} />
-                            </div>
-                            <h3 className={`${feature.textColor} text-sm font-bold leading-tight drop-shadow-md`}>
-                              {feature.title}
-                            </h3>
+                        {/* Icon section - always at top */}
+                        <div className="flex justify-center mb-4">
+                          <div className={`w-12 h-12 rounded-lg flex items-center justify-center bg-white/20 backdrop-blur-sm`}>
+                            <feature.icon className={`h-6 w-6 ${feature.textColor}`} />
                           </div>
-                        ) : (
-                          <div className="flex justify-center mb-4">
-                            <div className={`w-12 h-12 rounded-lg flex items-center justify-center bg-white/20 backdrop-blur-sm`}>
-                              <feature.icon className={`h-6 w-6 ${feature.textColor}`} />
-                            </div>
-                          </div>
-                        )}
+                        </div>
                         
-                        {/* Expandable content - only shown on hover */}
-                        {isHovered && (
+                        {/* Content section - positioned based on hover */}
+                        {isHovered ? (
                           <motion.div
                             initial={{ opacity: 0, y: 10 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.2 }}
-                            className="flex-1 overflow-hidden"
+                            className="flex-1 flex flex-col"
                           >
-                            {/* Subtitle */}
-                            <p className={`${feature.textColor} text-xs font-semibold mb-3 leading-tight text-center drop-shadow-md`}>
-                              {feature.subtitle}
-                            </p>
+                            {/* Spacer to push content to bottom */}
+                            <div className="flex-1"></div>
                             
-                            {/* Description */}
-                            <div className="overflow-y-auto max-h-[140px] scrollbar-thin scrollbar-thumb-gray-300">
-                              <p className={`${feature.textColor} text-[10px] leading-relaxed drop-shadow-md`}>
-                                {feature.description}
+                            {/* Content at bottom */}
+                            <div className="text-center">
+                              <h3 className={`${feature.textColor} text-base font-bold leading-tight mb-3 drop-shadow-md`}>
+                                {feature.title}
+                              </h3>
+                              
+                              <p className={`${feature.textColor} text-xs font-semibold mb-3 leading-tight drop-shadow-md`}>
+                                {feature.subtitle}
                               </p>
+                              
+                              <div className="overflow-y-auto max-h-[120px] scrollbar-thin scrollbar-thumb-gray-300">
+                                <p className={`${feature.textColor} text-[10px] leading-relaxed drop-shadow-md`}>
+                                  {feature.description}
+                                </p>
+                              </div>
                             </div>
                           </motion.div>
-                        )}
-                        
-                        {/* Title at bottom when not hovered */}
-                        {!isHovered && (
+                        ) : (
                           <div className="mt-auto relative">
                             <div className="text-center">
-                              <h3 className={`${feature.textColor} text-sm font-bold leading-tight mb-2 drop-shadow-md`}>
+                              <h3 className={`${feature.textColor} text-base font-bold leading-tight mb-2 drop-shadow-md`}>
                                 {feature.title}
                               </h3>
                             </div>
