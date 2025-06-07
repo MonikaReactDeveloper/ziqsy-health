@@ -5,6 +5,10 @@ import { motion } from "framer-motion";
 import { useRef, useState, useEffect } from "react";
 import { ArrowRight } from "lucide-react";
 import dnaImage from "@assets/dna-6517209_1280.jpg";
+import trackerImage from "@assets/tracker-3735862_1280.jpg";
+import bloodTestImage from "@assets/blood-test-5601437_1280.jpg";
+import labImage from "@assets/lab-2815639_1280.jpg";
+import doctorImage from "@assets/doctor-4303020_1280.jpg";
 
 const features = [
   {
@@ -40,7 +44,7 @@ const features = [
     subtitle: "Time-Saving Health for Busy Legends",
     description: "GAME-CHANGER: Time kills more health goals than genetics. Ziqsy automates the research, testing, planning, and tracking—saving you 10+ hours weekly while keeping you younger, stronger, sharper.",
     color: "text-primary bg-primary/10",
-    bgImage: "https://images.unsplash.com/photo-1551601651-2a8555f1a136?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    bgImage: doctorImage,
     textColor: "text-white"
   },
   {
@@ -49,7 +53,7 @@ const features = [
     subtitle: "Proof Your Body Can't Argue With",
     description: "INDUSTRY FIRST: Stop guessing, start proving. Essential biomarker testing included in your subscription—discover which supplements, nutrition, and therapies actually move the needle for YOUR unique biology.",
     color: "text-secondary bg-secondary/10",
-    bgImage: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    bgImage: bloodTestImage,
     textColor: "text-white"
   },
   {
@@ -58,7 +62,7 @@ const features = [
     subtitle: "Doctor-Level Safety, Consumer-Level Ease",
     description: "NEVER BEFORE: Every recommendation cross-checked against your medications, conditions, and existing protocols. Drug interactions flagged, doctor consultations triggered when needed—like having a medical team in your pocket.",
     color: "text-accent bg-accent/10",
-    bgImage: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    bgImage: labImage,
     textColor: "text-white"
   },
   {
@@ -85,7 +89,7 @@ const features = [
     subtitle: "Your Data, Actually Working for You",
     description: "NEXT-LEVEL: Connect Oura, Garmin, Apple Watch, and more. Ziqsy transforms your device data into personalized interventions that deliver results—not just pretty dashboards that collect dust.",
     color: "text-accent bg-accent/10",
-    bgImage: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    bgImage: trackerImage,
     textColor: "text-white"
   }
 ];
