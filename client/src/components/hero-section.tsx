@@ -13,7 +13,7 @@ export default function HeroSection() {
 
   return (
     <section 
-      className="full-width-bg section-spacing min-h-screen flex items-center relative"
+      className="full-width-bg section-spacing min-h-screen flex items-end relative"
       style={{
         backgroundImage: `url(${heroImage})`,
         backgroundSize: 'cover',
@@ -21,7 +21,7 @@ export default function HeroSection() {
         backgroundAttachment: 'fixed'
       }}
     >
-      <div className="container relative z-10">
+      <div className="container relative z-10 pb-20">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
