@@ -10,6 +10,8 @@ import bloodTestImage from "@assets/blood-test-5601437_1280.jpg";
 import labImage from "@assets/lab-2815639_1280.jpg";
 import doctorImage from "@assets/doctor-4303020_1280.jpg";
 import mobileImage from "@assets/on-hand-mobile-4603315_1280.jpg";
+import image1 from "@assets/image (1).jpeg";
+import image2 from "@assets/image (2).jpeg";
 
 const features = [
   {
@@ -18,7 +20,7 @@ const features = [
     subtitle: "East Meets West, Personalized to YOU",
     description: "WORLD'S FIRST: The only longevity system combining cutting-edge science with 5,000-year-old Ayurveda and Traditional Chinese Medicine. Tailored to your body type, DNA, and ethnic background—because generic health advice is dead.",
     color: "text-primary bg-primary/10",
-    bgImage: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    bgImage: image1,
     textColor: "text-white"
   },
   {
@@ -63,7 +65,7 @@ const features = [
     subtitle: "Doctor-Level Safety, Consumer-Level Ease",
     description: "NEVER BEFORE: Every recommendation cross-checked against your medications, conditions, and existing protocols. Drug interactions flagged, doctor consultations triggered when needed—like having a medical team in your pocket.",
     color: "text-accent bg-accent/10",
-    bgImage: labImage,
+    bgImage: image2,
     textColor: "text-white"
   },
   {
