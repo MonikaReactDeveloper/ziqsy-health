@@ -192,13 +192,13 @@ export default function EarlyAccessSection() {
             transition={{ duration: 0.8, delay: 0.2 }}
             viewport={{ once: true }}
           >
-            <Card className="bg-slate-900 shadow-lg border-0">
-              <CardContent className="p-8">
-                <div className="text-center mb-8">
-                  <h3 className="text-pure-white mb-4">
+            <Card className="shadow-lg border-0" style={{ background: 'linear-gradient(135deg, #3a3835 0%, #2c2a27 100%)' }}>
+              <CardContent style={{ padding: 'var(--space-3xl)' }}>
+                <div className="text-center" style={{ marginBottom: 'var(--space-3xl)' }}>
+                  <h3 style={{ color: '#ffffff', marginBottom: 'var(--space-lg)' }}>
                     Investor Interest
                   </h3>
-                  <p className="text-pure-white">
+                  <p style={{ color: '#ffffff' }}>
                     Partner with us to revolutionize global health management
                   </p>
                 </div>
