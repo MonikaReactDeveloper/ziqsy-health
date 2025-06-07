@@ -91,9 +91,9 @@ export default function EarlyAccessSection() {
   };
 
   return (
-    <section id="early-access" className="full-width-bg section-spacing bg-white">
+    <section id="early-access" className="full-width-bg section-spacing" style={{ background: 'linear-gradient(135deg, #f8f7f5 0%, #ebe9e6 100%)' }}>
       <div className="container">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <div className="grid grid-cols-1 lg:grid-cols-2" style={{ gap: 'var(--space-xl)' }}>
           {/* Early Adopter Signup */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
@@ -101,13 +101,13 @@ export default function EarlyAccessSection() {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <Card className="bg-gray-50 shadow-lg border-0">
-              <CardContent className="p-8">
-                <div className="text-center mb-8">
-                  <h3 className="text-pure-black mb-4">
+            <Card className="bg-white shadow-lg border-0">
+              <CardContent style={{ padding: 'var(--space-3xl)' }}>
+                <div className="text-center" style={{ marginBottom: 'var(--space-3xl)' }}>
+                  <h3 style={{ color: '#000000', marginBottom: 'var(--space-lg)' }}>
                     Stop Wasting Time on Health Tracking
                   </h3>
-                  <p className="text-pure-black">
+                  <p style={{ color: '#000000' }}>
                     Join early access for personalized health plans that automatically adapt to your life
                   </p>
                 </div>

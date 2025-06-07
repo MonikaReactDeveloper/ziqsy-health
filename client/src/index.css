@@ -35,13 +35,13 @@
   --border: 220 13% 91%;
   --input: 220 13% 91%;
 
-  --primary: 88 30% 53%;             /* #a6b382 – sage green CTA */
+  --primary: 25 20% 65%;             /* #a89e94 – warm neutral brown */
   --primary-foreground: 0 0% 100%;   /* Pure white text */
 
-  --secondary: 12 27% 75%;           /* #d3a38c – peachy neutral */
+  --secondary: 220 8% 85%;           /* #d4d6d8 – cool neutral gray */
   --secondary-foreground: 0 0% 0%;   /* Pure black text */
 
-  --accent: 36 40% 70%;              /* #c2b09c – tan/beige */
+  --accent: 35 15% 80%;              /* #cfc9c1 – beige neutral */
   --accent-foreground: 0 0% 0%;      /* Pure black text */
 
   --destructive: 0 84% 60%;
