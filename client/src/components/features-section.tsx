@@ -51,16 +51,17 @@ export default function FeaturesSection() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: index * 0.2 }}
               viewport={{ once: true }}
+              className="h-full"
             >
-              <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-2 border-0" style={{ padding: 'var(--space-3xl)' }}>
-                <CardContent className="p-0">
+              <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-2 border-0 h-full flex flex-col" style={{ padding: 'var(--space-3xl)', minHeight: '280px' }}>
+                <CardContent className="p-0 flex flex-col h-full">
                   <div className={`w-16 h-16 rounded-xl flex items-center justify-center ${feature.color}`} style={{ marginBottom: 'var(--space-lg)' }}>
                     <feature.icon className="h-8 w-8" />
                   </div>
-                  <h3 style={{ color: '#000000', marginBottom: 'var(--space-lg)' }}>
+                  <h3 style={{ color: '#000000', marginBottom: 'var(--space-lg)', fontSize: '18px', fontWeight: '600' }}>
                     {feature.title}
                   </h3>
-                  <p style={{ color: '#000000' }}>
+                  <p style={{ color: '#000000', fontSize: '14px', lineHeight: '1.6', flex: '1' }}>
                     {feature.description}
                   </p>
                 </CardContent>
