@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Rocket, Play } from "lucide-react";
 import { motion } from "framer-motion";
+import microscopeImage from "@assets/microscope-385364_1280.jpg";
 
 export default function HeroSection() {
   const scrollToSection = (sectionId: string) => {
@@ -11,8 +12,16 @@ export default function HeroSection() {
   };
 
   return (
-    <section className="full-width-bg section-spacing bg-white min-h-screen flex items-center">
-      <div className="container">
+    <section 
+      className="full-width-bg section-spacing min-h-screen flex items-center relative"
+      style={{
+        backgroundImage: `linear-gradient(rgba(245, 244, 242, 0.9), rgba(235, 232, 228, 0.9)), url(${microscopeImage})`,
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+        backgroundAttachment: 'fixed'
+      }}
+    >
+      <div className="container relative z-10">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
