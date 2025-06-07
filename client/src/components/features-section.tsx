@@ -25,21 +25,38 @@ const features = [
 
 export default function FeaturesSection() {
   return (
-    <section id="features" className="full-width-bg section-spacing" style={{ background: 'linear-gradient(135deg, #f5f4f2 0%, #ebe8e4 100%)' }}>
+    <section id="features" className="section section-wellness full-width">
       <div className="container">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
-          className="text-center"
-          style={{ marginBottom: 'var(--space-3xl)' }}
+          className="text-center content-block"
         >
-          <h2 style={{ color: '#000000', marginBottom: 'var(--space-lg)' }}>
-            Care that adapts to you
+          <h2 style={{ 
+            fontFamily: 'var(--font-primary)',
+            fontWeight: 'var(--weight-thin)',
+            fontSize: 'clamp(32px, 6vw, 48px)',
+            lineHeight: '1.2',
+            letterSpacing: '-0.01em',
+            color: '#000000',
+            textAlign: 'center',
+            marginBottom: 'var(--space-lg)'
+          }}>
+            Personalized Wellness Intelligence
           </h2>
-          <p style={{ color: '#000000', maxWidth: '48rem', margin: '0 auto' }}>
-            No tracking, No hassle! Your life, your data, your biomarkers - Ziqsy does the rest
+          <p style={{ 
+            fontFamily: 'var(--font-primary)',
+            fontWeight: 'var(--weight-thin)',
+            fontSize: 'clamp(16px, 2.5vw, 18px)',
+            lineHeight: '1.8',
+            letterSpacing: '0.01em',
+            color: '#000000',
+            maxWidth: '600px', 
+            margin: '0 auto'
+          }}>
+            Adaptive health plans that learn from your unique biomarkers, lifestyle patterns, and wellness goals.
           </p>
         </motion.div>
         
