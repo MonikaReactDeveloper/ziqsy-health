@@ -17,12 +17,7 @@ const features = [
     description: "We combine biomarkers, DNA, Ayurveda, and TCM for insights as unique as you.",
     color: "text-secondary bg-secondary/10"
   },
-  {
-    icon: TrendingUp,
-    title: "Success Probability",
-    description: "Clear metrics, smart tests, and real results, making your health goals within reach.",
-    color: "text-accent bg-accent/10"
-  },
+
   {
     icon: Brain,
     title: "Intelligent Adaptation",
