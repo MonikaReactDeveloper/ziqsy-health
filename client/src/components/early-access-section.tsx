@@ -93,37 +93,38 @@ export default function EarlyAccessSection() {
   return (
     <section id="early-access" className="full-width-bg section-spacing" style={{ background: 'linear-gradient(135deg, #f8f7f5 0%, #ebe9e6 100%)' }}>
       <div className="container">
-        <div className="grid grid-cols-1 lg:grid-cols-2" style={{ gap: 'var(--space-xl)' }}>
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8 lg:gap-12">
           {/* Early Adopter Signup */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
+            className="order-1 lg:order-1"
           >
-            <Card className="bg-white shadow-lg border-0">
-              <CardContent style={{ padding: 'var(--space-3xl)' }}>
-                <div className="text-center" style={{ marginBottom: 'var(--space-3xl)' }}>
-                  <h3 style={{ color: '#000000', marginBottom: 'var(--space-lg)' }}>
+            <Card className="bg-white shadow-lg border-0 h-full">
+              <CardContent className="p-4 md:p-6 lg:p-8 h-full flex flex-col">
+                <div className="text-center mb-6 md:mb-8 lg:mb-12">
+                  <h3 className="text-black mb-4 md:mb-6 text-lg md:text-xl font-semibold leading-tight">
                     Stop Wasting Time on Health Tracking
                   </h3>
-                  <p style={{ color: '#000000' }}>
+                  <p className="text-black text-sm md:text-base leading-relaxed">
                     Join early access for personalized health plans that automatically adapt to your life
                   </p>
                 </div>
                 
-                <form onSubmit={earlyAccessForm.handleSubmit(onEarlyAccessSubmit)} className="space-y-6">
-                  <div className="space-y-2">
-                    <Label htmlFor="earlyAccessEmail">Email Address</Label>
+                <form onSubmit={earlyAccessForm.handleSubmit(onEarlyAccessSubmit)} className="flex flex-col gap-4 md:gap-6 flex-1">
+                  <div className="flex flex-col gap-2">
+                    <Label htmlFor="earlyAccessEmail" className="text-black text-sm md:text-base">Email Address</Label>
                     <Input
                       id="earlyAccessEmail"
                       type="email"
                       placeholder="your.email@example.com"
                       {...earlyAccessForm.register("email")}
-                      className="h-12"
+                      className="h-10 md:h-12 text-sm md:text-base"
                     />
                     {earlyAccessForm.formState.errors.email && (
-                      <p className="text-sm text-red-600">
+                      <p className="text-xs md:text-sm text-red-600">
                         {earlyAccessForm.formState.errors.email.message}
                       </p>
                     )}
@@ -191,14 +192,15 @@ export default function EarlyAccessSection() {
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
             viewport={{ once: true }}
+            className="order-2 lg:order-2"
           >
-            <Card className="shadow-lg border-0" style={{ background: 'linear-gradient(135deg, #3a3835 0%, #2c2a27 100%)' }}>
-              <CardContent style={{ padding: 'var(--space-3xl)' }}>
-                <div className="text-center" style={{ marginBottom: 'var(--space-3xl)' }}>
-                  <h3 style={{ color: '#ffffff', marginBottom: 'var(--space-lg)' }}>
+            <Card className="shadow-lg border-0 h-full" style={{ background: 'linear-gradient(135deg, #3a3835 0%, #2c2a27 100%)' }}>
+              <CardContent className="p-4 md:p-6 lg:p-8 h-full flex flex-col">
+                <div className="text-center mb-6 md:mb-8 lg:mb-12">
+                  <h3 className="text-white mb-4 md:mb-6 text-lg md:text-xl font-semibold leading-tight">
                     Investor Interest
                   </h3>
-                  <p style={{ color: '#ffffff' }}>
+                  <p className="text-white text-sm md:text-base leading-relaxed">
                     Partner with us to revolutionize global health management
                   </p>
                 </div>
