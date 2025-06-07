@@ -1,10 +1,28 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Brain, Eye, Target, Activity, ChevronLeft, ChevronRight } from "lucide-react";
+import { Heart, Brain, TrendingUp, Eye, Target, Activity, ChevronLeft, ChevronRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { useRef, useState, useEffect } from "react";
 
 const features = [
+  {
+    icon: Heart,
+    title: "Auto-Updating Plans",
+    description: "We reads your schedule, follows your body, and updates your plan - so you can just live.",
+    color: "text-primary bg-primary/10"
+  },
+  {
+    icon: Brain,
+    title: "Multi-Modal Analysis",
+    description: "We combine biomarkers, DNA, Ayurveda, and TCM for insights as unique as you.",
+    color: "text-secondary bg-secondary/10"
+  },
+  {
+    icon: TrendingUp,
+    title: "Success Probability",
+    description: "Clear metrics, smart tests, and real results, making your health goals within reach.",
+    color: "text-accent bg-accent/10"
+  },
   {
     icon: Brain,
     title: "Intelligent Adaptation",
@@ -126,9 +144,11 @@ export default function FeaturesSection() {
                         </h3>
                       </div>
                       
-                      <p className="text-primary text-xs lg:text-sm font-medium mb-3 leading-tight">
-                        {feature.subtitle}
-                      </p>
+                      {feature.subtitle && (
+                        <p className="text-primary text-xs lg:text-sm font-medium mb-3 leading-tight">
+                          {feature.subtitle}
+                        </p>
+                      )}
                       
                       <p className="text-black/70 text-xs lg:text-sm leading-relaxed flex-1">
                         {feature.description}
