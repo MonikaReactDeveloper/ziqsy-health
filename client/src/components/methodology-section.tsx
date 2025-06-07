@@ -46,7 +46,7 @@ const benefits = [
 
 export default function MethodologySection() {
   return (
-    <section className="full-width-bg section-spacing relative" style={{ background: 'linear-gradient(135deg, #3a3835 0%, #2c2a27 100%)' }}>
+    <section id="methodology" className="full-width-bg section-spacing relative" style={{ background: 'linear-gradient(135deg, #3a3835 0%, #2c2a27 100%)' }}>
       {/* Top gradient fade to blend with features section */}
       <div className="absolute top-0 left-0 right-0 h-32 pointer-events-none z-10"
            style={{
