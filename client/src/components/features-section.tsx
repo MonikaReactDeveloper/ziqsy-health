@@ -150,10 +150,10 @@ export default function FeaturesSection() {
           style={{ marginBottom: 'var(--space-3xl)' }}
         >
           <h2 style={{ color: '#000000', marginBottom: 'var(--space-lg)' }}>
-            Care that adapts to you
+            Beyond Traditional Wellness
           </h2>
           <p style={{ color: '#000000', maxWidth: '48rem', margin: '0 auto' }}>
-            No tracking, No hassle! Your life, your data, your biomarkers - Ziqsy does the rest
+            Your life, your data, your biomarkers - Ziqsy does the rest
           </p>
         </motion.div>
         
