@@ -105,7 +105,7 @@ export default function EarlyAccessSection() {
               <CardContent className="p-4 md:p-6 lg:p-8 h-full flex flex-col">
                 <div className="text-center mb-6 md:mb-8 lg:mb-12">
                   <h3 className="text-black mb-4 md:mb-6 text-lg md:text-xl font-semibold leading-tight">
-                    Stop Wasting Time on Health Tracking
+                    Why Ziqsy?
                   </h3>
                   <p className="text-black text-sm md:text-base leading-relaxed">
                     Join early access for personalized health plans that automatically adapt to your life
