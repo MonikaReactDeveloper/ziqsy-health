@@ -19,7 +19,7 @@ export default function HeroSection() {
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         backgroundAttachment: 'fixed',
-        filter: 'blur(0.5px)'
+        filter: 'blur(3.5px)'
       }}
     >
       <div className="container relative z-10 pb-48">
