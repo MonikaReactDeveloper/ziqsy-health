@@ -68,11 +68,11 @@ export default function BlogSection() {
                 <div 
                   className="relative bg-cover bg-center bg-no-repeat h-full flex flex-col justify-end"
                   style={{ 
-                    backgroundImage: `linear-gradient(135deg, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.6) 100%), url(${post.image})`,
+                    backgroundImage: `linear-gradient(to top, rgba(255,255,255,0.95) 0%, rgba(255,255,255,0.7) 40%, rgba(255,255,255,0.1) 100%), url(${post.image})`,
                     minHeight: '400px'
                   }}
                 >
-                  <CardContent style={{ padding: 'var(--space-lg)', background: 'rgba(255,255,255,0.95)', backdropFilter: 'blur(10px)' }}>
+                  <CardContent style={{ padding: 'var(--space-lg)', background: 'linear-gradient(to top, rgba(255,255,255,0.98) 0%, rgba(255,255,255,0.85) 70%, rgba(255,255,255,0.3) 100%)', backdropFilter: 'blur(5px)' }}>
                     <div className="flex items-center justify-between" style={{ marginBottom: 'var(--space-md)' }}>
                       <Badge className={post.categoryColor}>
                         {post.category}
