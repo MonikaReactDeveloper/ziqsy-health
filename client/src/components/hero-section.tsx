@@ -13,15 +13,19 @@ export default function HeroSection() {
 
   return (
     <section 
-      className="full-width-bg section-spacing min-h-screen flex items-end relative"
-      style={{
-        backgroundImage: `url(${heroImage})`,
-        backgroundSize: 'cover',
-        backgroundPosition: 'center',
-        backgroundAttachment: 'fixed',
-        filter: 'blur(3.5px)'
-      }}
+      className="full-width-bg section-spacing min-h-screen flex items-end relative overflow-hidden"
     >
+      <div 
+        className="absolute inset-0"
+        style={{
+          backgroundImage: `url(${heroImage})`,
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          backgroundAttachment: 'fixed',
+          filter: 'blur(3.5px)',
+          transform: 'scale(1.1)'
+        }}
+      />
       <div className="container relative z-10 pb-48">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
