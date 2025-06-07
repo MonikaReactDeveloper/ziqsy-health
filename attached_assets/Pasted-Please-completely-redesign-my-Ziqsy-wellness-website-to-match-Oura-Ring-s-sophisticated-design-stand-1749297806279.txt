@@ -1,0 +1,278 @@
+Please completely redesign my Ziqsy wellness website to match Oura Ring's sophisticated design standards. Fix these critical issues:
+
+1. TYPOGRAPHY OVERHAUL (CRITICAL)
+Replace ALL fonts with this ultra-thin system:
+
+css
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400&display=swap');
+
+:root {
+  --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --weight-ultra-thin: 200;
+  --weight-thin: 300;
+  --weight-normal: 400;
+}
+
+/* NEVER use font-weight above 400 */
+h1 { 
+  font-family: var(--font-primary);
+  font-weight: var(--weight-ultra-thin);
+  font-size: clamp(48px, 8vw, 72px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+h2 { 
+  font-family: var(--font-primary);
+  font-weight: var(--weight-thin);
+  font-size: clamp(32px, 6vw, 48px);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+h3 { 
+  font-family: var(--font-primary);
+  font-weight: var(--weight-thin);
+  font-size: clamp(24px, 4vw, 32px);
+  line-height: 1.3;
+}
+
+p, span, div, a, button { 
+  font-family: var(--font-primary);
+  font-weight: var(--weight-thin);
+  font-size: clamp(16px, 2.5vw, 18px);
+  line-height: 1.8;
+  letter-spacing: 0.01em;
+}
+2. COLOR SYSTEM (STRICT RULES)
+ONLY use pure black (#000000) or pure white (#ffffff) for ALL text. NO gray colors allowed.
+
+css
+/* Text colors - NO EXCEPTIONS */
+.text-primary { color: #000000 !important; }
+.text-inverse { color: #ffffff !important; }
+
+/* Apply to all text elements */
+h1, h2, h3, h4, h5, h6, p, span, div, a, button, li {
+  color: #000000;
+}
+
+/* Background sections with proper text contrast */
+.section-light { 
+  background: #ffffff;
+  color: #000000;
+}
+
+.section-soft { 
+  background: linear-gradient(135deg, #f8fafb 0%, #e8f4f8 100%);
+  color: #000000;
+}
+
+.section-wellness { 
+  background: linear-gradient(45deg, #e8f5e8 0%, #f0f8f0 100%);
+  color: #000000;
+}
+
+.section-dark { 
+  background: #000000;
+  color: #ffffff;
+}
+
+.section-gradient { 
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #ffffff;
+}
+3. MATHEMATICAL SPACING SYSTEM
+Implement perfect spacing using 8px grid:
+
+css
+:root {
+  --space-xs: 8px;   --space-sm: 16px;  --space-md: 24px;
+  --space-lg: 32px;  --space-xl: 48px;  --space-2xl: 64px;
+  --space-3xl: 96px; --space-4xl: 120px; --space-5xl: 160px;
+}
+
+/* Section spacing */
+.section { 
+  padding: var(--space-4xl) 0; 
+}
+
+.section-hero { 
+  padding: var(--space-5xl) 0; 
+}
+
+/* Content spacing */
+.content-block { margin-bottom: var(--space-3xl); }
+.text-block { margin-bottom: var(--space-xl); }
+.element-gap { margin-bottom: var(--space-lg); }
+
+/* Mobile responsive spacing */
+@media (max-width: 768px) {
+  .section { padding: var(--space-2xl) 0; }
+  .section-hero { padding: var(--space-3xl) 0; }
+  .content-block { margin-bottom: var(--space-xl); }
+}
+4. LAYOUT & CONTAINER SYSTEM
+css
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-md);
+}
+
+.container-wide {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 var(--space-xl);
+}
+
+/* Full-width backgrounds */
+.full-width {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  padding-left: calc(50vw - 50%);
+  padding-right: calc(50vw - 50%);
+}
+
+/* Grid systems */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3xl);
+  align-items: center;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-2xl);
+}
+
+@media (max-width: 768px) {
+  .grid-2, .grid-3 {
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+  }
+}
+5. BUTTON & INTERACTIVE ELEMENTS
+css
+.btn-primary {
+  background: transparent;
+  border: 1px solid #000000;
+  color: #000000;
+  padding: var(--space-lg) var(--space-2xl);
+  font-family: var(--font-primary);
+  font-weight: var(--weight-thin);
+  font-size: 16px;
+  letter-spacing: 1px;
+  border-radius: 0;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-primary:hover {
+  background: #000000;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.btn-inverse {
+  border: 1px solid #ffffff;
+  color: #ffffff;
+}
+
+.btn-inverse:hover {
+  background: #ffffff;
+  color: #000000;
+}
+6. HTML STRUCTURE REQUIREMENTS
+Please restructure the HTML with this semantic structure:
+
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ziqsy - Guiding Your Wellness Effortlessly</title>
+</head>
+<body>
+  <!-- Hero Section -->
+  <section class="section-hero section-light full-width">
+    <div class="container">
+      <h1>Guiding Your Wellness<br>Effortlessly</h1>
+      <p class="text-block" style="max-width: 600px; margin-top: var(--space-lg);">
+        Transform your daily wellness journey with personalized insights 
+        that adapt to your unique lifestyle and goals.
+      </p>
+      <div style="margin-top: var(--space-2xl);">
+        <a href="#" class="btn-primary">Begin Your Journey</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="section section-wellness full-width">
+    <div class="container">
+      <h2 style="text-align: center;">Personalized Wellness Intelligence</h2>
+      <div class="grid-3" style="margin-top: var(--space-3xl);">
+        <!-- Feature items -->
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="section section-soft full-width">
+    <div class="container">
+      <h2 style="text-align: center;">Simple. Intuitive. Effective.</h2>
+      <!-- Content -->
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section section-dark full-width">
+    <div class="container" style="text-align: center;">
+      <h2>Ready to Transform Your Wellness?</h2>
+      <a href="#" class="btn-inverse" style="margin-top: var(--space-lg);">Get Started Today</a>
+    </div>
+  </section>
+</body>
+</html>
+7. SPECIFIC FIXES TO IMPLEMENT
+Remove ALL bold fonts - Replace with ultra-thin alternatives
+Eliminate any gray text - Only pure black or white allowed
+Increase ALL spacing by 100% - More breathing room everywhere
+Make backgrounds full-width - Use the full-width class
+Simplify navigation - Minimal, clean header
+Optimize mobile spacing - Ensure consistent proportions
+Add smooth transitions - 0.3s ease on all interactive elements
+Improve readability - Increase line-height to 1.8 for body text
+8. CONTENT IMPROVEMENTS
+Simplify messaging - Make headlines more direct and impactful
+Reduce text density - More white space between paragraphs
+Focus on wellness benefits - Emphasize health and lifestyle improvements
+Use action-oriented language - "Transform", "Discover", "Achieve"
+9. MOBILE OPTIMIZATION
+Ensure perfect responsive behavior:
+
+Test on 320px (mobile), 768px (tablet), 1200px (desktop)
+Maintain spacing proportions across all devices
+Optimize font sizes with clamp() functions
+Ensure touch-friendly button sizes (48px minimum)
+10. FINAL CHECKLIST
+After implementing changes, verify:
+
+ All text is pure black (#000) or white (#fff)
+ Fonts are ultra-thin (weight 200-400 max)
+ Spacing follows 8px grid system
+ Backgrounds stretch full-width
+ Mobile spacing feels proportional
+ Site feels calm and premium like Oura
+ Loading performance is optimized
+GOAL: Make Ziqsy feel like it was designed by the same team that created Oura's website - sophisticated, calming, and effortlessly premium.
+
+Please implement ALL of these changes and ensure the website achieves Oura-level design sophistication for a wellness brand.
+
