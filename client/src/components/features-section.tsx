@@ -43,15 +43,14 @@ const features = [
   },
   {
     icon: Activity,
-    title: "Pattern Detection & Deviation Analysis",
-    description: "Continuous tracking detects deviations from your optimal baseline for early intervention.",
+    title: "Pattern Detection",
+    description: "Tracks deviations from your optimal baseline for early intervention.",
     color: "text-primary bg-primary/10"
   },
   {
     icon: Shield,
     title: "Proactive Intervention",
-    description: "While traditional healthcare waits for disease to manifest, Ziqsy takes continuous preventive action, intercepting potential health issues before they develop.",
-    subtitle: "Prevention before symptoms appear",
+    description: "Takes continuous preventive action, intercepting potential health issues before they develop.",
     color: "text-secondary bg-secondary/10"
   }
 ];
