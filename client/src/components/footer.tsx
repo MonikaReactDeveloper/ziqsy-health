@@ -83,21 +83,8 @@ export default function Footer() {
             <h4 className="text-lg font-semibold mb-4">Company</h4>
             <ul className="space-y-2 text-slate-300">
               <li>
-                <button
-                  onClick={() => scrollToSection("blog")}
-                  className="hover:text-white transition-colors"
-                >
-                  Blog
-                </button>
-              </li>
-              <li>
                 <button className="hover:text-white transition-colors">
                   About
-                </button>
-              </li>
-              <li>
-                <button className="hover:text-white transition-colors">
-                  Careers
                 </button>
               </li>
               <li>
