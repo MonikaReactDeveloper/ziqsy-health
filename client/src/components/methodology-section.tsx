@@ -92,22 +92,22 @@ export default function MethodologySection() {
                   transition={{ duration: 0.6, delay: index * 0.1 }}
                   viewport={{ once: true }}
                 >
-                  <Card className="bg-white shadow-sm hover:shadow-md transition-all border-l-4 border-l-primary">
-                    <CardContent className="p-4 md:p-6">
-                      <div className="flex items-start gap-3 md:gap-4 lg:gap-6">
-                        <div className="bg-primary/10 p-2 md:p-3 rounded-lg flex-shrink-0">
-                          <method.icon className="h-4 w-4 md:h-5 md:w-5 lg:h-6 lg:w-6 text-primary" />
+                  <Card className="bg-white shadow-sm hover:shadow-md transition-all border-0 overflow-hidden">
+                    <CardContent className="p-0">
+                      <div className="flex items-stretch">
+                        <div className="bg-primary/5 p-4 md:p-6 flex items-center justify-center min-w-[60px] md:min-w-[80px]">
+                          <method.icon className="h-5 w-5 md:h-6 md:w-6 text-primary" />
                         </div>
-                        <div className="flex-1 min-w-0">
-                          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-2 md:mb-3">
-                            <h4 className="text-black text-sm md:text-base font-medium leading-tight">
+                        <div className="flex-1 p-4 md:p-6">
+                          <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-3">
+                            <h4 className="text-black text-sm md:text-base font-semibold leading-tight">
                               {method.title}
                             </h4>
-                            <Badge variant="secondary" className="text-xs self-start sm:self-center flex-shrink-0">
+                            <span className="text-xs font-medium text-primary/80 uppercase tracking-wide self-start">
                               {method.badge}
-                            </Badge>
+                            </span>
                           </div>
-                          <p className="text-black text-xs md:text-sm leading-relaxed">
+                          <p className="text-black/70 text-xs md:text-sm leading-relaxed">
                             {method.description}
                           </p>
                         </div>
