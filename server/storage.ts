@@ -9,6 +9,8 @@ import {
   type InvestorInterest,
   type InsertInvestorInterest
 } from "@shared/schema";
+import { db } from "./db";
+import { eq } from "drizzle-orm";
 
 export interface IStorage {
   getUser(id: number): Promise<User | undefined>;
@@ -23,80 +25,53 @@ export interface IStorage {
   getInvestorInterests(): Promise<InvestorInterest[]>;
 }
 
-export class MemStorage implements IStorage {
-  private users: Map<number, User>;
-  private earlyAccessSignups: Map<number, EarlyAccessSignup>;
-  private investorInterests: Map<number, InvestorInterest>;
-  private currentUserId: number;
-  private currentSignupId: number;
-  private currentInterestId: number;
-
-  constructor() {
-    this.users = new Map();
-    this.earlyAccessSignups = new Map();
-    this.investorInterests = new Map();
-    this.currentUserId = 1;
-    this.currentSignupId = 1;
-    this.currentInterestId = 1;
-  }
-
+export class DatabaseStorage implements IStorage {
   async getUser(id: number): Promise<User | undefined> {
-    return this.users.get(id);
+    const [user] = await db.select().from(users).where(eq(users.id, id));
+    return user || undefined;
   }
 
   async getUserByUsername(username: string): Promise<User | undefined> {
-    return Array.from(this.users.values()).find(
-      (user) => user.username === username,
-    );
+    const [user] = await db.select().from(users).where(eq(users.username, username));
+    return user || undefined;
   }
 
   async createUser(insertUser: InsertUser): Promise<User> {
-    const id = this.currentUserId++;
-    const user: User = { ...insertUser, id };
-    this.users.set(id, user);
+    const [user] = await db
+      .insert(users)
+      .values(insertUser)
+      .returning();
     return user;
   }
 
   async createEarlyAccessSignup(insertSignup: InsertEarlyAccessSignup): Promise<EarlyAccessSignup> {
-    const id = this.currentSignupId++;
-    const signup: EarlyAccessSignup = { 
-      id, 
-      email: insertSignup.email,
-      userType: insertSignup.userType,
-      newsletter: insertSignup.newsletter ?? false,
-      createdAt: new Date() 
-    };
-    this.earlyAccessSignups.set(id, signup);
+    const [signup] = await db
+      .insert(earlyAccessSignups)
+      .values(insertSignup)
+      .returning();
     return signup;
   }
 
   async getEarlyAccessSignups(): Promise<EarlyAccessSignup[]> {
-    return Array.from(this.earlyAccessSignups.values());
+    return await db.select().from(earlyAccessSignups);
   }
 
   async getEarlyAccessSignupByEmail(email: string): Promise<EarlyAccessSignup | undefined> {
-    return Array.from(this.earlyAccessSignups.values()).find(
-      (signup) => signup.email === email,
-    );
+    const [signup] = await db.select().from(earlyAccessSignups).where(eq(earlyAccessSignups.email, email));
+    return signup || undefined;
   }
 
   async createInvestorInterest(insertInterest: InsertInvestorInterest): Promise<InvestorInterest> {
-    const id = this.currentInterestId++;
-    const interest: InvestorInterest = { 
-      id, 
-      name: insertInterest.name,
-      email: insertInterest.email,
-      investmentRange: insertInterest.investmentRange,
-      message: insertInterest.message ?? null,
-      createdAt: new Date() 
-    };
-    this.investorInterests.set(id, interest);
+    const [interest] = await db
+      .insert(investorInterests)
+      .values(insertInterest)
+      .returning();
     return interest;
   }
 
   async getInvestorInterests(): Promise<InvestorInterest[]> {
-    return Array.from(this.investorInterests.values());
+    return await db.select().from(investorInterests);
   }
 }
 
-export const storage = new MemStorage();
+export const storage = new DatabaseStorage();
