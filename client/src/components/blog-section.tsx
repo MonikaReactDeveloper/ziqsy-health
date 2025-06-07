@@ -38,10 +38,16 @@ export default function BlogSection() {
   return (
     <section id="blog" className="full-width-bg section-spacing relative" style={{ background: 'linear-gradient(135deg, #e8e5e2 0%, #d4d0cc 100%)' }}>
       {/* Top gradient fade */}
-      <div className="absolute top-0 left-0 right-0 h-20 bg-gradient-to-b from-[rgba(248,247,245,1)] to-transparent pointer-events-none z-10"></div>
+      <div className="absolute top-0 left-0 right-0 h-32 pointer-events-none z-10"
+           style={{
+             background: 'linear-gradient(to bottom, rgba(248,247,245,0.95) 0%, rgba(248,247,245,0.7) 25%, rgba(248,247,245,0.3) 50%, rgba(248,247,245,0.1) 75%, transparent 100%)'
+           }}></div>
       
       {/* Bottom gradient fade */}
-      <div className="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-[rgba(248,247,245,1)] to-transparent pointer-events-none z-10"></div>
+      <div className="absolute bottom-0 left-0 right-0 h-32 pointer-events-none z-10"
+           style={{
+             background: 'linear-gradient(to top, rgba(248,247,245,0.95) 0%, rgba(248,247,245,0.7) 25%, rgba(248,247,245,0.3) 50%, rgba(248,247,245,0.1) 75%, transparent 100%)'
+           }}></div>
       
       <div className="container relative z-20">
         <motion.div 

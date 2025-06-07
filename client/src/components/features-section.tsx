@@ -27,10 +27,16 @@ export default function FeaturesSection() {
   return (
     <section id="features" className="full-width-bg section-spacing relative" style={{ background: 'linear-gradient(135deg, #f5f4f2 0%, #ebe8e4 100%)' }}>
       {/* Top gradient fade to blend with hero section */}
-      <div className="absolute top-0 left-0 right-0 h-20 bg-gradient-to-b from-[rgba(245,244,242,0.9)] to-transparent pointer-events-none z-10"></div>
+      <div className="absolute top-0 left-0 right-0 h-32 pointer-events-none z-10" 
+           style={{
+             background: 'linear-gradient(to bottom, rgba(245,244,242,0.95) 0%, rgba(245,244,242,0.7) 25%, rgba(245,244,242,0.3) 50%, rgba(245,244,242,0.1) 75%, transparent 100%)'
+           }}></div>
       
       {/* Bottom gradient fade to blend with methodology section */}
-      <div className="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-[rgba(58,56,53,1)] to-transparent pointer-events-none z-10"></div>
+      <div className="absolute bottom-0 left-0 right-0 h-32 pointer-events-none z-10"
+           style={{
+             background: 'linear-gradient(to top, rgba(58,56,53,0.95) 0%, rgba(58,56,53,0.7) 25%, rgba(58,56,53,0.3) 50%, rgba(58,56,53,0.1) 75%, transparent 100%)'
+           }}></div>
       
       <div className="container relative z-20">
         <motion.div 
