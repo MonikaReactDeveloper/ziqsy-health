@@ -133,28 +133,28 @@ export default function FeaturesSection() {
                   whileInView={{ opacity: 1, x: 0 }}
                   transition={{ duration: 0.8, delay: index * 0.1 }}
                   viewport={{ once: true }}
-                  className="flex-shrink-0 w-[170px] h-[170px] md:w-[187px] md:h-[187px]"
+                  className="flex-shrink-0 w-[170px] h-[170px]"
                 >
                   <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 border-0 h-full aspect-square">
-                    <CardContent className="p-4 lg:p-5 h-full flex flex-col justify-between">
+                    <CardContent className="p-4 h-full flex flex-col justify-between">
                       {/* Icon and title in one line */}
                       <div className="flex items-center gap-3">
-                        <div className={`w-8 h-8 lg:w-9 lg:h-9 rounded-lg flex items-center justify-center ${feature.color} flex-shrink-0`}>
-                          <feature.icon className="h-4 w-4 lg:h-4 lg:w-4" />
+                        <div className={`w-8 h-8 rounded-lg flex items-center justify-center ${feature.color} flex-shrink-0`}>
+                          <feature.icon className="h-4 w-4" />
                         </div>
-                        <h3 className="text-black text-sm lg:text-base font-semibold leading-tight">
+                        <h3 className="text-black text-sm font-semibold leading-tight">
                           {feature.title}
                         </h3>
                       </div>
                       
                       <div className="mb-3">
                         {feature.subtitle && (
-                          <p className="text-primary text-xs lg:text-sm font-medium mb-3 leading-tight">
+                          <p className="text-primary text-xs font-medium mb-3 leading-tight">
                             {feature.subtitle}
                           </p>
                         )}
                         
-                        <p className="text-black/70 text-xs lg:text-sm leading-relaxed">
+                        <p className="text-black/70 text-xs leading-relaxed">
                           {feature.description}
                         </p>
                       </div>
