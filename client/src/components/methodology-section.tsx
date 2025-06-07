@@ -50,7 +50,7 @@ export default function MethodologySection() {
       {/* Bottom gradient fade to blend with videos section */}
       <div className="absolute bottom-0 left-0 right-0 h-32 pointer-events-none z-10"
            style={{
-             background: 'linear-gradient(to top, rgba(248,247,245,0.95) 0%, rgba(248,247,245,0.7) 25%, rgba(248,247,245,0.3) 50%, rgba(248,247,245,0.1) 75%, transparent 100%)'
+             background: 'linear-gradient(to top, rgba(237,232,224,0.95) 0%, rgba(237,232,224,0.7) 25%, rgba(237,232,224,0.3) 50%, rgba(237,232,224,0.1) 75%, transparent 100%)'
            }}></div>
       
       <div className="container relative z-20">
