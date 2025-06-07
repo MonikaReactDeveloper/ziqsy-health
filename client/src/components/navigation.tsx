@@ -1,10 +1,21 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Menu } from "lucide-react";
 
 export default function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const isScrolled = window.scrollY > 20;
+      setScrolled(isScrolled);
+    };
+
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
 
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
@@ -18,25 +29,25 @@ export default function Navigation() {
     <>
       <button
         onClick={() => scrollToSection("features")}
-        className="text-pure-black hover:text-primary px-3 py-2 rounded-md text-sm transition-colors"
+        className="text-black hover:text-primary px-3 py-2 rounded-md text-sm transition-colors"
       >
         Features
       </button>
       <button
         onClick={() => scrollToSection("videos")}
-        className="text-pure-black hover:text-primary px-3 py-2 rounded-md text-sm transition-colors"
+        className="text-black hover:text-primary px-3 py-2 rounded-md text-sm transition-colors"
       >
         Videos
       </button>
       <button
         onClick={() => scrollToSection("blog")}
-        className="text-pure-black hover:text-primary px-3 py-2 rounded-md text-sm transition-colors"
+        className="text-black hover:text-primary px-3 py-2 rounded-md text-sm transition-colors"
       >
         Blog
       </button>
       <Button
         onClick={() => scrollToSection("early-access")}
-        className="bg-primary text-pure-white hover:bg-[#7e5b48]"
+        className="bg-primary text-white hover:opacity-90"
       >
         Join Beta
       </Button>
@@ -44,44 +55,49 @@ export default function Navigation() {
   );
 
   return (
-    <nav className="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-white/20">
+    <nav 
+      className={`fixed top-0 w-full z-50 transition-all duration-300 ${
+        scrolled 
+          ? 'backdrop-blur-md border-b border-black/10' 
+          : 'border-b border-transparent'
+      }`}
+      style={{
+        backgroundColor: scrolled 
+          ? 'rgba(126, 91, 72, 0.15)' 
+          : 'rgba(126, 91, 72, 0.05)'
+      }}
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <div className="flex items-center">
-            <h1 className="text-2xl font-bold bg-gradient-to-r from-[#d3a38c] to-[#7e5b48] bg-clip-text text-transparent font-serif-modern flex items-center">
+            <h1 className="text-2xl font-bold text-black font-serif-modern flex items-center">
               <span>Z</span><span className="relative inline-block w-2.5 h-5">
                 <svg className="absolute inset-0 w-full h-full" viewBox="0 0 12 24" fill="none">
                   {/* DNA double helix with more pronounced twisting */}
                   <path d="M2 0 Q6 3 10 6 Q6 9 2 12 Q6 15 10 18 Q6 21 2 24" 
-                        stroke="url(#dnaGradient)" strokeWidth="1.2" fill="none" strokeLinecap="round"/>
+                        stroke="#000000" strokeWidth="1.2" fill="none" strokeLinecap="round"/>
                   <path d="M10 0 Q6 3 2 6 Q6 9 10 12 Q6 15 2 18 Q6 21 10 24" 
-                        stroke="url(#dnaGradient)" strokeWidth="1.2" fill="none" strokeLinecap="round"/>
+                        stroke="#000000" strokeWidth="1.2" fill="none" strokeLinecap="round"/>
                   {/* Base pair rungs with slight curves */}
-                  <path d="M4 3 Q6 2.8 8 3" stroke="url(#dnaGradient)" strokeWidth="0.8" opacity="0.8" fill="none"/>
-                  <path d="M6 6 Q6 5.8 6 6" stroke="url(#dnaGradient)" strokeWidth="0.8" opacity="0.8" fill="none"/>
-                  <path d="M4 9 Q6 9.2 8 9" stroke="url(#dnaGradient)" strokeWidth="0.8" opacity="0.8" fill="none"/>
-                  <path d="M6 12 Q6 11.8 6 12" stroke="url(#dnaGradient)" strokeWidth="0.8" opacity="0.8" fill="none"/>
-                  <path d="M4 15 Q6 14.8 8 15" stroke="url(#dnaGradient)" strokeWidth="0.8" opacity="0.8" fill="none"/>
-                  <path d="M6 18 Q6 18.2 6 18" stroke="url(#dnaGradient)" strokeWidth="0.8" opacity="0.8" fill="none"/>
-                  <path d="M4 21 Q6 21.2 8 21" stroke="url(#dnaGradient)" strokeWidth="0.8" opacity="0.8" fill="none"/>
+                  <path d="M4 3 Q6 2.8 8 3" stroke="#000000" strokeWidth="0.8" opacity="0.8" fill="none"/>
+                  <path d="M6 6 Q6 5.8 6 6" stroke="#000000" strokeWidth="0.8" opacity="0.8" fill="none"/>
+                  <path d="M4 9 Q6 9.2 8 9" stroke="#000000" strokeWidth="0.8" opacity="0.8" fill="none"/>
+                  <path d="M6 12 Q6 11.8 6 12" stroke="#000000" strokeWidth="0.8" opacity="0.8" fill="none"/>
+                  <path d="M4 15 Q6 14.8 8 15" stroke="#000000" strokeWidth="0.8" opacity="0.8" fill="none"/>
+                  <path d="M6 18 Q6 18.2 6 18" stroke="#000000" strokeWidth="0.8" opacity="0.8" fill="none"/>
+                  <path d="M4 21 Q6 21.2 8 21" stroke="#000000" strokeWidth="0.8" opacity="0.8" fill="none"/>
                   {/* Junction points */}
-                  <circle cx="4" cy="3" r="0.4" fill="url(#dnaGradient)"/>
-                  <circle cx="8" cy="3" r="0.4" fill="url(#dnaGradient)"/>
-                  <circle cx="6" cy="6" r="0.4" fill="url(#dnaGradient)"/>
-                  <circle cx="4" cy="9" r="0.4" fill="url(#dnaGradient)"/>
-                  <circle cx="8" cy="9" r="0.4" fill="url(#dnaGradient)"/>
-                  <circle cx="6" cy="12" r="0.4" fill="url(#dnaGradient)"/>
-                  <circle cx="4" cy="15" r="0.4" fill="url(#dnaGradient)"/>
-                  <circle cx="8" cy="15" r="0.4" fill="url(#dnaGradient)"/>
-                  <circle cx="6" cy="18" r="0.4" fill="url(#dnaGradient)"/>
-                  <circle cx="4" cy="21" r="0.4" fill="url(#dnaGradient)"/>
-                  <circle cx="8" cy="21" r="0.4" fill="url(#dnaGradient)"/>
-                  <defs>
-                    <linearGradient id="dnaGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                      <stop offset="0%" stopColor="#d3a38c"/>
-                      <stop offset="100%" stopColor="#7e5b48"/>
-                    </linearGradient>
-                  </defs>
+                  <circle cx="4" cy="3" r="0.4" fill="#000000"/>
+                  <circle cx="8" cy="3" r="0.4" fill="#000000"/>
+                  <circle cx="6" cy="6" r="0.4" fill="#000000"/>
+                  <circle cx="4" cy="9" r="0.4" fill="#000000"/>
+                  <circle cx="8" cy="9" r="0.4" fill="#000000"/>
+                  <circle cx="6" cy="12" r="0.4" fill="#000000"/>
+                  <circle cx="4" cy="15" r="0.4" fill="#000000"/>
+                  <circle cx="8" cy="15" r="0.4" fill="#000000"/>
+                  <circle cx="6" cy="18" r="0.4" fill="#000000"/>
+                  <circle cx="4" cy="21" r="0.4" fill="#000000"/>
+                  <circle cx="8" cy="21" r="0.4" fill="#000000"/>
                 </svg>
               </span><span>QSY</span>
             </h1>
@@ -97,7 +113,7 @@ export default function Navigation() {
             <Sheet open={isOpen} onOpenChange={setIsOpen}>
               <SheetTrigger asChild>
                 <Button variant="ghost" size="icon">
-                  <Menu className="h-6 w-6" />
+                  <Menu className="h-6 w-6 text-black" />
                 </Button>
               </SheetTrigger>
               <SheetContent side="right" className="w-[300px] sm:w-[400px]">
