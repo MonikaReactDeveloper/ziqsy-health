@@ -54,7 +54,7 @@ export default function BlogSection() {
           </p>
         </motion.div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3" style={{ gap: 'var(--space-3xl)' }}>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 grid-rows-1" style={{ gap: 'var(--space-3xl)' }}>
           {blogPosts.map((post, index) => (
             <motion.article
               key={post.id}
@@ -62,34 +62,36 @@ export default function BlogSection() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: index * 0.2 }}
               viewport={{ once: true }}
+              className="h-full"
             >
-              <Card className="bg-white overflow-hidden shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-2 border-0">
-                <div className="relative">
-                  <img 
-                    src={post.image} 
-                    alt={post.title} 
-                    className="w-full h-48 object-cover object-top"
-                  />
+              <Card className="bg-white overflow-hidden shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-2 border-0 h-full relative">
+                <div 
+                  className="relative bg-cover bg-center bg-no-repeat h-full flex flex-col justify-end"
+                  style={{ 
+                    backgroundImage: `linear-gradient(135deg, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.6) 100%), url(${post.image})`,
+                    minHeight: '400px'
+                  }}
+                >
+                  <CardContent style={{ padding: 'var(--space-lg)', background: 'rgba(255,255,255,0.95)', backdropFilter: 'blur(10px)' }}>
+                    <div className="flex items-center justify-between" style={{ marginBottom: 'var(--space-md)' }}>
+                      <Badge className={post.categoryColor}>
+                        {post.category}
+                      </Badge>
+                      <span style={{ color: '#000000', fontSize: '14px' }}>
+                        {post.date}
+                      </span>
+                    </div>
+                    <h3 style={{ color: '#000000', marginBottom: 'var(--space-md)', fontSize: '18px', fontWeight: '600' }}>
+                      {post.title}
+                    </h3>
+                    <p style={{ color: '#000000', marginBottom: 'var(--space-lg)', fontSize: '14px', lineHeight: '1.6' }}>
+                      {post.excerpt}
+                    </p>
+                    <button className="text-primary font-semibold hover:opacity-80 transition-colors flex items-center" style={{ color: 'hsl(var(--primary))' }}>
+                      Read More <ArrowRight className="ml-1 h-4 w-4" />
+                    </button>
+                  </CardContent>
                 </div>
-                <CardContent style={{ padding: 'var(--space-lg)' }}>
-                  <div className="flex items-center justify-between" style={{ marginBottom: 'var(--space-md)' }}>
-                    <Badge className={post.categoryColor}>
-                      {post.category}
-                    </Badge>
-                    <span style={{ color: '#000000', fontSize: '14px' }}>
-                      {post.date}
-                    </span>
-                  </div>
-                  <h3 style={{ color: '#000000', marginBottom: 'var(--space-md)' }}>
-                    {post.title}
-                  </h3>
-                  <p style={{ color: '#000000', marginBottom: 'var(--space-lg)' }}>
-                    {post.excerpt}
-                  </p>
-                  <button className="text-primary font-semibold hover:opacity-80 transition-colors flex items-center" style={{ color: 'hsl(var(--primary))' }}>
-                    Read More <ArrowRight className="ml-1 h-4 w-4" />
-                  </button>
-                </CardContent>
               </Card>
             </motion.article>
           ))}
