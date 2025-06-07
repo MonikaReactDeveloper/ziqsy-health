@@ -93,7 +93,10 @@ export default function Navigation() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <div className="flex items-center">
-            <h1 className={`text-2xl font-bold ${scrolled ? 'text-white' : 'text-black'} font-serif-modern flex items-center transition-colors`}>
+            <button 
+              onClick={() => scrollToSection("hero")}
+              className={`text-2xl font-bold ${scrolled ? 'text-white' : 'text-black'} font-serif-modern flex items-center transition-colors hover:opacity-80`}
+            >
               <span>Z</span><span className="relative inline-block w-2.5 h-5">
                 <svg className="absolute inset-0 w-full h-full" viewBox="0 0 12 24" fill="none">
                   {/* DNA double helix with more pronounced twisting */}
@@ -123,7 +126,7 @@ export default function Navigation() {
                   <circle cx="8" cy="21" r="0.4" fill={scrolled ? "#ffffff" : "#000000"}/>
                 </svg>
               </span><span>QSY</span>
-            </h1>
+            </button>
           </div>
           
           {/* Center Navigation */}
