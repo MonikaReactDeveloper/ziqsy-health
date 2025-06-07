@@ -2,7 +2,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Heart, Brain, TrendingUp, ChevronLeft, ChevronRight } from "lucide-react";
 import { motion } from "framer-motion";
-import { useRef } from "react";
+import { useRef, useState, useEffect } from "react";
 
 const features = [
   {
@@ -27,6 +27,25 @@ const features = [
 
 export default function FeaturesSection() {
   const scrollContainerRef = useRef<HTMLDivElement>(null);
+  const [canScrollLeft, setCanScrollLeft] = useState(false);
+  const [canScrollRight, setCanScrollRight] = useState(true);
+
+  const checkScrollPosition = () => {
+    if (scrollContainerRef.current) {
+      const { scrollLeft, scrollWidth, clientWidth } = scrollContainerRef.current;
+      setCanScrollLeft(scrollLeft > 0);
+      setCanScrollRight(scrollLeft < scrollWidth - clientWidth - 10);
+    }
+  };
+
+  useEffect(() => {
+    const container = scrollContainerRef.current;
+    if (container) {
+      container.addEventListener('scroll', checkScrollPosition);
+      checkScrollPosition(); // Initial check
+      return () => container.removeEventListener('scroll', checkScrollPosition);
+    }
+  }, []);
 
   const scrollLeft = () => {
     if (scrollContainerRef.current) {
@@ -91,35 +110,15 @@ export default function FeaturesSection() {
           ))}
         </div>
 
-        {/* Mobile: Horizontal scroll with arrows */}
-        <div className="md:hidden relative">
-          {/* Left Arrow */}
-          <Button
-            onClick={scrollLeft}
-            variant="outline"
-            size="icon"
-            className="absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-white/90 backdrop-blur-sm border-gray-200 shadow-md hover:bg-white"
-          >
-            <ChevronLeft className="h-4 w-4" />
-          </Button>
-
-          {/* Right Arrow */}
-          <Button
-            onClick={scrollRight}
-            variant="outline"
-            size="icon"
-            className="absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-white/90 backdrop-blur-sm border-gray-200 shadow-md hover:bg-white"
-          >
-            <ChevronRight className="h-4 w-4" />
-          </Button>
-
+        {/* Mobile: Horizontal scroll with arrows at bottom */}
+        <div className="md:hidden">
           {/* Scrollable container */}
           <div 
             ref={scrollContainerRef}
-            className="overflow-x-auto scrollbar-hide"
+            className="overflow-x-auto scrollbar-hide mb-4"
             style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
           >
-            <div className="flex gap-4 pb-4 px-8" style={{ width: 'max-content' }}>
+            <div className="flex gap-4 pb-4" style={{ width: 'max-content' }}>
               {features.map((feature, index) => (
                 <motion.div
                   key={feature.title}
@@ -150,6 +149,31 @@ export default function FeaturesSection() {
                 </motion.div>
               ))}
             </div>
+          </div>
+
+          {/* Navigation arrows at bottom */}
+          <div className="flex justify-center gap-4">
+            {canScrollLeft && (
+              <Button
+                onClick={scrollLeft}
+                variant="outline"
+                size="icon"
+                className="bg-white/90 backdrop-blur-sm border-gray-200 shadow-md hover:bg-white"
+              >
+                <ChevronLeft className="h-4 w-4" />
+              </Button>
+            )}
+
+            {canScrollRight && (
+              <Button
+                onClick={scrollRight}
+                variant="outline"
+                size="icon"
+                className="bg-white/90 backdrop-blur-sm border-gray-200 shadow-md hover:bg-white"
+              >
+                <ChevronRight className="h-4 w-4" />
+              </Button>
+            )}
           </div>
         </div>
       </div>
