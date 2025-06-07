@@ -1,5 +1,4 @@
 import { Button } from "@/components/ui/button";
-import { Twitter, Linkedin, Instagram } from "lucide-react";
 
 export default function Footer() {
   const scrollToSection = (sectionId: string) => {
@@ -54,17 +53,7 @@ export default function Footer() {
             <p className="text-slate-300 mb-6 max-w-md">
               Empowering individuals to take control of their health journey through intelligent technology and personalized insights.
             </p>
-            <div className="flex space-x-4">
-              <Button variant="ghost" size="icon" className="bg-slate-800 hover:bg-slate-700">
-                <Twitter className="h-5 w-5 text-secondary" />
-              </Button>
-              <Button variant="ghost" size="icon" className="bg-slate-800 hover:bg-slate-700">
-                <Linkedin className="h-5 w-5 text-secondary" />
-              </Button>
-              <Button variant="ghost" size="icon" className="bg-slate-800 hover:bg-slate-700">
-                <Instagram className="h-5 w-5 text-secondary" />
-              </Button>
-            </div>
+
           </div>
           
           <div>
@@ -86,16 +75,7 @@ export default function Footer() {
                   Demo
                 </button>
               </li>
-              <li>
-                <button className="hover:text-white transition-colors">
-                  Pricing
-                </button>
-              </li>
-              <li>
-                <button className="hover:text-white transition-colors">
-                  API
-                </button>
-              </li>
+
             </ul>
           </div>
           
