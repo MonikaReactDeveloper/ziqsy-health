@@ -91,7 +91,7 @@ export default function EarlyAccessSection() {
   };
 
   return (
-    <section id="early-access" className="full-width-bg section-spacing" style={{ background: 'linear-gradient(135deg, #f8f7f5 0%, #ebe9e6 100%)' }}>
+    <section id="early-access" className="section section-dark full-width">
       <div className="container">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8 lg:gap-12">
           {/* Early Adopter Signup */}
@@ -105,10 +105,24 @@ export default function EarlyAccessSection() {
             <Card className="bg-white shadow-lg border-0 h-full">
               <CardContent className="p-4 md:p-6 lg:p-8 h-full flex flex-col">
                 <div className="text-center mb-6 md:mb-8 lg:mb-12">
-                  <h3 className="text-black mb-4 md:mb-6 text-lg md:text-xl font-semibold leading-tight">
-                    Stop Wasting Time on Health Tracking
+                  <h3 style={{ 
+                    fontFamily: 'var(--font-primary)',
+                    fontWeight: 'var(--weight-thin)',
+                    fontSize: 'clamp(24px, 4vw, 32px)',
+                    lineHeight: '1.3',
+                    color: '#ffffff',
+                    marginBottom: 'var(--space-lg)'
+                  }}>
+                    Ready to Transform Your Wellness?
                   </h3>
-                  <p className="text-black text-sm md:text-base leading-relaxed">
+                  <p style={{ 
+                    fontFamily: 'var(--font-primary)',
+                    fontWeight: 'var(--weight-thin)',
+                    fontSize: 'clamp(16px, 2.5vw, 18px)',
+                    lineHeight: '1.8',
+                    letterSpacing: '0.01em',
+                    color: '#ffffff'
+                  }}>
                     Join early access for personalized health plans that automatically adapt to your life
                   </p>
                 </div>

@@ -7,30 +7,30 @@ import { motion } from "framer-motion";
 const blogPosts = [
   {
     id: 1,
-    title: "Why Your Health Plan Should Adapt to Your Schedule",
-    excerpt: "Traditional health tracking fails because it doesn't fit real life. Learn how dynamic, calendar-integrated plans deliver better results.",
-    category: "Personalization",
-    categoryColor: "bg-primary/10 text-primary",
+    title: "Adaptive Health Plans That Follow Your Life",
+    excerpt: "Discover how personalized wellness strategies seamlessly integrate with your daily routine for sustainable health outcomes.",
+    category: "Wellness",
+    categoryColor: "bg-white/80 text-black",
     date: "Dec 15, 2024",
-    image: "/diary-image.jpg"
+    image: "@assets/diary-2116244_1280.jpg"
   },
   {
     id: 2,
-    title: "The Future of Biomarker-Based Medicine",
-    excerpt: "How combining traditional wisdom from Ayurveda and TCM with modern genetics creates precision health plans tailored to you.",
+    title: "Precision Medicine Through Biomarker Analysis",
+    excerpt: "Advanced testing methods reveal unique health patterns, enabling targeted interventions for optimal wellness results.",
     category: "Science",
-    categoryColor: "bg-secondary/10 text-secondary",
+    categoryColor: "bg-white/80 text-black", 
     date: "Dec 12, 2024",
-    image: "/microscope-image.jpg"
+    image: "@assets/microscope-385364_1280.jpg"
   },
   {
     id: 3,
-    title: "Beyond Wearables: Visual Health Analysis",
-    excerpt: "Advanced imaging and AI-powered visual analysis reveal health patterns that traditional tracking methods miss entirely.",
-    category: "Technology",
-    categoryColor: "bg-accent/10 text-accent",
-    date: "Dec 10, 2024",
-    image: "/eye-image.jpg"
+    title: "Visual Health Assessment Technology",
+    excerpt: "Next-generation imaging analysis provides comprehensive health insights beyond traditional monitoring approaches.",
+    category: "Innovation",
+    categoryColor: "bg-white/80 text-black",
+    date: "Dec 10, 2024", 
+    image: "@assets/eye-2681783_1280.jpg"
   }
 ];
 

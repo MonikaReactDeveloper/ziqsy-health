@@ -60,7 +60,7 @@ export default function FeaturesSection() {
           </p>
         </motion.div>
         
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 lg:gap-12">
+        <div className="grid-3" style={{ marginTop: 'var(--space-3xl)' }}>
           {features.map((feature, index) => (
             <motion.div
               key={feature.title}
@@ -68,19 +68,55 @@ export default function FeaturesSection() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: index * 0.2 }}
               viewport={{ once: true }}
-              className="h-full"
             >
-              <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-2 border-0 h-full flex flex-col p-6 md:p-8 lg:p-12" style={{ minHeight: '280px' }}>
-                <CardContent className="p-0 flex flex-col h-full">
-                  <div className={`w-12 h-12 md:w-16 md:h-16 rounded-xl flex items-center justify-center ${feature.color} mb-4 md:mb-6`}>
-                    <feature.icon className="h-6 w-6 md:h-8 md:w-8" />
+              <Card className="bg-white border-0" style={{ 
+                minHeight: '300px',
+                boxShadow: '0 1px 3px rgba(0,0,0,0.1)',
+                transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)'
+              }}>
+                <CardContent style={{ 
+                  padding: 'var(--space-2xl)', 
+                  height: '100%', 
+                  display: 'flex', 
+                  flexDirection: 'column',
+                  textAlign: 'center'
+                }}>
+                  <div style={{ 
+                    padding: 'var(--space-lg)', 
+                    borderRadius: '50%', 
+                    backgroundColor: '#f8fafb', 
+                    marginBottom: 'var(--space-xl)',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    alignSelf: 'center',
+                    width: '80px',
+                    height: '80px'
+                  }}>
+                    <feature.icon style={{ height: '32px', width: '32px', color: '#000000' }} />
                   </div>
-                  <h3 className="text-black mb-4 md:mb-6 text-base md:text-lg font-semibold">
-                    {feature.title}
-                  </h3>
-                  <p className="text-black text-sm md:text-base leading-relaxed flex-1">
-                    {feature.description}
-                  </p>
+                  <div style={{ flex: '1', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+                    <h3 style={{ 
+                      fontFamily: 'var(--font-primary)',
+                      fontWeight: 'var(--weight-thin)',
+                      fontSize: 'clamp(20px, 3vw, 24px)',
+                      lineHeight: '1.3',
+                      color: '#000000',
+                      marginBottom: 'var(--space-lg)'
+                    }}>
+                      {feature.title}
+                    </h3>
+                    <p style={{ 
+                      fontFamily: 'var(--font-primary)',
+                      fontWeight: 'var(--weight-thin)',
+                      fontSize: 'clamp(14px, 2vw, 16px)',
+                      lineHeight: '1.8',
+                      letterSpacing: '0.01em',
+                      color: '#000000'
+                    }}>
+                      {feature.description}
+                    </p>
+                  </div>
                 </CardContent>
               </Card>
             </motion.div>
