@@ -31,21 +31,21 @@ const features = [
     textColor: "text-white"
   },
   {
-    icon: Target,
-    title: "Body Type + Ethnic Intelligence Engine",
-    subtitle: "Finally, Health That Fits Your Heritage",
-    description: "REVOLUTIONARY: Different bodies, different rules. The first platform adapting interventions to your body type, ethnic background, and gender-specific risks. Stop forcing your Korean metabolism to follow Mediterranean diets.",
-    color: "text-accent bg-accent/10",
-    bgImage: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
-    textColor: "text-white"
-  },
-  {
     icon: Zap,
     title: "Longevity Autopilot",
     subtitle: "Time-Saving Health for Busy Legends",
     description: "GAME-CHANGER: Time kills more health goals than genetics. Ziqsy automates the research, testing, planning, and tracking—saving you 10+ hours weekly while keeping you younger, stronger, sharper.",
     color: "text-primary bg-primary/10",
     bgImage: doctorImage,
+    textColor: "text-white"
+  },
+  {
+    icon: Target,
+    title: "Body Type + Ethnic Intelligence Engine",
+    subtitle: "Finally, Health That Fits Your Heritage",
+    description: "REVOLUTIONARY: Different bodies, different rules. The first platform adapting interventions to your body type, ethnic background, and gender-specific risks. Stop forcing your Korean metabolism to follow Mediterranean diets.",
+    color: "text-accent bg-accent/10",
+    bgImage: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
     textColor: "text-white"
   },
   {
