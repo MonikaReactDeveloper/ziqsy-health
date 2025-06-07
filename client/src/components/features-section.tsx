@@ -143,8 +143,8 @@ export default function FeaturesSection() {
             <div className="flex gap-4 pb-4" style={{ width: 'max-content' }}>
               {features.map((feature, index) => {
                 const isHovered = hoveredIndex === index;
-                const baseWidth = "w-[200px]";
-                const expandedWidth = "w-[400px]";
+                const baseWidth = "w-[180px]";
+                const expandedWidth = "w-[350px]";
                 
                 return (
                   <motion.div
@@ -153,42 +153,50 @@ export default function FeaturesSection() {
                     whileInView={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.8, delay: index * 0.1 }}
                     viewport={{ once: true }}
-                    className={`flex-shrink-0 h-[300px] transition-all duration-300 ${isHovered ? expandedWidth : baseWidth}`}
+                    className={`flex-shrink-0 h-[250px] transition-all duration-300 ${isHovered ? expandedWidth : baseWidth}`}
                     onMouseEnter={() => setHoveredIndex(index)}
                     onMouseLeave={() => setHoveredIndex(null)}
                   >
-                    <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 border-0 h-full">
-                      <CardContent className="p-6 h-full flex flex-col">
-                        {/* Icon and title */}
-                        <div className="flex items-center gap-3 mb-4">
-                          <div className={`w-10 h-10 rounded-lg flex items-center justify-center ${feature.color} flex-shrink-0`}>
-                            <feature.icon className="h-5 w-5" />
+                    <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 border-0 h-full overflow-hidden">
+                      <CardContent className="p-4 h-full flex flex-col">
+                        {/* Icon and title - always visible */}
+                        <div className="flex flex-col items-center text-center mb-4">
+                          <div className={`w-12 h-12 rounded-lg flex items-center justify-center ${feature.color} mb-3`}>
+                            <feature.icon className="h-6 w-6" />
                           </div>
-                          <h3 className="text-black text-lg font-bold leading-tight">
+                          <h3 className="text-black text-sm font-bold leading-tight">
                             {feature.title}
                           </h3>
                         </div>
                         
-                        {/* Subtitle - always visible */}
-                        <p className="text-primary text-sm font-semibold mb-3 leading-tight">
-                          {feature.subtitle}
-                        </p>
+                        {/* Expandable content - only shown on hover */}
+                        {isHovered && (
+                          <motion.div
+                            initial={{ opacity: 0, y: 10 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            transition={{ duration: 0.2 }}
+                            className="flex-1 overflow-hidden"
+                          >
+                            {/* Subtitle */}
+                            <p className="text-primary text-xs font-semibold mb-3 leading-tight text-center">
+                              {feature.subtitle}
+                            </p>
+                            
+                            {/* Description */}
+                            <div className="overflow-y-auto max-h-[120px] scrollbar-thin scrollbar-thumb-gray-300">
+                              <p className="text-black/70 text-xs leading-relaxed">
+                                {feature.description}
+                              </p>
+                            </div>
+                          </motion.div>
+                        )}
                         
-                        {/* Description - shown fully on hover, truncated otherwise */}
-                        <div className="flex-1 overflow-hidden">
-                          <p className={`text-black/70 text-sm leading-relaxed transition-all duration-300 ${
-                            isHovered 
-                              ? 'line-clamp-none' 
-                              : 'line-clamp-3'
-                          }`}>
-                            {feature.description}
-                          </p>
-                        </div>
-                        
-                        {/* Hover indicator */}
+                        {/* Hover indicator for non-hovered state */}
                         {!isHovered && (
-                          <div className="mt-2 text-xs text-primary/60 font-medium">
-                            Hover to read more...
+                          <div className="mt-auto text-center">
+                            <div className="text-xs text-primary/60 font-medium">
+                              Hover for details
+                            </div>
                           </div>
                         )}
                       </CardContent>
