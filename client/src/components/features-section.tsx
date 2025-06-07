@@ -1,6 +1,6 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Heart, Brain, TrendingUp, Eye, Target, Activity, ChevronLeft, ChevronRight } from "lucide-react";
+import { Heart, Brain, TrendingUp, Eye, Target, Activity, Shield, ChevronLeft, ChevronRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { useRef, useState, useEffect } from "react";
 
@@ -26,30 +26,37 @@ const features = [
   {
     icon: Brain,
     title: "Intelligent Adaptation",
-    description: "Ziqsy continuously adapts your personalized health improvement plan based on your unique biology, lifestyle patterns, and daily schedule, ensuring optimal results even when life gets in the way.",
-    subtitle: "Your health plan that evolves with you",
+    description: "Ziqsy personalizes your health strategy based on your unique biology and daily patterns.",
+    subtitle: "Health plans that evolve with your lifestyle",
     color: "text-primary bg-primary/10"
   },
   {
     icon: Eye,
     title: "Visual Biomarker Tracking",
-    description: "Proprietary AI analyzes facial features, skin tone, tongue appearance, and other visual indicators to detect subtle health changes that conventional tests often overlook.",
-    subtitle: "Seeing what traditional tests miss",
+    description: "AI analyzes facial features and visual biomarkers to identify subtle health changes early.",
+    subtitle: "Detecting what traditional tests overlook",
     color: "text-secondary bg-secondary/10"
   },
   {
     icon: Target,
     title: "Personalized Response Prediction",
-    description: "Advanced algorithms predict how your unique body will respond to specific interventions with unprecedented accuracy, eliminating the guesswork from your health journey.",
+    description: "Advanced algorithms predict how your body will respond to specific treatments with precision.",
     subtitle: "Interventions tailored to your biology",
     color: "text-accent bg-accent/10"
   },
   {
     icon: Activity,
     title: "Pattern Detection & Deviation Analysis",
-    description: "Tracks subtle variations across multiple health markers and identifies when your body begins drifting from your personal \"best state\" long before clinical symptoms appear.",
-    subtitle: "Catching issues before they become problems",
+    description: "Continuous tracking detects deviations from your optimal baseline for early intervention.",
+    subtitle: "Identifying issues before symptoms emerge",
     color: "text-primary bg-primary/10"
+  },
+  {
+    icon: Shield,
+    title: "Proactive Intervention",
+    description: "While traditional healthcare waits for disease to manifest, Ziqsy takes continuous preventive action, intercepting potential health issues before they develop.",
+    subtitle: "Prevention before symptoms appear",
+    color: "text-secondary bg-secondary/10"
   }
 ];
 
