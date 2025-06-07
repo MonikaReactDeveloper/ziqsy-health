@@ -42,9 +42,17 @@ export default function FeaturesSection() {
     const container = scrollContainerRef.current;
     if (container) {
       container.addEventListener('scroll', checkScrollPosition);
-      checkScrollPosition(); // Initial check
+      // Initial check with timeout to ensure DOM is ready
+      setTimeout(checkScrollPosition, 100);
       return () => container.removeEventListener('scroll', checkScrollPosition);
     }
+  }, []);
+
+  // Also check on window resize
+  useEffect(() => {
+    const handleResize = () => checkScrollPosition();
+    window.addEventListener('resize', handleResize);
+    return () => window.removeEventListener('resize', handleResize);
   }, []);
 
   const scrollLeft = () => {
@@ -152,28 +160,30 @@ export default function FeaturesSection() {
           </div>
 
           {/* Navigation arrows at bottom */}
-          <div className="flex justify-center gap-4">
-            {canScrollLeft && (
-              <Button
-                onClick={scrollLeft}
-                variant="outline"
-                size="icon"
-                className="bg-white/90 backdrop-blur-sm border-gray-200 shadow-md hover:bg-white"
-              >
-                <ChevronLeft className="h-4 w-4" />
-              </Button>
-            )}
+          <div className="flex justify-center gap-4 mt-2">
+            <Button
+              onClick={scrollLeft}
+              variant="outline"
+              size="icon"
+              className={`bg-white border-gray-300 shadow-lg hover:bg-gray-50 transition-all ${
+                !canScrollLeft ? 'opacity-50 cursor-not-allowed' : 'hover:shadow-xl'
+              }`}
+              disabled={!canScrollLeft}
+            >
+              <ChevronLeft className="h-5 w-5 text-gray-700" />
+            </Button>
 
-            {canScrollRight && (
-              <Button
-                onClick={scrollRight}
-                variant="outline"
-                size="icon"
-                className="bg-white/90 backdrop-blur-sm border-gray-200 shadow-md hover:bg-white"
-              >
-                <ChevronRight className="h-4 w-4" />
-              </Button>
-            )}
+            <Button
+              onClick={scrollRight}
+              variant="outline"
+              size="icon"
+              className={`bg-white border-gray-300 shadow-lg hover:bg-gray-50 transition-all ${
+                !canScrollRight ? 'opacity-50 cursor-not-allowed' : 'hover:shadow-xl'
+              }`}
+              disabled={!canScrollRight}
+            >
+              <ChevronRight className="h-5 w-5 text-gray-700" />
+            </Button>
           </div>
         </div>
       </div>
