@@ -27,24 +27,6 @@ export default function Navigation() {
 
   const NavLinks = () => (
     <>
-      <button
-        onClick={() => scrollToSection("features")}
-        className="text-black hover:text-primary px-3 py-2 rounded-md text-sm transition-colors"
-      >
-        Features
-      </button>
-      <button
-        onClick={() => scrollToSection("videos")}
-        className="text-black hover:text-primary px-3 py-2 rounded-md text-sm transition-colors"
-      >
-        Videos
-      </button>
-      <button
-        onClick={() => scrollToSection("blog")}
-        className="text-black hover:text-primary px-3 py-2 rounded-md text-sm transition-colors"
-      >
-        Blog
-      </button>
       <Button
         onClick={() => scrollToSection("early-access")}
         className="bg-primary text-white hover:opacity-90"
