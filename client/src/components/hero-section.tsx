@@ -37,7 +37,7 @@ export default function HeroSection() {
           <p style={{ color: '#000000', marginBottom: 'var(--space-3xl)', maxWidth: '48rem', margin: '0 auto var(--space-3xl) auto' }}>
             No time for health? Ziqsy syncs with your life - Dynamic plans that follow your routine, not fight it
           </p>
-          <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
+          <div className="flex justify-center items-center">
             <Button 
               onClick={() => scrollToSection("early-access")}
               className="bg-primary hover:bg-[#7e5b48] transition-all transform hover:scale-105 shadow-lg"
@@ -45,15 +45,6 @@ export default function HeroSection() {
             >
               <Rocket className="mr-2 h-5 w-5" />
               Join Early Access
-            </Button>
-            <Button 
-              onClick={() => scrollToSection("videos")}
-              variant="outline"
-              className="border-black hover:bg-black transition-all"
-              style={{ color: '#000000', padding: 'var(--space-lg) var(--space-3xl)', fontSize: '18px', borderColor: '#000000' }}
-            >
-              <Play className="mr-2 h-5 w-5" />
-              Watch Demo
             </Button>
           </div>
         </motion.div>
