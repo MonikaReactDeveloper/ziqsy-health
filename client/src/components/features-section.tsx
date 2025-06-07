@@ -3,10 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Globe, Dna, Target, Zap, Microscope, Shield, AlertTriangle, Sparkles, Smartphone, ChevronLeft, ChevronRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { useRef, useState, useEffect } from "react";
-import microscopeImage from "@assets/microscope-385364_1280.jpg";
-import eyeImage from "@assets/eye-2681783_1280.jpg";
-import diaryImage from "@assets/diary-2116244_1280.jpg";
-import tasksImage from "@assets/tasks-4026398_1280.jpg";
+import { ArrowRight } from "lucide-react";
 
 const features = [
   {
@@ -15,7 +12,7 @@ const features = [
     subtitle: "East Meets West, Personalized to YOU",
     description: "WORLD'S FIRST: The only longevity system combining cutting-edge science with 5,000-year-old Ayurveda and Traditional Chinese Medicine. Tailored to your body type, DNA, and ethnic background—because generic health advice is dead.",
     color: "text-primary bg-primary/10",
-    bgImage: microscopeImage,
+    bgImage: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
     textColor: "text-white"
   },
   {
@@ -24,7 +21,7 @@ const features = [
     subtitle: "Your Genes Command Your Results",
     description: "BREAKTHROUGH: Your genetics control how you metabolize everything. Ziqsy automatically factors YOUR DNA and pharmacogenomics into every single recommendation. No more supplement roulette—just what works for YOUR biology.",
     color: "text-secondary bg-secondary/10",
-    bgImage: eyeImage,
+    bgImage: "https://images.unsplash.com/photo-1576670159805-381ccreate8b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
     textColor: "text-white"
   },
   {
@@ -33,8 +30,8 @@ const features = [
     subtitle: "Finally, Health That Fits Your Heritage",
     description: "REVOLUTIONARY: Different bodies, different rules. The first platform adapting interventions to your body type, ethnic background, and gender-specific risks. Stop forcing your Korean metabolism to follow Mediterranean diets.",
     color: "text-accent bg-accent/10",
-    bgImage: diaryImage,
-    textColor: "text-black"
+    bgImage: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    textColor: "text-white"
   },
   {
     icon: Zap,
@@ -42,8 +39,8 @@ const features = [
     subtitle: "Time-Saving Health for Busy Legends",
     description: "GAME-CHANGER: Time kills more health goals than genetics. Ziqsy automates the research, testing, planning, and tracking—saving you 10+ hours weekly while keeping you younger, stronger, sharper.",
     color: "text-primary bg-primary/10",
-    bgImage: tasksImage,
-    textColor: "text-black"
+    bgImage: "https://images.unsplash.com/photo-1551601651-2a8555f1a136?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    textColor: "text-white"
   },
   {
     icon: Microscope,
@@ -51,7 +48,7 @@ const features = [
     subtitle: "Proof Your Body Can't Argue With",
     description: "INDUSTRY FIRST: Stop guessing, start proving. Essential biomarker testing included in your subscription—discover which supplements, nutrition, and therapies actually move the needle for YOUR unique biology.",
     color: "text-secondary bg-secondary/10",
-    bgImage: microscopeImage,
+    bgImage: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
     textColor: "text-white"
   },
   {
@@ -60,7 +57,7 @@ const features = [
     subtitle: "Doctor-Level Safety, Consumer-Level Ease",
     description: "NEVER BEFORE: Every recommendation cross-checked against your medications, conditions, and existing protocols. Drug interactions flagged, doctor consultations triggered when needed—like having a medical team in your pocket.",
     color: "text-accent bg-accent/10",
-    bgImage: eyeImage,
+    bgImage: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
     textColor: "text-white"
   },
   {
@@ -69,8 +66,8 @@ const features = [
     subtitle: "Catch Problems Before They Catch You",
     description: "BREAKTHROUGH TECH: Your personal early warning system. Ziqsy flags health risks and triggers interventions months before you'd visit a doctor. Prevention isn't just better—it's everything.",
     color: "text-primary bg-primary/10",
-    bgImage: diaryImage,
-    textColor: "text-black"
+    bgImage: "https://images.unsplash.com/photo-1559757175-0eb30cd8c063?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    textColor: "text-white"
   },
   {
     icon: Sparkles,
@@ -78,8 +75,8 @@ const features = [
     subtitle: "Look Incredible, Feel Unstoppable",
     description: "TOTAL TRANSFORMATION: Beyond basic weight loss. Optimize skin radiance, body composition, mental clarity, energy levels, and stress resilience. Become the best version of yourself—inside, outside, everywhere.",
     color: "text-secondary bg-secondary/10",
-    bgImage: tasksImage,
-    textColor: "text-black"
+    bgImage: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    textColor: "text-white"
   },
   {
     icon: Smartphone,
@@ -87,7 +84,7 @@ const features = [
     subtitle: "Your Data, Actually Working for You",
     description: "NEXT-LEVEL: Connect Oura, Garmin, Apple Watch, and more. Ziqsy transforms your device data into personalized interventions that deliver results—not just pretty dashboards that collect dust.",
     color: "text-accent bg-accent/10",
-    bgImage: microscopeImage,
+    bgImage: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
     textColor: "text-white"
   }
 ];
@@ -175,7 +172,7 @@ export default function FeaturesSection() {
                     whileInView={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.8, delay: index * 0.1 }}
                     viewport={{ once: true }}
-                    className={`flex-shrink-0 h-[262px] transition-all duration-300 ${isHovered ? expandedWidth : baseWidth}`}
+                    className={`flex-shrink-0 h-[301px] transition-all duration-300 ${isHovered ? expandedWidth : baseWidth}`}
                     onMouseEnter={() => setHoveredIndex(index)}
                     onMouseLeave={() => setHoveredIndex(null)}
                   >
@@ -230,12 +227,14 @@ export default function FeaturesSection() {
                         
                         {/* Title at bottom when not hovered */}
                         {!isHovered && (
-                          <div className="mt-auto text-center">
-                            <h3 className={`${feature.textColor} text-sm font-bold leading-tight mb-2 drop-shadow-md`}>
-                              {feature.title}
-                            </h3>
-                            <div className={`text-xs font-medium drop-shadow-md ${feature.textColor === 'text-white' ? 'text-white/80' : 'text-black/80'}`}>
-                              Hover for details
+                          <div className="mt-auto relative">
+                            <div className="text-center">
+                              <h3 className={`${feature.textColor} text-sm font-bold leading-tight mb-2 drop-shadow-md`}>
+                                {feature.title}
+                              </h3>
+                            </div>
+                            <div className="absolute bottom-0 right-0 w-6 h-6 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center">
+                              <ArrowRight className={`h-3 w-3 ${feature.textColor}`} />
                             </div>
                           </div>
                         )}
