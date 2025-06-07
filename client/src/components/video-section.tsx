@@ -41,7 +41,7 @@ export default function VideoSection() {
           style={{ marginBottom: 'var(--space-3xl)' }}
         >
           <h2 style={{ color: '#000000', marginBottom: 'var(--space-lg)' }}>
-            See Ziqsy in Action
+            See Ziqsy in Action.......Coming Soon
           </h2>
           <p style={{ color: '#000000', maxWidth: '48rem', margin: '0 auto' }}>
             Discover how Ziqsy transforms your health management experience
