@@ -87,7 +87,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
           email: signup.email,
           userType: signup.userType,
           newsletter: signup.newsletter ? "Yes" : "No",
-          createdAt: signup.createdAt.toISOString().split('T')[0]
+          createdAt: signup.createdAt?.toISOString().split('T')[0] || ""
         });
       });
 
@@ -97,7 +97,6 @@ export async function registerRoutes(app: Express): Promise<Server> {
         { header: "ID", key: "id", width: 10 },
         { header: "Name", key: "name", width: 25 },
         { header: "Email", key: "email", width: 30 },
-        { header: "Investment Range", key: "investmentRange", width: 20 },
         { header: "Message", key: "message", width: 40 },
         { header: "Created At", key: "createdAt", width: 20 }
       ];
@@ -107,9 +106,8 @@ export async function registerRoutes(app: Express): Promise<Server> {
           id: interest.id,
           name: interest.name,
           email: interest.email,
-          investmentRange: interest.investmentRange,
           message: interest.message || "",
-          createdAt: interest.createdAt.toISOString().split('T')[0]
+          createdAt: interest.createdAt?.toISOString().split('T')[0] || ""
         });
       });
 

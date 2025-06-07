@@ -20,7 +20,6 @@ export const investorInterests = pgTable("investor_interests", {
   id: serial("id").primaryKey(),
   name: text("name").notNull(),
   email: text("email").notNull(),
-  investmentRange: text("investment_range").notNull(),
   message: text("message"),
   createdAt: timestamp("created_at").defaultNow(),
 });
@@ -38,6 +37,9 @@ export const insertEarlyAccessSignupSchema = createInsertSchema(earlyAccessSignu
 export const insertInvestorInterestSchema = createInsertSchema(investorInterests).omit({
   id: true,
   createdAt: true,
+}).extend({
+  name: z.string().min(1, "Name is required"),
+  email: z.string().email("Valid email is required"),
 });
 
 export type InsertUser = z.infer<typeof insertUserSchema>;

@@ -35,7 +35,6 @@ export default function EarlyAccessSection() {
     defaultValues: {
       name: "",
       email: "",
-      investmentRange: "",
       message: "",
     },
   });
@@ -208,7 +207,7 @@ export default function EarlyAccessSection() {
                 <form onSubmit={investorForm.handleSubmit(onInvestorSubmit)} className="space-y-6">
                   <div className="space-y-2">
                     <Label htmlFor="investorName" className="text-slate-300">
-                      Full Name / Organization
+                      Full Name / Organization <span className="text-red-400">*</span>
                     </Label>
                     <Input
                       id="investorName"
@@ -225,7 +224,7 @@ export default function EarlyAccessSection() {
                   
                   <div className="space-y-2">
                     <Label htmlFor="investorEmail" className="text-slate-300">
-                      Contact Email
+                      Contact Email <span className="text-red-400">*</span>
                     </Label>
                     <Input
                       id="investorEmail"
@@ -237,31 +236,6 @@ export default function EarlyAccessSection() {
                     {investorForm.formState.errors.email && (
                       <p className="text-sm text-red-400">
                         {investorForm.formState.errors.email.message}
-                      </p>
-                    )}
-                  </div>
-                  
-                  <div className="space-y-2">
-                    <Label htmlFor="investmentRange" className="text-slate-300">
-                      Investment Range
-                    </Label>
-                    <Select 
-                      value={investorForm.watch("investmentRange")} 
-                      onValueChange={(value) => investorForm.setValue("investmentRange", value)}
-                    >
-                      <SelectTrigger className="h-12 bg-slate-700 border-slate-600 text-white">
-                        <SelectValue placeholder="Select range" />
-                      </SelectTrigger>
-                      <SelectContent>
-                        <SelectItem value="50k-250k">$50K - $250K</SelectItem>
-                        <SelectItem value="250k-1m">$250K - $1M</SelectItem>
-                        <SelectItem value="1m-5m">$1M - $5M</SelectItem>
-                        <SelectItem value="5m+">$5M+</SelectItem>
-                      </SelectContent>
-                    </Select>
-                    {investorForm.formState.errors.investmentRange && (
-                      <p className="text-sm text-red-400">
-                        {investorForm.formState.errors.investmentRange.message}
                       </p>
                     )}
                   </div>
