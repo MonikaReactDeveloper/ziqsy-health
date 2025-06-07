@@ -133,28 +133,28 @@ export default function FeaturesSection() {
                   whileInView={{ opacity: 1, x: 0 }}
                   transition={{ duration: 0.8, delay: index * 0.1 }}
                   viewport={{ once: true }}
-                  className="flex-shrink-0 w-[140px] h-[140px] sm:w-[160px] sm:h-[160px] md:w-[170px] md:h-[170px] lg:w-[180px] lg:h-[180px]"
+                  className="flex-shrink-0 w-[160px] h-[160px] sm:w-[180px] sm:h-[180px] md:w-[190px] md:h-[190px] lg:w-[200px] lg:h-[200px]"
                 >
                   <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 border-0 h-full aspect-square">
-                    <CardContent className="p-3 sm:p-3.5 md:p-4 lg:p-4.5 h-full flex flex-col justify-between">
+                    <CardContent className="p-4 sm:p-4 md:p-5 lg:p-5 h-full flex flex-col justify-between">
                       {/* Icon and title in one line */}
-                      <div className="flex items-center gap-2 sm:gap-2.5 md:gap-3 lg:gap-3">
-                        <div className={`w-6 h-6 sm:w-7 sm:h-7 md:w-8 md:h-8 lg:w-9 lg:h-9 rounded-lg flex items-center justify-center ${feature.color} flex-shrink-0`}>
-                          <feature.icon className="h-3 w-3 sm:h-3.5 sm:w-3.5 md:h-4 md:w-4 lg:h-4.5 lg:w-4.5" />
+                      <div className="flex items-center gap-3 mb-1">
+                        <div className={`w-8 h-8 sm:w-8 sm:h-8 md:w-9 md:h-9 lg:w-9 lg:h-9 rounded-lg flex items-center justify-center ${feature.color} flex-shrink-0`}>
+                          <feature.icon className="h-4 w-4 sm:h-4 sm:w-4 md:h-4.5 md:w-4.5 lg:h-5 lg:w-5" />
                         </div>
-                        <h3 className="text-black text-xs sm:text-sm md:text-sm lg:text-base font-semibold leading-tight">
+                        <h3 className="text-black text-sm sm:text-sm md:text-sm lg:text-base font-semibold leading-tight">
                           {feature.title}
                         </h3>
                       </div>
                       
-                      <div className="mb-2 sm:mb-2.5 md:mb-3 lg:mb-3">
+                      <div className="mb-3">
                         {feature.subtitle && (
-                          <p className="text-primary text-[10px] sm:text-xs md:text-xs lg:text-sm font-medium mb-2 sm:mb-2.5 md:mb-3 lg:mb-3 leading-tight">
+                          <p className="text-primary text-xs sm:text-xs md:text-sm lg:text-sm font-medium mb-3 leading-tight">
                             {feature.subtitle}
                           </p>
                         )}
                         
-                        <p className="text-black/70 text-[10px] sm:text-xs md:text-xs lg:text-sm leading-relaxed">
+                        <p className="text-black/70 text-xs sm:text-xs md:text-sm lg:text-sm leading-relaxed">
                           {feature.description}
                         </p>
                       </div>
