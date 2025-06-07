@@ -43,7 +43,7 @@ export default function FeaturesSection() {
           </p>
         </motion.div>
         
-        <div className="grid grid-cols-1 md:grid-cols-3" style={{ gap: 'var(--space-3xl)' }}>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 lg:gap-12">
           {features.map((feature, index) => (
             <motion.div
               key={feature.title}
@@ -53,15 +53,15 @@ export default function FeaturesSection() {
               viewport={{ once: true }}
               className="h-full"
             >
-              <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-2 border-0 h-full flex flex-col" style={{ padding: 'var(--space-3xl)', minHeight: '280px' }}>
+              <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-2 border-0 h-full flex flex-col p-6 md:p-8 lg:p-12" style={{ minHeight: '280px' }}>
                 <CardContent className="p-0 flex flex-col h-full">
-                  <div className={`w-16 h-16 rounded-xl flex items-center justify-center ${feature.color}`} style={{ marginBottom: 'var(--space-lg)' }}>
-                    <feature.icon className="h-8 w-8" />
+                  <div className={`w-12 h-12 md:w-16 md:h-16 rounded-xl flex items-center justify-center ${feature.color} mb-4 md:mb-6`}>
+                    <feature.icon className="h-6 w-6 md:h-8 md:w-8" />
                   </div>
-                  <h3 style={{ color: '#000000', marginBottom: 'var(--space-lg)', fontSize: '18px', fontWeight: '600' }}>
+                  <h3 className="text-black mb-4 md:mb-6 text-base md:text-lg font-semibold">
                     {feature.title}
                   </h3>
-                  <p style={{ color: '#000000', fontSize: '14px', lineHeight: '1.6', flex: '1' }}>
+                  <p className="text-black text-sm md:text-base leading-relaxed flex-1">
                     {feature.description}
                   </p>
                 </CardContent>
