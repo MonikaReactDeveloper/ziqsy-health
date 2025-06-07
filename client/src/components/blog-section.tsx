@@ -36,19 +36,19 @@ const blogPosts = [
 
 export default function BlogSection() {
   return (
-    <section id="blog" className="py-20 bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="blog" className="full-width-bg section-spacing" style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)' }}>
+      <div className="container">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
-          className="text-center mb-16"
+          className="text-center content-spacing"
         >
-          <h2 className="text-4xl font-bold text-slate-800 mb-4 font-serif-modern">
+          <h2 className="text-pure-white content-spacing">
             Personalized Health Insights
           </h2>
-          <p className="text-xl text-slate-600 max-w-3xl mx-auto">
+          <p className="text-pure-white max-w-3xl mx-auto">
             Discover how modern science meets traditional wisdom to create health plans that actually work for your lifestyle
           </p>
         </motion.div>

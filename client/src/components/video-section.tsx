@@ -25,19 +25,26 @@ export default function VideoSection() {
   };
 
   return (
-    <section id="videos" className="py-20 bg-gradient-to-br from-slate-50 to-neutral">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section 
+      id="videos" 
+      className="full-width-bg section-spacing bg-cover bg-center bg-no-repeat relative"
+      style={{
+        backgroundImage: "url('https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&h=1200')"
+      }}
+    >
+      <div className="absolute inset-0 bg-black/70"></div>
+      <div className="container relative z-10">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
-          className="text-center mb-16"
+          className="text-center content-spacing"
         >
-          <h2 className="text-4xl font-bold text-slate-800 mb-4 font-serif-modern">
+          <h2 className="text-pure-white content-spacing">
             See Ziqsy in Action
           </h2>
-          <p className="text-xl text-slate-600 max-w-3xl mx-auto">
+          <p className="text-pure-white max-w-3xl mx-auto">
             Discover how Ziqsy transforms your health management experience
           </p>
         </motion.div>
@@ -49,7 +56,7 @@ export default function VideoSection() {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <div className="relative bg-slate-900 rounded-2xl overflow-hidden shadow-2xl">
+            <div className="relative bg-white rounded-2xl overflow-hidden shadow-2xl">
               <img 
                 src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=450" 
                 alt="Health technology demonstration video thumbnail" 
@@ -77,10 +84,10 @@ export default function VideoSection() {
               >
                 <Card className="bg-white shadow-md hover:shadow-lg transition-all">
                   <CardContent className="p-6">
-                    <h3 className="text-lg font-semibold text-slate-800 mb-2">
+                    <h3 className="text-pure-black mb-2">
                       {card.title}
                     </h3>
-                    <p className="text-slate-600">
+                    <p className="text-pure-black">
                       {card.description}
                     </p>
                   </CardContent>

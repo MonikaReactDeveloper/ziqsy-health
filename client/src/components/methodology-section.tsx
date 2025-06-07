@@ -40,19 +40,19 @@ const benefits = [
 
 export default function MethodologySection() {
   return (
-    <section className="py-20 bg-gradient-to-br from-slate-50 to-neutral">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="full-width-bg section-spacing bg-slate-900">
+      <div className="container">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
-          className="text-center mb-16"
+          className="text-center content-spacing"
         >
-          <h2 className="text-4xl font-bold text-slate-800 mb-4 font-serif-modern">
+          <h2 className="text-pure-white content-spacing">
             Why Time is No Longer a Barrier
           </h2>
-          <p className="text-xl text-slate-600 max-w-4xl mx-auto">
+          <p className="text-pure-white max-w-4xl mx-auto">
             Health is personal, but traditional methods take too long. Ziqsy uses smart science and automation to deliver effortless, evolving health plans that fit your life.
           </p>
         </motion.div>
@@ -65,7 +65,7 @@ export default function MethodologySection() {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <h3 className="text-2xl font-bold text-slate-800 mb-8 flex items-center font-serif-modern">
+            <h3 className="text-pure-white mb-8 flex items-center">
               <TestTube className="mr-3 h-6 w-6 text-primary" />
               Our Multi-Modal Approach
             </h3>
@@ -86,14 +86,14 @@ export default function MethodologySection() {
                         </div>
                         <div className="flex-1">
                           <div className="flex items-center justify-between mb-2">
-                            <h4 className="text-lg font-semibold text-slate-800 font-inter">
+                            <h4 className="text-pure-black">
                               {method.title}
                             </h4>
                             <Badge variant="secondary" className="text-xs">
                               {method.badge}
                             </Badge>
                           </div>
-                          <p className="text-slate-600">
+                          <p className="text-pure-black">
                             {method.description}
                           </p>
                         </div>
@@ -112,11 +112,11 @@ export default function MethodologySection() {
             transition={{ duration: 0.8, delay: 0.2 }}
             viewport={{ once: true }}
           >
-            <h3 className="text-2xl font-bold text-slate-800 mb-8 flex items-center font-serif-modern">
+            <h3 className="text-pure-white mb-8 flex items-center">
               <Clock className="mr-3 h-6 w-6 text-secondary" />
               Effortless Health Management
             </h3>
-            <Card className="bg-gradient-to-br from-secondary/5 to-primary/5 border-0 shadow-lg">
+            <Card className="bg-white border-0 shadow-lg">
               <CardContent className="p-8">
                 <div className="space-y-6">
                   {benefits.map((benefit, index) => (
@@ -129,7 +129,7 @@ export default function MethodologySection() {
                       className="flex items-start space-x-3"
                     >
                       <div className="bg-primary rounded-full w-2 h-2 mt-2 flex-shrink-0"></div>
-                      <p className="text-slate-700 leading-relaxed">
+                      <p className="text-pure-black leading-relaxed">
                         {benefit}
                       </p>
                     </motion.div>
@@ -141,13 +141,13 @@ export default function MethodologySection() {
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.8, delay: 0.6 }}
                   viewport={{ once: true }}
-                  className="mt-8 p-6 bg-white/60 rounded-xl"
+                  className="mt-8 p-6 bg-gray-50 rounded-xl"
                 >
                   <div className="flex items-center space-x-3 mb-3">
                     <Calendar className="h-5 w-5 text-accent" />
-                    <h4 className="font-semibold text-slate-800">Smart Scheduling</h4>
+                    <h4 className="text-pure-black">Smart Scheduling</h4>
                   </div>
-                  <p className="text-slate-600 text-sm">
+                  <p className="text-pure-black text-sm">
                     Ziqsy handles test scheduling, tracks results, and updates your health plan with no effort or input needed from you.
                   </p>
                 </motion.div>
