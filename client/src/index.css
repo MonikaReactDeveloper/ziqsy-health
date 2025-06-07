@@ -1,73 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
-  --background: 40 36% 96%;          /* #f6f3ee – soft beige */
-  --foreground: 24 14% 12%;          /* #2a2a2a – rich text color */
+  /* Oura-inspired spacing system */
+  --space-xs: 8px;
+  --space-sm: 16px; 
+  --space-md: 24px;
+  --space-lg: 32px;
+  --space-xl: 48px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 120px;
 
-  --muted: 28 23% 85%;               /* #d3c5b2 – light taupe */
-  --muted-foreground: 25 5% 45%;     /* #7a5842 – warm brown text */
+  /* Pure color system - only black and white text */
+  --text-light: 0 0% 0%;             /* Pure black #000000 */
+  --text-dark: 0 0% 100%;            /* Pure white #ffffff */
+  
+  /* Background colors (can be any color) */
+  --background: 0 0% 100%;           /* Pure white */
+  --foreground: 0 0% 0%;             /* Pure black */
 
-  --popover: 40 36% 96%;
-  --popover-foreground: 24 14% 12%;
+  --muted: 210 20% 96%;              /* Light background */
+  --muted-foreground: 0 0% 0%;       /* Pure black */
 
-  --card: 40 36% 96%;
-  --card-foreground: 24 14% 12%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 0% 0%;
 
-  --border: 28 20% 88%;              /* soft border */
-  --input: 28 20% 88%;
+  --card: 0 0% 100%;
+  --card-foreground: 0 0% 0%;
+
+  --border: 220 13% 91%;
+  --input: 220 13% 91%;
 
   --primary: 88 30% 53%;             /* #a6b382 – sage green CTA */
-  --primary-foreground: 0 0% 100%;   /* white text */
+  --primary-foreground: 0 0% 100%;   /* Pure white text */
 
   --secondary: 12 27% 75%;           /* #d3a38c – peachy neutral */
-  --secondary-foreground: 24 9% 12%;
+  --secondary-foreground: 0 0% 0%;   /* Pure black text */
 
   --accent: 36 40% 70%;              /* #c2b09c – tan/beige */
-  --accent-foreground: 24 9% 12%;
+  --accent-foreground: 0 0% 0%;      /* Pure black text */
 
-  --destructive: 0 70% 50%;          /* standard red */
-  --destructive-foreground: 60 10% 96%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
 
-  --ring: 24 14% 12%;                /* for focus styles */
+  --ring: 0 0% 0%;
   --radius: 0.5rem;
 
-  --neutral: 210 20% 98%;            /* #f8fafc – light neutral */
+  --neutral: 210 20% 98%;
 }
 
 .dark {
-  --background: 220 10% 10%;         /* deep charcoal */
-  --foreground: 0 0% 98%;            /* near-white */
+  --background: 0 0% 8%;             /* Dark background */
+  --foreground: 0 0% 100%;           /* Pure white text */
 
-  --muted: 220 9% 20%;               /* dark taupe gray */
-  --muted-foreground: 240 4% 70%;
+  --muted: 220 9% 15%;
+  --muted-foreground: 0 0% 100%;     /* Pure white */
 
-  --popover: 220 10% 10%;
-  --popover-foreground: 0 0% 98%;
+  --popover: 0 0% 8%;
+  --popover-foreground: 0 0% 100%;
 
-  --card: 220 10% 10%;
-  --card-foreground: 0 0% 98%;
+  --card: 0 0% 8%;
+  --card-foreground: 0 0% 100%;
 
   --border: 220 8% 18%;
   --input: 220 8% 18%;
 
-  --primary: 88 30% 53%;             /* #a6b382 – keep brand CTA color */
+  --primary: 88 30% 53%;
   --primary-foreground: 0 0% 100%;
 
-  --secondary: 12 27% 75%;           /* same warm accent */
-  --secondary-foreground: 0 0% 10%;
+  --secondary: 12 27% 75%;
+  --secondary-foreground: 0 0% 0%;
 
   --accent: 36 40% 70%;
-  --accent-foreground: 0 0% 10%;
+  --accent-foreground: 0 0% 0%;
 
-  --destructive: 0 65% 45%;
-  --destructive-foreground: 0 0% 98%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
 
-  --ring: 240 4.9% 83.9%;
+  --ring: 0 0% 100%;
   --radius: 0.5rem;
 
-  --neutral: 220 8% 18%;             /* dark neutral base */
+  --neutral: 220 8% 15%;
 }
 
 @layer base {
@@ -77,11 +94,59 @@
   
   body {
     @apply bg-background text-foreground;
-    font-family: system-ui, -apple-system, sans-serif;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-weight: 300;
+    line-height: 1.8;
+    letter-spacing: 0.01em;
   }
   
   html {
     scroll-behavior: smooth;
+  }
+
+  /* Perfect typography hierarchy */
+  h1 {
+    font-size: clamp(32px, 5vw, 72px);
+    font-weight: 200;
+    line-height: 1.1;
+    letter-spacing: 0.02em;
+  }
+
+  h2 {
+    font-size: clamp(24px, 4vw, 48px);
+    font-weight: 200;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+  }
+
+  h3 {
+    font-size: clamp(20px, 3vw, 32px);
+    font-weight: 300;
+    line-height: 1.3;
+    letter-spacing: 0.01em;
+  }
+
+  h4 {
+    font-size: clamp(18px, 2.5vw, 24px);
+    font-weight: 300;
+    line-height: 1.4;
+    letter-spacing: 0.01em;
+  }
+
+  p {
+    font-size: clamp(16px, 2vw, 18px);
+    font-weight: 300;
+    line-height: 1.8;
+    letter-spacing: 0.01em;
+  }
+
+  /* Pure black/white text enforcement */
+  .text-pure-black {
+    color: #000000 !important;
+  }
+
+  .text-pure-white {
+    color: #ffffff !important;
   }
 }
 
@@ -96,5 +161,47 @@
   
   .border-neutral {
     border-color: hsl(var(--neutral));
+  }
+
+  /* Perfect spacing system */
+  .section-spacing {
+    padding: var(--space-4xl) 0;
+  }
+  
+  .content-spacing {
+    margin-bottom: var(--space-3xl);
+  }
+
+  /* Full-width background implementation */
+  .full-width-bg {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    padding-left: calc(50vw - 50%);
+    padding-right: calc(50vw - 50%);
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--space-md);
+  }
+
+  /* Responsive spacing */
+  @media (max-width: 1023px) and (min-width: 768px) {
+    .section-spacing {
+      padding: var(--space-3xl) 0;
+    }
+    .content-spacing {
+      margin-bottom: var(--space-2xl);
+    }
+  }
+
+  @media (max-width: 767px) {
+    .section-spacing {
+      padding: var(--space-2xl) 0;
+    }
+    .content-spacing {
+      margin-bottom: var(--space-xl);
+    }
   }
 }

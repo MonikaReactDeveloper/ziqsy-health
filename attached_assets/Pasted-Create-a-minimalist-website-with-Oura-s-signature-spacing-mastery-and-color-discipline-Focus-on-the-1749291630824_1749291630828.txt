@@ -1,0 +1,144 @@
+Create a minimalist website with Oura's signature spacing mastery and color discipline. Focus on these critical elements:
+Typography & Fonts
+
+Use ultra-thin, lightweight fonts (font-weight: 200-300 only)
+Primary font: Inter, Source Sans Pro, or similar refined sans-serif
+Font hierarchy with perfect spacing:
+
+Headlines: 48-72px desktop, 32-40px mobile (font-weight: 200)
+Subheadings: 24-32px desktop, 20-24px mobile (font-weight: 300)
+Body text: 18px desktop, 16px mobile (font-weight: 300)
+Small text: 14px (font-weight: 300)
+
+
+Line-height: 1.7-1.9 for perfect readability
+Letter-spacing: 0.02em for headlines, 0.01em for body
+
+Strict Color System
+
+TEXT ONLY: Pure black (#000000) and pure white (#FFFFFF)
+NO gray text - only pure black or pure white
+Backgrounds: Can use any colors, gradients, images
+Rule: Text contrast must always be 100% - black text on light backgrounds, white text on dark backgrounds
+
+Background System (Stretched & Dynamic)
+
+Section backgrounds change throughout the page:
+
+Hero: Pure white or subtle gradient
+Section 2: Full-width colored background (pastels, deep colors)
+Section 3: Image backgrounds (full-bleed, stretched)
+Section 4: Gradient backgrounds (linear or radial)
+
+
+Always full-width stretched backgrounds using:
+
+width: 100vw
+margin-left: calc(50% - 50vw)
+Ensures backgrounds stretch edge-to-edge regardless of content container
+
+
+Background images: background-size: cover with background-position: center
+Gradients: Subtle and sophisticated, not vibrant
+
+Perfect Spacing System (Universal)
+
+Base spacing unit: 8px (use multiples only: 8, 16, 24, 32, 40, 48, 64, 80, 96, 120)
+Section spacing:
+
+Desktop: 120px top/bottom minimum
+Tablet: 80px top/bottom
+Mobile: 64px top/bottom
+
+
+Content spacing:
+
+Between headlines and text: 24px
+Between paragraphs: 32px
+Between sections: 96px desktop, 64px mobile
+
+
+Container system:
+
+Max-width: 1200px desktop, 100% mobile with 24px side padding
+Always center-aligned: margin: 0 auto
+
+
+
+Responsive Spacing (Perfect on All Devices)
+css/* Perfect spacing system */
+:root {
+  --space-xs: 8px;
+  --space-sm: 16px; 
+  --space-md: 24px;
+  --space-lg: 32px;
+  --space-xl: 48px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 120px;
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .section-spacing { padding: var(--space-4xl) 0; }
+  .content-spacing { margin-bottom: var(--space-3xl); }
+}
+
+/* Tablet */
+@media (max-width: 1023px) and (min-width: 768px) {
+  .section-spacing { padding: var(--space-3xl) 0; }
+  .content-spacing { margin-bottom: var(--space-2xl); }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .section-spacing { padding: var(--space-2xl) 0; }
+  .content-spacing { margin-bottom: var(--space-xl); }
+}
+Full-Width Background Implementation
+css.full-width-bg {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  padding-left: calc(50vw - 50%);
+  padding-right: calc(50vw - 50%);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+Page Structure & Background Variations
+
+Fixed Header: Pure white/black background, always visible
+Hero Section: White background with black text
+Feature Section: Colored background with white text
+Image Section: Full-bleed image background with white text overlay
+Testimonial Section: Gradient background
+CTA Section: Contrasting solid color
+Footer: Dark background with white text
+
+Critical Implementation Rules
+
+Never use padding/margin pixel values - only use the spacing variables
+Test on multiple screen sizes - spacing must feel perfect on phone, tablet, desktop
+Backgrounds always edge-to-edge - content centered, backgrounds stretched
+Maintain text readability - sufficient contrast between text and background
+Consistent vertical rhythm - all elements follow the 8px spacing grid
+
+HTML Structure Example
+html<section class="full-width-bg section-spacing" style="background: #f0f0f0;">
+  <div class="container">
+    <h2 class="headline">Pure Black Text</h2>
+    <p class="body-text">Perfectly spaced content</p>
+  </div>
+</section>
+Key Success Metrics
+
+Text is only pure black (#000) or pure white (#fff)
+Every section has different background treatment
+Spacing feels identical quality across all device sizes
+Backgrounds stretch full-width regardless of content width
+Zero compromises on readability or visual hierarchy
+
+Focus: Make it feel like Oura's spacing perfection - where every pixel has a purpose and every gap feels intentional.

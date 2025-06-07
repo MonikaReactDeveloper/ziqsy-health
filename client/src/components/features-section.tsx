@@ -25,19 +25,19 @@ const features = [
 
 export default function FeaturesSection() {
   return (
-    <section id="features" className="py-20 bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="features" className="full-width-bg section-spacing" style={{ background: 'linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%)' }}>
+      <div className="container">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
-          className="text-center mb-16"
+          className="text-center content-spacing"
         >
-          <h2 className="text-4xl font-bold text-slate-800 mb-4 font-serif-modern">
+          <h2 className="text-pure-black content-spacing">
             Care that adapts to you
           </h2>
-          <p className="text-xl text-slate-600 max-w-3xl mx-auto">
+          <p className="text-pure-black max-w-3xl mx-auto">
             No tracking, No hassle! Your life, your data, your biomarkers - Ziqsy does the rest
           </p>
         </motion.div>
@@ -51,15 +51,15 @@ export default function FeaturesSection() {
               transition={{ duration: 0.8, delay: index * 0.2 }}
               viewport={{ once: true }}
             >
-              <Card className="bg-gradient-to-br from-neutral to-white p-8 shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-2 border-0">
+              <Card className="bg-white p-8 shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-2 border-0">
                 <CardContent className="p-0">
                   <div className={`w-16 h-16 rounded-xl flex items-center justify-center mb-6 ${feature.color}`}>
                     <feature.icon className="h-8 w-8" />
                   </div>
-                  <h3 className="text-xl font-semibold text-slate-800 mb-4 font-serif-modern">
+                  <h3 className="text-pure-black mb-4">
                     {feature.title}
                   </h3>
-                  <p className="text-slate-600">
+                  <p className="text-pure-black">
                     {feature.description}
                   </p>
                 </CardContent>
