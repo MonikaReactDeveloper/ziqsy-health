@@ -126,17 +126,7 @@ export default function BlogSection() {
           ))}
         </div>
         
-        <motion.div 
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.6 }}
-          viewport={{ once: true }}
-          className="text-center mt-12"
-        >
-          <Button className="bg-primary text-white px-8 py-3 rounded-xl font-semibold hover:bg-[#7e5b48] transition-colors">
-            View All Articles <ArrowRight className="ml-2 h-4 w-4" />
-          </Button>
-        </motion.div>
+
       </div>
     </section>
   );
