@@ -18,25 +18,25 @@ export default function Navigation() {
     <>
       <button
         onClick={() => scrollToSection("features")}
-        className="text-slate-700 hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors"
+        className="text-pure-black hover:text-primary px-3 py-2 rounded-md text-sm transition-colors"
       >
         Features
       </button>
       <button
         onClick={() => scrollToSection("videos")}
-        className="text-slate-700 hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors"
+        className="text-pure-black hover:text-primary px-3 py-2 rounded-md text-sm transition-colors"
       >
         Videos
       </button>
       <button
         onClick={() => scrollToSection("blog")}
-        className="text-slate-700 hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors"
+        className="text-pure-black hover:text-primary px-3 py-2 rounded-md text-sm transition-colors"
       >
         Blog
       </button>
       <Button
         onClick={() => scrollToSection("early-access")}
-        className="bg-primary text-white hover:bg-[#7e5b48]"
+        className="bg-primary text-pure-white hover:bg-[#7e5b48]"
       >
         Join Beta
       </Button>

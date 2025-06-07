@@ -91,8 +91,8 @@ export default function EarlyAccessSection() {
   };
 
   return (
-    <section id="early-access" className="py-20 bg-gradient-to-br from-primary/5 via-secondary/5 to-accent/5">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="early-access" className="full-width-bg section-spacing bg-white">
+      <div className="container">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
           {/* Early Adopter Signup */}
           <motion.div
@@ -101,13 +101,13 @@ export default function EarlyAccessSection() {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <Card className="bg-white shadow-lg border-0">
+            <Card className="bg-gray-50 shadow-lg border-0">
               <CardContent className="p-8">
                 <div className="text-center mb-8">
-                  <h3 className="text-3xl font-bold text-slate-800 mb-4 font-serif-modern">
+                  <h3 className="text-pure-black mb-4">
                     Stop Wasting Time on Health Tracking
                   </h3>
-                  <p className="text-slate-600">
+                  <p className="text-pure-black">
                     Join early access for personalized health plans that automatically adapt to your life
                   </p>
                 </div>
@@ -192,13 +192,13 @@ export default function EarlyAccessSection() {
             transition={{ duration: 0.8, delay: 0.2 }}
             viewport={{ once: true }}
           >
-            <Card className="bg-slate-800 shadow-lg border-0">
+            <Card className="bg-slate-900 shadow-lg border-0">
               <CardContent className="p-8">
                 <div className="text-center mb-8">
-                  <h3 className="text-3xl font-bold text-white mb-4 font-serif-modern">
+                  <h3 className="text-pure-white mb-4">
                     Investor Interest
                   </h3>
-                  <p className="text-slate-300">
+                  <p className="text-pure-white">
                     Partner with us to revolutionize global health management
                   </p>
                 </div>

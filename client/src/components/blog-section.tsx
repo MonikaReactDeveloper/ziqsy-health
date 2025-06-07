@@ -62,7 +62,7 @@ export default function BlogSection() {
               transition={{ duration: 0.8, delay: index * 0.2 }}
               viewport={{ once: true }}
             >
-              <Card className="bg-neutral overflow-hidden shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-2 border-0">
+              <Card className="bg-white overflow-hidden shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-2 border-0">
                 <div className="relative">
                   <img 
                     src={post.image} 
@@ -75,14 +75,14 @@ export default function BlogSection() {
                     <Badge className={post.categoryColor}>
                       {post.category}
                     </Badge>
-                    <span className="text-slate-500 text-sm">
+                    <span className="text-pure-black text-sm">
                       {post.date}
                     </span>
                   </div>
-                  <h3 className="text-xl font-semibold text-slate-800 mb-3 font-serif-modern">
+                  <h3 className="text-pure-black mb-3">
                     {post.title}
                   </h3>
-                  <p className="text-slate-600 mb-4">
+                  <p className="text-pure-black mb-4">
                     {post.excerpt}
                   </p>
                   <button className="text-primary font-semibold hover:text-green-600 transition-colors flex items-center">
