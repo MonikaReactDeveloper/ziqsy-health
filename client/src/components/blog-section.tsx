@@ -68,27 +68,28 @@ export default function BlogSection() {
                 <div 
                   className="relative bg-cover bg-center bg-no-repeat h-full flex flex-col justify-end"
                   style={{ 
-                    backgroundImage: `linear-gradient(to top, rgba(255,255,255,0.95) 0%, rgba(255,255,255,0.7) 40%, rgba(255,255,255,0.1) 100%), url(${post.image})`,
+                    backgroundImage: `linear-gradient(to top, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.5) 25%, rgba(255,255,255,0.1) 50%, transparent 100%), url(${post.image})`,
                     minHeight: '400px'
                   }}
                 >
-                  <CardContent style={{ padding: 'var(--space-lg)', background: 'linear-gradient(to top, rgba(255,255,255,0.98) 0%, rgba(255,255,255,0.85) 70%, rgba(255,255,255,0.3) 100%)', backdropFilter: 'blur(5px)' }}>
-                    <div className="flex items-center justify-between" style={{ marginBottom: 'var(--space-md)' }}>
-                      <Badge className={post.categoryColor}>
+                  <div className="absolute inset-0 bg-gradient-to-t from-white/90 via-white/30 to-transparent"></div>
+                  <CardContent className="relative z-10 p-4 md:p-6 bg-gradient-to-t from-white/95 via-white/80 to-transparent backdrop-blur-sm" style={{ maxHeight: '40%' }}>
+                    <div className="flex items-center justify-between mb-2">
+                      <Badge className={`${post.categoryColor} text-xs`}>
                         {post.category}
                       </Badge>
-                      <span style={{ color: '#000000', fontSize: '14px' }}>
+                      <span className="text-black text-xs opacity-80">
                         {post.date}
                       </span>
                     </div>
-                    <h3 style={{ color: '#000000', marginBottom: 'var(--space-md)', fontSize: '18px', fontWeight: '600' }}>
+                    <h3 className="text-black mb-2 text-sm md:text-base font-semibold leading-tight">
                       {post.title}
                     </h3>
-                    <p style={{ color: '#000000', marginBottom: 'var(--space-lg)', fontSize: '14px', lineHeight: '1.6' }}>
+                    <p className="text-black mb-3 text-xs md:text-sm leading-relaxed line-clamp-2">
                       {post.excerpt}
                     </p>
-                    <button className="text-primary font-semibold hover:opacity-80 transition-colors flex items-center" style={{ color: 'hsl(var(--primary))' }}>
-                      Read More <ArrowRight className="ml-1 h-4 w-4" />
+                    <button className="text-primary font-medium hover:opacity-80 transition-colors flex items-center text-xs md:text-sm">
+                      Read More <ArrowRight className="ml-1 h-3 w-3 md:h-4 md:w-4" />
                     </button>
                   </CardContent>
                 </div>
