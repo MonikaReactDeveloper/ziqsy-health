@@ -159,11 +159,11 @@ export default function MethodologySection() {
                   className="bg-gray-50 rounded-xl mt-6 md:mt-8 lg:mt-12 p-4 md:p-6"
                 >
                   <div className="flex items-center gap-3 md:gap-4 mb-3 md:mb-4">
-                    <TestTube className="h-4 w-4 md:h-5 md:w-5 text-accent flex-shrink-0" />
-                    <h4 className="text-black font-medium text-sm md:text-base">Our Multi-Modal Approach</h4>
+                    <Calendar className="h-4 w-4 md:h-5 md:w-5 text-accent flex-shrink-0" />
+                    <h4 className="text-black font-medium text-sm md:text-base">Smart Scheduling</h4>
                   </div>
                   <p className="text-black text-xs md:text-sm leading-relaxed">
-                    Combining biomarker analysis, visual assessment, traditional medicine, and genetic profiling for comprehensive health optimization tailored to your unique biology.
+                    Ziqsy handles test scheduling, tracks results, and updates your health plan with no effort or input needed from you.
                   </p>
                 </motion.div>
               </CardContent>
