@@ -25,8 +25,49 @@ export default function Navigation() {
     setIsOpen(false);
   };
 
-  const NavLinks = () => (
+  const CenterNavLinks = () => (
+    <div className="hidden md:flex items-center space-x-8">
+      <button
+        onClick={() => scrollToSection("features")}
+        className="text-black hover:text-primary px-3 py-2 rounded-md text-sm transition-colors"
+      >
+        Features
+      </button>
+      <button
+        onClick={() => scrollToSection("methodology")}
+        className="text-black hover:text-primary px-3 py-2 rounded-md text-sm transition-colors"
+      >
+        Why Ziqsy?
+      </button>
+      <button
+        onClick={() => scrollToSection("blog")}
+        className="text-black hover:text-primary px-3 py-2 rounded-md text-sm transition-colors"
+      >
+        Health Insights
+      </button>
+    </div>
+  );
+
+  const MobileNavLinks = () => (
     <>
+      <button
+        onClick={() => scrollToSection("features")}
+        className="text-black hover:text-primary px-3 py-2 rounded-md text-sm transition-colors"
+      >
+        Features
+      </button>
+      <button
+        onClick={() => scrollToSection("methodology")}
+        className="text-black hover:text-primary px-3 py-2 rounded-md text-sm transition-colors"
+      >
+        Why Ziqsy?
+      </button>
+      <button
+        onClick={() => scrollToSection("blog")}
+        className="text-black hover:text-primary px-3 py-2 rounded-md text-sm transition-colors"
+      >
+        Health Insights
+      </button>
       <Button
         onClick={() => scrollToSection("early-access")}
         className="bg-primary text-white hover:opacity-90"
@@ -85,9 +126,19 @@ export default function Navigation() {
             </h1>
           </div>
           
-          {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-4">
-            <NavLinks />
+          {/* Center Navigation */}
+          <div className="absolute left-1/2 transform -translate-x-1/2">
+            <CenterNavLinks />
+          </div>
+
+          {/* Desktop Join Beta Button */}
+          <div className="hidden md:flex items-center">
+            <Button
+              onClick={() => scrollToSection("early-access")}
+              className="bg-primary text-white hover:opacity-90"
+            >
+              Join Beta
+            </Button>
           </div>
 
           {/* Mobile Navigation */}
@@ -100,7 +151,7 @@ export default function Navigation() {
               </SheetTrigger>
               <SheetContent side="right" className="w-[300px] sm:w-[400px]">
                 <div className="flex flex-col space-y-4 mt-8">
-                  <NavLinks />
+                  <MobileNavLinks />
                 </div>
               </SheetContent>
             </Sheet>
