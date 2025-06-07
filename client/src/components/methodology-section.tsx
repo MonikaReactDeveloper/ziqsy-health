@@ -63,7 +63,7 @@ export default function MethodologySection() {
           style={{ marginBottom: 'var(--space-3xl)' }}
         >
           <h2 style={{ color: '#ffffff', marginBottom: 'var(--space-lg)' }}>
-            Why Time is No Longer a Barrier
+            Stop Wasting Time on Health Tracking
           </h2>
           <p style={{ color: '#ffffff', maxWidth: '64rem', margin: '0 auto' }}>
             Health is personal, but traditional methods take too long. Ziqsy uses smart science and automation to deliver effortless, evolving health plans that fit your life.
