@@ -10,8 +10,8 @@ import bloodTestImage from "@assets/blood-test-5601437_1280.jpg";
 import labImage from "@assets/lab-2815639_1280.jpg";
 import doctorImage from "@assets/doctor-4303020_1280.jpg";
 import mobileImage from "@assets/on-hand-mobile-4603315_1280.jpg";
-import image1 from "@assets/image.jpeg";
-import image2 from "@assets/1.jpeg";
+import image1 from "@assets/image (1).jpeg";
+import image2 from "@assets/image (2).jpeg";
 
 const features = [
   {
