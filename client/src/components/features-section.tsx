@@ -86,40 +86,8 @@ export default function FeaturesSection() {
           </p>
         </motion.div>
         
-        {/* Desktop: 3 columns grid */}
-        <div className="hidden md:grid md:grid-cols-3 gap-4 lg:gap-6">
-          {features.map((feature, index) => (
-            <motion.div
-              key={feature.title}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: index * 0.2 }}
-              viewport={{ once: true }}
-              className="h-full"
-            >
-              <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 border-0 h-full p-4 lg:p-6 aspect-square">
-                <CardContent className="p-0 h-full flex flex-col">
-                  {/* Icon and title in one line */}
-                  <div className="flex items-center gap-3 mb-3">
-                    <div className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center ${feature.color} flex-shrink-0`}>
-                      <feature.icon className="h-4 w-4 lg:h-5 lg:w-5" />
-                    </div>
-                    <h3 className="text-black text-sm lg:text-base font-semibold leading-tight">
-                      {feature.title}
-                    </h3>
-                  </div>
-                  {/* Description below */}
-                  <p className="text-black text-xs lg:text-sm leading-relaxed flex-1">
-                    {feature.description}
-                  </p>
-                </CardContent>
-              </Card>
-            </motion.div>
-          ))}
-        </div>
-
-        {/* Mobile: Horizontal scroll with arrows at bottom */}
-        <div className="md:hidden">
+        {/* Universal layout: Horizontal scroll with arrows at bottom for all screen sizes */}
+        <div>
           {/* Scrollable container */}
           <div 
             ref={scrollContainerRef}
@@ -134,22 +102,21 @@ export default function FeaturesSection() {
                   whileInView={{ opacity: 1, x: 0 }}
                   transition={{ duration: 0.8, delay: index * 0.1 }}
                   viewport={{ once: true }}
-                  className="flex-shrink-0"
-                  style={{ width: '200px', height: '200px' }}
+                  className="flex-shrink-0 w-[200px] h-[200px] md:w-[220px] md:h-[220px]"
                 >
-                  <Card className="bg-white shadow-lg border-0 h-full p-4 aspect-square">
-                    <CardContent className="p-0 h-full flex flex-col">
+                  <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 border-0 h-full aspect-square">
+                    <CardContent className="p-4 lg:p-5 h-full flex flex-col">
                       {/* Icon and title in one line */}
-                      <div className="flex items-center gap-2 mb-3">
-                        <div className={`w-7 h-7 rounded-lg flex items-center justify-center ${feature.color} flex-shrink-0`}>
-                          <feature.icon className="h-3 w-3" />
+                      <div className="flex items-center gap-3 mb-3">
+                        <div className={`w-8 h-8 lg:w-9 lg:h-9 rounded-lg flex items-center justify-center ${feature.color} flex-shrink-0`}>
+                          <feature.icon className="h-4 w-4 lg:h-4 lg:w-4" />
                         </div>
-                        <h3 className="text-black text-xs font-semibold leading-tight">
+                        <h3 className="text-black text-sm lg:text-base font-semibold leading-tight">
                           {feature.title}
                         </h3>
                       </div>
                       {/* Description below */}
-                      <p className="text-black text-xs leading-relaxed flex-1">
+                      <p className="text-black text-xs lg:text-sm leading-relaxed flex-1">
                         {feature.description}
                       </p>
                     </CardContent>
@@ -159,7 +126,7 @@ export default function FeaturesSection() {
             </div>
           </div>
 
-          {/* Navigation arrows at bottom */}
+          {/* Navigation arrows at bottom for all screen sizes */}
           <div className="flex justify-center gap-4 mt-2">
             <Button
               onClick={scrollLeft}
