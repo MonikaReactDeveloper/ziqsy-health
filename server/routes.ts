@@ -4,6 +4,7 @@ import { storage } from "./storage";
 import { insertEarlyAccessSignupSchema, insertInvestorInterestSchema } from "@shared/schema";
 import { z } from "zod";
 import ExcelJS from "exceljs";
+import { sendPartnerNotification } from "./email";
 
 export async function registerRoutes(app: Express): Promise<Server> {
   // Early Access Signup
@@ -42,6 +43,18 @@ export async function registerRoutes(app: Express): Promise<Server> {
     try {
       const validatedData = insertInvestorInterestSchema.parse(req.body);
       const interest = await storage.createInvestorInterest(validatedData);
+      
+      // Send email notification to admin
+      const emailSent = await sendPartnerNotification({
+        name: validatedData.name,
+        email: validatedData.email,
+        message: validatedData.message,
+      });
+      
+      if (!emailSent) {
+        console.error("Failed to send email notification for partner interest");
+      }
+      
       res.json({ message: "Investor interest submitted successfully!", interest });
     } catch (error) {
       if (error instanceof z.ZodError) {
