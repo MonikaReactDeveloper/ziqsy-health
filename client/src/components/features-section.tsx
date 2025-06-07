@@ -27,28 +27,24 @@ const features = [
     icon: Brain,
     title: "Intelligent Adaptation",
     description: "Ziqsy personalizes your health strategy based on your unique biology and daily patterns.",
-    subtitle: "Health plans that evolve with your lifestyle",
     color: "text-primary bg-primary/10"
   },
   {
     icon: Eye,
     title: "Visual Biomarker Tracking",
     description: "AI analyzes facial features and visual biomarkers to identify subtle health changes early.",
-    subtitle: "Detecting what traditional tests overlook",
     color: "text-secondary bg-secondary/10"
   },
   {
     icon: Target,
     title: "Personalized Response Prediction",
     description: "Advanced algorithms predict how your body will respond to specific treatments with precision.",
-    subtitle: "Interventions tailored to your biology",
     color: "text-accent bg-accent/10"
   },
   {
     icon: Activity,
     title: "Pattern Detection & Deviation Analysis",
     description: "Continuous tracking detects deviations from your optimal baseline for early intervention.",
-    subtitle: "Identifying issues before symptoms emerge",
     color: "text-primary bg-primary/10"
   },
   {
