@@ -118,9 +118,7 @@ export default function BlogSection() {
                     <p className="text-black mb-3 text-xs md:text-sm leading-relaxed line-clamp-2 group-hover:line-clamp-none transition-all duration-300">
                       {post.excerpt}
                     </p>
-                    <button className="text-primary font-medium hover:opacity-80 transition-opacity duration-300 flex items-center text-xs md:text-sm">
-                      Read More <ArrowRight className="ml-1 h-3 w-3 md:h-4 md:w-4" />
-                    </button>
+
                   </CardContent>
                 </div>
               </Card>
