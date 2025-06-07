@@ -1,6 +1,8 @@
 import { Card, CardContent } from "@/components/ui/card";
-import { Heart, Brain, TrendingUp } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Heart, Brain, TrendingUp, ChevronLeft, ChevronRight } from "lucide-react";
 import { motion } from "framer-motion";
+import { useRef } from "react";
 
 const features = [
   {
@@ -24,6 +26,20 @@ const features = [
 ];
 
 export default function FeaturesSection() {
+  const scrollContainerRef = useRef<HTMLDivElement>(null);
+
+  const scrollLeft = () => {
+    if (scrollContainerRef.current) {
+      scrollContainerRef.current.scrollBy({ left: -300, behavior: 'smooth' });
+    }
+  };
+
+  const scrollRight = () => {
+    if (scrollContainerRef.current) {
+      scrollContainerRef.current.scrollBy({ left: 300, behavior: 'smooth' });
+    }
+  };
+
   return (
     <section id="features" className="full-width-bg section-spacing" style={{ background: 'linear-gradient(135deg, #f5f4f2 0%, #ebe8e4 100%)' }}>
       <div className="container">
@@ -54,8 +70,8 @@ export default function FeaturesSection() {
               viewport={{ once: true }}
               className="h-full"
             >
-              <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 border-0 h-full p-4 lg:p-6">
-                <CardContent className="p-0">
+              <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 border-0 h-full p-4 lg:p-6 aspect-square">
+                <CardContent className="p-0 h-full flex flex-col">
                   {/* Icon and title in one line */}
                   <div className="flex items-center gap-3 mb-3">
                     <div className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center ${feature.color} flex-shrink-0`}>
@@ -66,7 +82,7 @@ export default function FeaturesSection() {
                     </h3>
                   </div>
                   {/* Description below */}
-                  <p className="text-black text-xs lg:text-sm leading-relaxed">
+                  <p className="text-black text-xs lg:text-sm leading-relaxed flex-1">
                     {feature.description}
                   </p>
                 </CardContent>
@@ -75,38 +91,65 @@ export default function FeaturesSection() {
           ))}
         </div>
 
-        {/* Mobile: Horizontal scroll */}
-        <div className="md:hidden overflow-x-auto">
-          <div className="flex gap-4 pb-4" style={{ width: 'max-content' }}>
-            {features.map((feature, index) => (
-              <motion.div
-                key={feature.title}
-                initial={{ opacity: 0, x: 20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.8, delay: index * 0.1 }}
-                viewport={{ once: true }}
-                className="flex-shrink-0"
-                style={{ width: '280px' }}
-              >
-                <Card className="bg-white shadow-lg border-0 h-full p-4">
-                  <CardContent className="p-0">
-                    {/* Icon and title in one line */}
-                    <div className="flex items-center gap-3 mb-3">
-                      <div className={`w-8 h-8 rounded-lg flex items-center justify-center ${feature.color} flex-shrink-0`}>
-                        <feature.icon className="h-4 w-4" />
+        {/* Mobile: Horizontal scroll with arrows */}
+        <div className="md:hidden relative">
+          {/* Left Arrow */}
+          <Button
+            onClick={scrollLeft}
+            variant="outline"
+            size="icon"
+            className="absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-white/90 backdrop-blur-sm border-gray-200 shadow-md hover:bg-white"
+          >
+            <ChevronLeft className="h-4 w-4" />
+          </Button>
+
+          {/* Right Arrow */}
+          <Button
+            onClick={scrollRight}
+            variant="outline"
+            size="icon"
+            className="absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-white/90 backdrop-blur-sm border-gray-200 shadow-md hover:bg-white"
+          >
+            <ChevronRight className="h-4 w-4" />
+          </Button>
+
+          {/* Scrollable container */}
+          <div 
+            ref={scrollContainerRef}
+            className="overflow-x-auto scrollbar-hide"
+            style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+          >
+            <div className="flex gap-4 pb-4 px-8" style={{ width: 'max-content' }}>
+              {features.map((feature, index) => (
+                <motion.div
+                  key={feature.title}
+                  initial={{ opacity: 0, x: 20 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  transition={{ duration: 0.8, delay: index * 0.1 }}
+                  viewport={{ once: true }}
+                  className="flex-shrink-0"
+                  style={{ width: '200px', height: '200px' }}
+                >
+                  <Card className="bg-white shadow-lg border-0 h-full p-4 aspect-square">
+                    <CardContent className="p-0 h-full flex flex-col">
+                      {/* Icon and title in one line */}
+                      <div className="flex items-center gap-2 mb-3">
+                        <div className={`w-7 h-7 rounded-lg flex items-center justify-center ${feature.color} flex-shrink-0`}>
+                          <feature.icon className="h-3 w-3" />
+                        </div>
+                        <h3 className="text-black text-xs font-semibold leading-tight">
+                          {feature.title}
+                        </h3>
                       </div>
-                      <h3 className="text-black text-sm font-semibold leading-tight">
-                        {feature.title}
-                      </h3>
-                    </div>
-                    {/* Description below */}
-                    <p className="text-black text-xs leading-relaxed">
-                      {feature.description}
-                    </p>
-                  </CardContent>
-                </Card>
-              </motion.div>
-            ))}
+                      {/* Description below */}
+                      <p className="text-black text-xs leading-relaxed flex-1">
+                        {feature.description}
+                      </p>
+                    </CardContent>
+                  </Card>
+                </motion.div>
+              ))}
+            </div>
           </div>
         </div>
       </div>

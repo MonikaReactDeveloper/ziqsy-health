@@ -168,6 +168,16 @@ section[style*="f8f7f5"]::after {
     rgba(248, 247, 245, 1) 100%);
 }
 
+/* Hide scrollbar for horizontal scroll */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
 .dark {
   --background: 0 0% 8%;             /* Dark background */
   --foreground: 0 0% 100%;           /* Pure white text */
