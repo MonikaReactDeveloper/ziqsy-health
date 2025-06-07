@@ -81,10 +81,10 @@ export default function VideoSection() {
               >
                 <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 border-0">
                   <CardContent style={{ padding: 'var(--space-lg)' }}>
-                    <h3 style={{ color: '#000000', marginBottom: 'var(--space-md)' }}>
+                    <h4 className="text-black text-sm md:text-base font-semibold leading-tight mb-3">
                       {card.title}
-                    </h3>
-                    <p style={{ color: '#000000' }}>
+                    </h4>
+                    <p className="text-black/70 text-xs md:text-sm leading-relaxed">
                       {card.description}
                     </p>
                   </CardContent>
