@@ -18,7 +18,8 @@ export default function HeroSection() {
         backgroundImage: `url(${heroImage})`,
         backgroundSize: 'cover',
         backgroundPosition: 'center',
-        backgroundAttachment: 'fixed'
+        backgroundAttachment: 'fixed',
+        filter: 'blur(0.5px)'
       }}
     >
       <div className="container relative z-10 pb-48">
