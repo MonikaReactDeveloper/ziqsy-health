@@ -27,13 +27,10 @@ export default function VideoSection() {
   return (
     <section 
       id="videos" 
-      className="full-width-bg section-spacing bg-cover bg-center bg-no-repeat relative"
-      style={{
-        backgroundImage: "url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&h=1200')"
-      }}
+      className="full-width-bg section-spacing relative"
+      style={{ background: 'linear-gradient(135deg, #f8f7f5 0%, #ebe9e6 100%)' }}
     >
-      <div className="absolute inset-0 bg-black/70"></div>
-      <div className="container relative z-10">
+      <div className="container">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -42,10 +39,10 @@ export default function VideoSection() {
           className="text-center"
           style={{ marginBottom: 'var(--space-3xl)' }}
         >
-          <h2 style={{ color: '#ffffff', marginBottom: 'var(--space-lg)' }}>
+          <h2 style={{ color: '#000000', marginBottom: 'var(--space-lg)' }}>
             See Ziqsy in Action
           </h2>
-          <p style={{ color: '#ffffff', maxWidth: '48rem', margin: '0 auto' }}>
+          <p style={{ color: '#000000', maxWidth: '48rem', margin: '0 auto' }}>
             Discover how Ziqsy transforms your health management experience
           </p>
         </motion.div>
@@ -83,12 +80,12 @@ export default function VideoSection() {
                 transition={{ duration: 0.8, delay: index * 0.2 }}
                 viewport={{ once: true }}
               >
-                <Card className="bg-white shadow-md hover:shadow-lg transition-all">
+                <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 border-0">
                   <CardContent style={{ padding: 'var(--space-lg)' }}>
-                    <h3 style={{ color: '#000000', marginBottom: 'var(--space-sm)' }}>
+                    <h3 className="text-black mb-3 text-lg font-semibold">
                       {card.title}
                     </h3>
-                    <p style={{ color: '#000000' }}>
+                    <p className="text-black leading-relaxed">
                       {card.description}
                     </p>
                   </CardContent>
