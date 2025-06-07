@@ -36,8 +36,14 @@ const blogPosts = [
 
 export default function BlogSection() {
   return (
-    <section id="blog" className="full-width-bg section-spacing" style={{ background: 'linear-gradient(135deg, #e8e5e2 0%, #d4d0cc 100%)' }}>
-      <div className="container">
+    <section id="blog" className="full-width-bg section-spacing relative" style={{ background: 'linear-gradient(135deg, #e8e5e2 0%, #d4d0cc 100%)' }}>
+      {/* Top gradient fade */}
+      <div className="absolute top-0 left-0 right-0 h-20 bg-gradient-to-b from-[rgba(248,247,245,1)] to-transparent pointer-events-none z-10"></div>
+      
+      {/* Bottom gradient fade */}
+      <div className="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-[rgba(248,247,245,1)] to-transparent pointer-events-none z-10"></div>
+      
+      <div className="container relative z-20">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
