@@ -5,6 +5,22 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer utilities {
+  .line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  
+  .line-clamp-none {
+    display: block;
+    -webkit-line-clamp: unset;
+    -webkit-box-orient: unset;
+    overflow: visible;
+  }
+}
+
 :root {
   --space-xs: 8px;   --space-sm: 16px;  --space-md: 24px;
   --space-lg: 32px;  --space-xl: 48px;  --space-2xl: 64px;

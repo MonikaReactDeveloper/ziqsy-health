@@ -1,52 +1,72 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Heart, Brain, TrendingUp, Eye, Target, Activity, Shield, ChevronLeft, ChevronRight } from "lucide-react";
+import { Globe, Dna, Target, Zap, Microscope, Shield, AlertTriangle, Sparkles, Smartphone, ChevronLeft, ChevronRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { useRef, useState, useEffect } from "react";
 
 const features = [
   {
-    icon: Heart,
-    title: "Auto-Updating Plans",
-    description: "We reads your schedule, follows your body, and updates your plan - so you can just live.",
+    icon: Globe,
+    title: "Multimodal Health Engine",
+    subtitle: "East Meets West, Personalized to YOU",
+    description: "WORLD'S FIRST: The only longevity system combining cutting-edge science with 5,000-year-old Ayurveda and Traditional Chinese Medicine. Tailored to your body type, DNA, and ethnic background—because generic health advice is dead.",
     color: "text-primary bg-primary/10"
   },
   {
-    icon: Brain,
-    title: "Multi-Modal Analysis",
-    description: "We combine biomarkers, DNA, Ayurveda, and TCM for insights as unique as you.",
-    color: "text-secondary bg-secondary/10"
-  },
-
-  {
-    icon: Brain,
-    title: "Intelligent Adaptation",
-    description: "Ziqsy personalizes your health strategy based on your unique biology and daily patterns.",
-    color: "text-primary bg-primary/10"
-  },
-  {
-    icon: Eye,
-    title: "Visual Biomarker Tracking",
-    description: "AI analyzes facial features and visual biomarkers to identify subtle health changes early.",
+    icon: Dna,
+    title: "DNA + Pharmacogenomics Health AI",
+    subtitle: "Your Genes Command Your Results",
+    description: "BREAKTHROUGH: Your genetics control how you metabolize everything. Ziqsy automatically factors YOUR DNA and pharmacogenomics into every single recommendation. No more supplement roulette—just what works for YOUR biology.",
     color: "text-secondary bg-secondary/10"
   },
   {
     icon: Target,
-    title: "Personalized Response Prediction",
-    description: "Advanced algorithms predict how your body will respond to specific treatments with precision.",
+    title: "Body Type + Ethnic Intelligence Engine",
+    subtitle: "Finally, Health That Fits Your Heritage",
+    description: "REVOLUTIONARY: Different bodies, different rules. The first platform adapting interventions to your body type, ethnic background, and gender-specific risks. Stop forcing your Korean metabolism to follow Mediterranean diets.",
     color: "text-accent bg-accent/10"
   },
   {
-    icon: Activity,
-    title: "Pattern Detection",
-    description: "Tracks deviations from your optimal baseline for early intervention.",
+    icon: Zap,
+    title: "Longevity Autopilot",
+    subtitle: "Time-Saving Health for Busy Legends",
+    description: "GAME-CHANGER: Time kills more health goals than genetics. Ziqsy automates the research, testing, planning, and tracking—saving you 10+ hours weekly while keeping you younger, stronger, sharper.",
     color: "text-primary bg-primary/10"
   },
   {
-    icon: Shield,
-    title: "Proactive Intervention",
-    description: "Takes continuous preventive action, intercepting potential health issues before they develop.",
+    icon: Microscope,
+    title: "Testing-Included Health Platform",
+    subtitle: "Proof Your Body Can't Argue With",
+    description: "INDUSTRY FIRST: Stop guessing, start proving. Essential biomarker testing included in your subscription—discover which supplements, nutrition, and therapies actually move the needle for YOUR unique biology.",
     color: "text-secondary bg-secondary/10"
+  },
+  {
+    icon: Shield,
+    title: "Smart Health Safety Net",
+    subtitle: "Doctor-Level Safety, Consumer-Level Ease",
+    description: "NEVER BEFORE: Every recommendation cross-checked against your medications, conditions, and existing protocols. Drug interactions flagged, doctor consultations triggered when needed—like having a medical team in your pocket.",
+    color: "text-accent bg-accent/10"
+  },
+  {
+    icon: AlertTriangle,
+    title: "Proactive Health Alert System",
+    subtitle: "Catch Problems Before They Catch You",
+    description: "BREAKTHROUGH TECH: Your personal early warning system. Ziqsy flags health risks and triggers interventions months before you'd visit a doctor. Prevention isn't just better—it's everything.",
+    color: "text-primary bg-primary/10"
+  },
+  {
+    icon: Sparkles,
+    title: "Complete Human Optimization",
+    subtitle: "Look Incredible, Feel Unstoppable",
+    description: "TOTAL TRANSFORMATION: Beyond basic weight loss. Optimize skin radiance, body composition, mental clarity, energy levels, and stress resilience. Become the best version of yourself—inside, outside, everywhere.",
+    color: "text-secondary bg-secondary/10"
+  },
+  {
+    icon: Smartphone,
+    title: "Intelligent Wearable Integration",
+    subtitle: "Your Data, Actually Working for You",
+    description: "NEXT-LEVEL: Connect Oura, Garmin, Apple Watch, and more. Ziqsy transforms your device data into personalized interventions that deliver results—not just pretty dashboards that collect dust.",
+    color: "text-accent bg-accent/10"
   }
 ];
 
@@ -54,6 +74,7 @@ export default function FeaturesSection() {
   const scrollContainerRef = useRef<HTMLDivElement>(null);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
   const [canScrollRight, setCanScrollRight] = useState(true);
+  const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
 
   const checkScrollPosition = () => {
     if (scrollContainerRef.current) {
@@ -120,42 +141,61 @@ export default function FeaturesSection() {
             style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
           >
             <div className="flex gap-4 pb-4" style={{ width: 'max-content' }}>
-              {features.map((feature, index) => (
-                <motion.div
-                  key={feature.title}
-                  initial={{ opacity: 0, x: 20 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  transition={{ duration: 0.8, delay: index * 0.1 }}
-                  viewport={{ once: true }}
-                  className="flex-shrink-0 w-[175px] h-[175px] sm:w-[197px] sm:h-[197px] md:w-[207px] md:h-[207px] lg:w-[218px] lg:h-[218px]"
-                >
-                  <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 border-0 h-full aspect-square">
-                    <CardContent className="p-4 sm:p-4 md:p-5 lg:p-5 h-full flex flex-col justify-between">
-                      {/* Icon and title in one line */}
-                      <div className="flex items-center gap-3 mb-1">
-                        <div className={`w-8 h-8 sm:w-8 sm:h-8 md:w-9 md:h-9 lg:w-9 lg:h-9 rounded-lg flex items-center justify-center ${feature.color} flex-shrink-0`}>
-                          <feature.icon className="h-4 w-4 sm:h-4 sm:w-4 md:h-4.5 md:w-4.5 lg:h-5 lg:w-5" />
+              {features.map((feature, index) => {
+                const isHovered = hoveredIndex === index;
+                const baseWidth = "w-[200px]";
+                const expandedWidth = "w-[400px]";
+                
+                return (
+                  <motion.div
+                    key={feature.title}
+                    initial={{ opacity: 0, x: 20 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    transition={{ duration: 0.8, delay: index * 0.1 }}
+                    viewport={{ once: true }}
+                    className={`flex-shrink-0 h-[300px] transition-all duration-300 ${isHovered ? expandedWidth : baseWidth}`}
+                    onMouseEnter={() => setHoveredIndex(index)}
+                    onMouseLeave={() => setHoveredIndex(null)}
+                  >
+                    <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 border-0 h-full">
+                      <CardContent className="p-6 h-full flex flex-col">
+                        {/* Icon and title */}
+                        <div className="flex items-center gap-3 mb-4">
+                          <div className={`w-10 h-10 rounded-lg flex items-center justify-center ${feature.color} flex-shrink-0`}>
+                            <feature.icon className="h-5 w-5" />
+                          </div>
+                          <h3 className="text-black text-lg font-bold leading-tight">
+                            {feature.title}
+                          </h3>
                         </div>
-                        <h3 className="text-black text-sm sm:text-sm md:text-sm lg:text-base font-semibold leading-tight">
-                          {feature.title}
-                        </h3>
-                      </div>
-                      
-                      <div className="mb-3">
-                        {feature.subtitle && (
-                          <p className="text-primary text-xs sm:text-xs md:text-sm lg:text-sm font-medium mb-3 leading-tight">
-                            {feature.subtitle}
-                          </p>
-                        )}
                         
-                        <p className="text-black/70 text-xs sm:text-xs md:text-sm lg:text-sm leading-relaxed">
-                          {feature.description}
+                        {/* Subtitle - always visible */}
+                        <p className="text-primary text-sm font-semibold mb-3 leading-tight">
+                          {feature.subtitle}
                         </p>
-                      </div>
-                    </CardContent>
-                  </Card>
-                </motion.div>
-              ))}
+                        
+                        {/* Description - shown fully on hover, truncated otherwise */}
+                        <div className="flex-1 overflow-hidden">
+                          <p className={`text-black/70 text-sm leading-relaxed transition-all duration-300 ${
+                            isHovered 
+                              ? 'line-clamp-none' 
+                              : 'line-clamp-3'
+                          }`}>
+                            {feature.description}
+                          </p>
+                        </div>
+                        
+                        {/* Hover indicator */}
+                        {!isHovered && (
+                          <div className="mt-2 text-xs text-primary/60 font-medium">
+                            Hover to read more...
+                          </div>
+                        )}
+                      </CardContent>
+                    </Card>
+                  </motion.div>
+                );
+              })}
             </div>
           </div>
 
