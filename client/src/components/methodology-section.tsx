@@ -40,8 +40,14 @@ const benefits = [
 
 export default function MethodologySection() {
   return (
-    <section className="full-width-bg section-spacing" style={{ background: 'linear-gradient(135deg, #3a3835 0%, #2c2a27 100%)' }}>
-      <div className="container">
+    <section className="full-width-bg section-spacing relative" style={{ background: 'linear-gradient(135deg, #3a3835 0%, #2c2a27 100%)' }}>
+      {/* Top gradient fade to blend with features section */}
+      <div className="absolute top-0 left-0 right-0 h-32 pointer-events-none z-10"
+           style={{
+             background: 'linear-gradient(to bottom, rgba(245,244,242,0.95) 0%, rgba(245,244,242,0.7) 25%, rgba(245,244,242,0.3) 50%, rgba(245,244,242,0.1) 75%, transparent 100%)'
+           }}></div>
+      
+      <div className="container relative z-20">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
