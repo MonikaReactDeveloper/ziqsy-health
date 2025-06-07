@@ -91,8 +91,14 @@ export default function EarlyAccessSection() {
   };
 
   return (
-    <section id="early-access" className="full-width-bg section-spacing" style={{ background: 'linear-gradient(135deg, #f8f7f5 0%, #ebe9e6 100%)' }}>
-      <div className="container">
+    <section id="early-access" className="full-width-bg section-spacing relative" style={{ background: 'linear-gradient(135deg, #f8f7f5 0%, #ebe9e6 100%)' }}>
+      {/* Top gradient fade from blog */}
+      <div className="absolute top-0 left-0 right-0 h-20 bg-gradient-to-b from-[rgba(232,229,226,1)] to-transparent pointer-events-none z-10"></div>
+      
+      {/* Bottom gradient fade to footer */}
+      <div className="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-[rgba(58,56,53,1)] to-transparent pointer-events-none z-10"></div>
+      
+      <div className="container relative z-20">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8 lg:gap-12">
           {/* Early Adopter Signup */}
           <motion.div

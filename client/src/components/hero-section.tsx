@@ -21,7 +21,10 @@ export default function HeroSection() {
         backgroundAttachment: 'fixed'
       }}
     >
-      <div className="container relative z-10">
+      {/* Bottom gradient fade to features */}
+      <div className="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-[rgba(245,244,242,1)] to-transparent pointer-events-none z-20"></div>
+      
+      <div className="container relative z-30">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}

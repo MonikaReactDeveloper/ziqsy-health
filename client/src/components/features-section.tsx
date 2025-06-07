@@ -25,8 +25,14 @@ const features = [
 
 export default function FeaturesSection() {
   return (
-    <section id="features" className="full-width-bg section-spacing" style={{ background: 'linear-gradient(135deg, #f5f4f2 0%, #ebe8e4 100%)' }}>
-      <div className="container">
+    <section id="features" className="full-width-bg section-spacing relative" style={{ background: 'linear-gradient(135deg, #f5f4f2 0%, #ebe8e4 100%)' }}>
+      {/* Top gradient fade from hero */}
+      <div className="absolute top-0 left-0 right-0 h-20 bg-gradient-to-b from-[rgba(245,244,242,0.9)] to-transparent pointer-events-none z-10"></div>
+      
+      {/* Bottom gradient fade to methodology */}
+      <div className="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-[rgba(58,56,53,1)] to-transparent pointer-events-none z-10"></div>
+      
+      <div className="container relative z-20">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
