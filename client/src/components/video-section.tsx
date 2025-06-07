@@ -29,7 +29,7 @@ export default function VideoSection() {
       id="videos" 
       className="full-width-bg section-spacing bg-cover bg-center bg-no-repeat relative"
       style={{
-        backgroundImage: "url('https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&h=1200')"
+        backgroundImage: "url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&h=1200')"
       }}
     >
       <div className="absolute inset-0 bg-black/70"></div>
@@ -39,17 +39,18 @@ export default function VideoSection() {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
-          className="text-center content-spacing"
+          className="text-center"
+          style={{ marginBottom: 'var(--space-3xl)' }}
         >
-          <h2 className="text-pure-white content-spacing">
+          <h2 style={{ color: '#ffffff', marginBottom: 'var(--space-lg)' }}>
             See Ziqsy in Action
           </h2>
-          <p className="text-pure-white max-w-3xl mx-auto">
+          <p style={{ color: '#ffffff', maxWidth: '48rem', margin: '0 auto' }}>
             Discover how Ziqsy transforms your health management experience
           </p>
         </motion.div>
         
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 items-center" style={{ gap: 'var(--space-xl)' }}>
           <motion.div
             initial={{ opacity: 0, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -58,7 +59,7 @@ export default function VideoSection() {
           >
             <div className="relative bg-white rounded-2xl overflow-hidden shadow-2xl">
               <img 
-                src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=450" 
+                src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=450" 
                 alt="Health technology demonstration video thumbnail" 
                 className="w-full h-64 object-cover"
               />
@@ -73,7 +74,7 @@ export default function VideoSection() {
             </div>
           </motion.div>
           
-          <div className="space-y-6">
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-lg)' }}>
             {videoCards.map((card, index) => (
               <motion.div
                 key={card.title}
@@ -83,11 +84,11 @@ export default function VideoSection() {
                 viewport={{ once: true }}
               >
                 <Card className="bg-white shadow-md hover:shadow-lg transition-all">
-                  <CardContent className="p-6">
-                    <h3 className="text-pure-black mb-2">
+                  <CardContent style={{ padding: 'var(--space-lg)' }}>
+                    <h3 style={{ color: '#000000', marginBottom: 'var(--space-sm)' }}>
                       {card.title}
                     </h3>
-                    <p className="text-pure-black">
+                    <p style={{ color: '#000000' }}>
                       {card.description}
                     </p>
                   </CardContent>

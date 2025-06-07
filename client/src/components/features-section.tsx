@@ -32,17 +32,18 @@ export default function FeaturesSection() {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
-          className="text-center content-spacing"
+          className="text-center"
+          style={{ marginBottom: 'var(--space-3xl)' }}
         >
-          <h2 className="text-pure-black content-spacing">
+          <h2 style={{ color: '#000000', marginBottom: 'var(--space-lg)' }}>
             Care that adapts to you
           </h2>
-          <p className="text-pure-black max-w-3xl mx-auto">
+          <p style={{ color: '#000000', maxWidth: '48rem', margin: '0 auto' }}>
             No tracking, No hassle! Your life, your data, your biomarkers - Ziqsy does the rest
           </p>
         </motion.div>
         
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3" style={{ gap: 'var(--space-3xl)' }}>
           {features.map((feature, index) => (
             <motion.div
               key={feature.title}
@@ -51,15 +52,15 @@ export default function FeaturesSection() {
               transition={{ duration: 0.8, delay: index * 0.2 }}
               viewport={{ once: true }}
             >
-              <Card className="bg-white p-8 shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-2 border-0">
+              <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-2 border-0" style={{ padding: 'var(--space-3xl)' }}>
                 <CardContent className="p-0">
-                  <div className={`w-16 h-16 rounded-xl flex items-center justify-center mb-6 ${feature.color}`}>
+                  <div className={`w-16 h-16 rounded-xl flex items-center justify-center ${feature.color}`} style={{ marginBottom: 'var(--space-lg)' }}>
                     <feature.icon className="h-8 w-8" />
                   </div>
-                  <h3 className="text-pure-black mb-4">
+                  <h3 style={{ color: '#000000', marginBottom: 'var(--space-lg)' }}>
                     {feature.title}
                   </h3>
-                  <p className="text-pure-black">
+                  <p style={{ color: '#000000' }}>
                     {feature.description}
                   </p>
                 </CardContent>

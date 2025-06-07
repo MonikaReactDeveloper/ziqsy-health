@@ -43,12 +43,13 @@ export default function BlogSection() {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
-          className="text-center content-spacing"
+          className="text-center"
+          style={{ marginBottom: 'var(--space-3xl)' }}
         >
-          <h2 className="text-pure-white content-spacing">
+          <h2 style={{ color: '#ffffff', marginBottom: 'var(--space-lg)' }}>
             Personalized Health Insights
           </h2>
-          <p className="text-pure-white max-w-3xl mx-auto">
+          <p style={{ color: '#ffffff', maxWidth: '48rem', margin: '0 auto' }}>
             Discover how modern science meets traditional wisdom to create health plans that actually work for your lifestyle
           </p>
         </motion.div>

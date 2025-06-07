@@ -47,17 +47,18 @@ export default function MethodologySection() {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
-          className="text-center content-spacing"
+          className="text-center"
+          style={{ marginBottom: 'var(--space-3xl)' }}
         >
-          <h2 className="text-pure-white content-spacing">
+          <h2 style={{ color: '#ffffff', marginBottom: 'var(--space-lg)' }}>
             Why Time is No Longer a Barrier
           </h2>
-          <p className="text-pure-white max-w-4xl mx-auto">
+          <p style={{ color: '#ffffff', maxWidth: '64rem', margin: '0 auto' }}>
             Health is personal, but traditional methods take too long. Ziqsy uses smart science and automation to deliver effortless, evolving health plans that fit your life.
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+        <div className="grid grid-cols-1 lg:grid-cols-2" style={{ gap: 'var(--space-xl)', marginBottom: 'var(--space-3xl)' }}>
           {/* Methodologies */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
@@ -65,11 +66,11 @@ export default function MethodologySection() {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <h3 className="text-pure-white mb-8 flex items-center">
+            <h3 style={{ color: '#ffffff', marginBottom: 'var(--space-3xl)', display: 'flex', alignItems: 'center' }}>
               <TestTube className="mr-3 h-6 w-6 text-primary" />
               Our Multi-Modal Approach
             </h3>
-            <div className="space-y-6">
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-lg)' }}>
               {methodologies.map((method, index) => (
                 <motion.div
                   key={method.title}
@@ -79,21 +80,21 @@ export default function MethodologySection() {
                   viewport={{ once: true }}
                 >
                   <Card className="bg-white shadow-sm hover:shadow-md transition-all border-l-4 border-l-primary">
-                    <CardContent className="p-6">
-                      <div className="flex items-start space-x-4">
+                    <CardContent style={{ padding: 'var(--space-lg)' }}>
+                      <div className="flex items-start" style={{ gap: 'var(--space-lg)' }}>
                         <div className="bg-primary/10 p-3 rounded-lg">
                           <method.icon className="h-6 w-6 text-primary" />
                         </div>
                         <div className="flex-1">
-                          <div className="flex items-center justify-between mb-2">
-                            <h4 className="text-pure-black">
+                          <div className="flex items-center justify-between" style={{ marginBottom: 'var(--space-sm)' }}>
+                            <h4 style={{ color: '#000000' }}>
                               {method.title}
                             </h4>
                             <Badge variant="secondary" className="text-xs">
                               {method.badge}
                             </Badge>
                           </div>
-                          <p className="text-pure-black">
+                          <p style={{ color: '#000000' }}>
                             {method.description}
                           </p>
                         </div>
@@ -112,13 +113,13 @@ export default function MethodologySection() {
             transition={{ duration: 0.8, delay: 0.2 }}
             viewport={{ once: true }}
           >
-            <h3 className="text-pure-white mb-8 flex items-center">
+            <h3 style={{ color: '#ffffff', marginBottom: 'var(--space-3xl)', display: 'flex', alignItems: 'center' }}>
               <Clock className="mr-3 h-6 w-6 text-secondary" />
               Effortless Health Management
             </h3>
             <Card className="bg-white border-0 shadow-lg">
-              <CardContent className="p-8">
-                <div className="space-y-6">
+              <CardContent style={{ padding: 'var(--space-3xl)' }}>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-lg)' }}>
                   {benefits.map((benefit, index) => (
                     <motion.div
                       key={benefit}
@@ -126,10 +127,11 @@ export default function MethodologySection() {
                       whileInView={{ opacity: 1, x: 0 }}
                       transition={{ duration: 0.6, delay: index * 0.1 }}
                       viewport={{ once: true }}
-                      className="flex items-start space-x-3"
+                      className="flex items-start"
+                      style={{ gap: 'var(--space-md)' }}
                     >
                       <div className="bg-primary rounded-full w-2 h-2 mt-2 flex-shrink-0"></div>
-                      <p className="text-pure-black leading-relaxed">
+                      <p style={{ color: '#000000', lineHeight: '1.8' }}>
                         {benefit}
                       </p>
                     </motion.div>
@@ -141,13 +143,14 @@ export default function MethodologySection() {
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.8, delay: 0.6 }}
                   viewport={{ once: true }}
-                  className="mt-8 p-6 bg-gray-50 rounded-xl"
+                  className="bg-gray-50 rounded-xl"
+                  style={{ marginTop: 'var(--space-3xl)', padding: 'var(--space-lg)' }}
                 >
-                  <div className="flex items-center space-x-3 mb-3">
+                  <div className="flex items-center" style={{ gap: 'var(--space-md)', marginBottom: 'var(--space-md)' }}>
                     <Calendar className="h-5 w-5 text-accent" />
-                    <h4 className="text-pure-black">Smart Scheduling</h4>
+                    <h4 style={{ color: '#000000' }}>Smart Scheduling</h4>
                   </div>
-                  <p className="text-pure-black text-sm">
+                  <p style={{ color: '#000000', fontSize: '14px' }}>
                     Ziqsy handles test scheduling, tracks results, and updates your health plan with no effort or input needed from you.
                   </p>
                 </motion.div>

@@ -148,6 +148,17 @@
   .text-pure-white {
     color: #ffffff !important;
   }
+
+  /* Override all gray text */
+  * {
+    --foreground: 0 0% 0% !important;
+    --muted-foreground: 0 0% 0% !important;
+  }
+
+  .dark * {
+    --foreground: 0 0% 100% !important;
+    --muted-foreground: 0 0% 100% !important;
+  }
 }
 
 @layer utilities {
