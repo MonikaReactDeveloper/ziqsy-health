@@ -11,7 +11,7 @@ export default function Footer() {
   return (
     <footer className="bg-slate-900 text-white py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div className="col-span-1 md:col-span-2">
             <h3 className="text-3xl font-bold bg-gradient-to-r from-[#d3a38c] to-[#7e5b48] bg-clip-text text-transparent mb-4 flex items-center">
               <span>Z</span><span className="relative inline-block w-3 h-6">
@@ -79,21 +79,7 @@ export default function Footer() {
             </ul>
           </div>
           
-          <div>
-            <h4 className="text-lg font-semibold mb-4">Company</h4>
-            <ul className="space-y-2 text-slate-300">
-              <li>
-                <button className="hover:text-white transition-colors">
-                  About
-                </button>
-              </li>
-              <li>
-                <button className="hover:text-white transition-colors">
-                  Contact
-                </button>
-              </li>
-            </ul>
-          </div>
+
         </div>
         
         <div className="border-t border-slate-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
