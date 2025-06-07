@@ -32,12 +32,12 @@ export default function HeroSection() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
-          className="text-center max-w-4xl mx-auto"
+          className="text-center max-w-6xl mx-auto"
         >
           <h1 style={{ color: '#ffffff', marginBottom: 'var(--space-lg)', textShadow: '2px 2px 4px rgba(0,0,0,0.7)' }}>
             Wellness, Simplified
           </h1>
-          <p style={{ color: '#ffffff', marginBottom: 'var(--space-3xl)', maxWidth: '48rem', margin: '0 auto var(--space-3xl) auto', textShadow: '1px 1px 3px rgba(0,0,0,0.7)' }}>
+          <p style={{ color: '#ffffff', marginBottom: 'var(--space-3xl)', maxWidth: '64rem', margin: '0 auto var(--space-3xl) auto', textShadow: '1px 1px 3px rgba(0,0,0,0.7)' }}>
             No time for health? Ziqsy syncs with your life - Dynamic plans that follow your routine, not fight it
           </p>
           <div className="flex justify-center items-center">
