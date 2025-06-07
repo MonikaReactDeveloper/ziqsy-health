@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Play } from "lucide-react";
 import { motion } from "framer-motion";
+import diaryImage from "@assets/diary-2116244_1280.jpg";
 
 const videoCards = [
   {
@@ -56,17 +57,15 @@ export default function VideoSection() {
           >
             <div className="relative bg-white rounded-2xl overflow-hidden shadow-2xl">
               <img 
-                src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=450" 
-                alt="Health technology demonstration video thumbnail" 
+                src={diaryImage}
+                alt="Health planning and tracking workspace with weekly planner" 
                 className="w-full h-64 object-cover"
               />
-              <div className="absolute inset-0 bg-black/40 flex items-center justify-center">
-                <Button
-                  onClick={handlePlayVideo}
-                  className="bg-white/20 backdrop-blur-sm border border-white/30 rounded-full w-20 h-20 hover:bg-white/30 transition-all p-0"
-                >
-                  <Play className="h-8 w-8 text-white ml-1" />
-                </Button>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex items-end">
+                <div className="p-6 text-white">
+                  <h4 className="text-lg font-semibold mb-2">Personalized Health Planning</h4>
+                  <p className="text-sm opacity-90">See how Ziqsy creates adaptive weekly plans that fit your lifestyle</p>
+                </div>
               </div>
             </div>
           </motion.div>
