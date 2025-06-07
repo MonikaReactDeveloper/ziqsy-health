@@ -27,6 +27,12 @@ const methodologies = [
     title: "Genetic Profiling",
     description: "DNA analysis and pharmacogenomics for personalized treatment paths",
     badge: "Precision Medicine"
+  },
+  {
+    icon: Calendar,
+    title: "Smart Scheduling",
+    description: "Ziqsy handles test scheduling, tracks results, and updates your health plan with no effort or input needed from you",
+    badge: "Automated"
   }
 ];
 
@@ -151,21 +157,7 @@ export default function MethodologySection() {
                   ))}
                 </div>
                 
-                <motion.div
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.8, delay: 0.6 }}
-                  viewport={{ once: true }}
-                  className="bg-gray-50 rounded-xl mt-6 md:mt-8 lg:mt-12 p-4 md:p-6"
-                >
-                  <div className="flex items-center gap-3 md:gap-4 mb-3 md:mb-4">
-                    <Calendar className="h-4 w-4 md:h-5 md:w-5 text-accent flex-shrink-0" />
-                    <h4 className="text-black font-medium text-sm md:text-base">Smart Scheduling</h4>
-                  </div>
-                  <p className="text-black text-xs md:text-sm leading-relaxed">
-                    Ziqsy handles test scheduling, tracks results, and updates your health plan with no effort or input needed from you.
-                  </p>
-                </motion.div>
+
               </CardContent>
             </Card>
           </motion.div>
