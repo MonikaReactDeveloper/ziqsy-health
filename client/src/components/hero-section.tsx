@@ -34,10 +34,7 @@ export default function HeroSection() {
           className="text-center max-w-4xl mx-auto"
         >
           <h1 style={{ color: '#ffffff', marginBottom: 'var(--space-lg)', textShadow: '2px 2px 4px rgba(0,0,0,0.7)' }}>
-            Wellness,{" "}
-            <span className="bg-gradient-to-r from-[#f4b896] to-[#e8c7a6] bg-clip-text text-transparent">
-              Simplified
-            </span>
+            Wellness, Simplified
           </h1>
           <p style={{ color: '#ffffff', marginBottom: 'var(--space-3xl)', maxWidth: '48rem', margin: '0 auto var(--space-3xl) auto', textShadow: '1px 1px 3px rgba(0,0,0,0.7)' }}>
             No time for health? Ziqsy syncs with your life - Dynamic plans that follow your routine, not fight it
