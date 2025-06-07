@@ -4,20 +4,7 @@ import { Play } from "lucide-react";
 import { motion } from "framer-motion";
 import tasksImage from "@assets/tasks-4026398_1280.jpg";
 
-const videoCards = [
-  {
-    title: "Product Overview",
-    description: "Get a comprehensive tour of Ziqsy's core features and capabilities."
-  },
-  {
-    title: "Health Tracking Demo",
-    description: "See how our advanced algorithms provide personalized health insights."
-  },
-  {
-    title: "User Testimonials",
-    description: "Real stories from our beta users about their health transformation."
-  }
-];
+const videoCards = [];
 
 export default function VideoSection() {
   const handlePlayVideo = () => {
