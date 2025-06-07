@@ -36,21 +36,38 @@ const blogPosts = [
 
 export default function BlogSection() {
   return (
-    <section id="blog" className="full-width-bg section-spacing" style={{ background: 'linear-gradient(135deg, #e8e5e2 0%, #d4d0cc 100%)' }}>
+    <section id="blog" className="section section-light full-width">
       <div className="container">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
-          className="text-center"
-          style={{ marginBottom: 'var(--space-3xl)' }}
+          className="text-center content-block"
         >
-          <h2 style={{ color: '#000000', marginBottom: 'var(--space-lg)' }}>
-            Personalized Health Insights
+          <h2 style={{ 
+            fontFamily: 'var(--font-primary)',
+            fontWeight: 'var(--weight-thin)',
+            fontSize: 'clamp(32px, 6vw, 48px)',
+            lineHeight: '1.2',
+            letterSpacing: '-0.01em',
+            color: '#000000',
+            textAlign: 'center',
+            marginBottom: 'var(--space-lg)'
+          }}>
+            Wellness Insights & Research
           </h2>
-          <p style={{ color: '#000000', maxWidth: '48rem', margin: '0 auto' }}>
-            Discover how modern science meets traditional wisdom to create health plans that actually work for your lifestyle
+          <p style={{ 
+            fontFamily: 'var(--font-primary)',
+            fontWeight: 'var(--weight-thin)',
+            fontSize: 'clamp(16px, 2.5vw, 18px)',
+            lineHeight: '1.8',
+            letterSpacing: '0.01em',
+            color: '#000000',
+            maxWidth: '600px', 
+            margin: '0 auto'
+          }}>
+            Discover the latest advances in personalized wellness technology and adaptive health optimization.
           </p>
         </motion.div>
         
