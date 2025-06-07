@@ -3,6 +3,10 @@ import { Button } from "@/components/ui/button";
 import { Globe, Dna, Target, Zap, Microscope, Shield, AlertTriangle, Sparkles, Smartphone, ChevronLeft, ChevronRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { useRef, useState, useEffect } from "react";
+import microscopeImage from "@assets/microscope-385364_1280.jpg";
+import eyeImage from "@assets/eye-2681783_1280.jpg";
+import diaryImage from "@assets/diary-2116244_1280.jpg";
+import tasksImage from "@assets/tasks-4026398_1280.jpg";
 
 const features = [
   {
@@ -10,63 +14,81 @@ const features = [
     title: "Multimodal Health Engine",
     subtitle: "East Meets West, Personalized to YOU",
     description: "WORLD'S FIRST: The only longevity system combining cutting-edge science with 5,000-year-old Ayurveda and Traditional Chinese Medicine. Tailored to your body type, DNA, and ethnic background—because generic health advice is dead.",
-    color: "text-primary bg-primary/10"
+    color: "text-primary bg-primary/10",
+    bgImage: microscopeImage,
+    textColor: "text-white"
   },
   {
     icon: Dna,
     title: "DNA + Pharmacogenomics Health AI",
     subtitle: "Your Genes Command Your Results",
     description: "BREAKTHROUGH: Your genetics control how you metabolize everything. Ziqsy automatically factors YOUR DNA and pharmacogenomics into every single recommendation. No more supplement roulette—just what works for YOUR biology.",
-    color: "text-secondary bg-secondary/10"
+    color: "text-secondary bg-secondary/10",
+    bgImage: eyeImage,
+    textColor: "text-white"
   },
   {
     icon: Target,
     title: "Body Type + Ethnic Intelligence Engine",
     subtitle: "Finally, Health That Fits Your Heritage",
     description: "REVOLUTIONARY: Different bodies, different rules. The first platform adapting interventions to your body type, ethnic background, and gender-specific risks. Stop forcing your Korean metabolism to follow Mediterranean diets.",
-    color: "text-accent bg-accent/10"
+    color: "text-accent bg-accent/10",
+    bgImage: diaryImage,
+    textColor: "text-black"
   },
   {
     icon: Zap,
     title: "Longevity Autopilot",
     subtitle: "Time-Saving Health for Busy Legends",
     description: "GAME-CHANGER: Time kills more health goals than genetics. Ziqsy automates the research, testing, planning, and tracking—saving you 10+ hours weekly while keeping you younger, stronger, sharper.",
-    color: "text-primary bg-primary/10"
+    color: "text-primary bg-primary/10",
+    bgImage: tasksImage,
+    textColor: "text-black"
   },
   {
     icon: Microscope,
     title: "Testing-Included Health Platform",
     subtitle: "Proof Your Body Can't Argue With",
     description: "INDUSTRY FIRST: Stop guessing, start proving. Essential biomarker testing included in your subscription—discover which supplements, nutrition, and therapies actually move the needle for YOUR unique biology.",
-    color: "text-secondary bg-secondary/10"
+    color: "text-secondary bg-secondary/10",
+    bgImage: microscopeImage,
+    textColor: "text-white"
   },
   {
     icon: Shield,
     title: "Smart Health Safety Net",
     subtitle: "Doctor-Level Safety, Consumer-Level Ease",
     description: "NEVER BEFORE: Every recommendation cross-checked against your medications, conditions, and existing protocols. Drug interactions flagged, doctor consultations triggered when needed—like having a medical team in your pocket.",
-    color: "text-accent bg-accent/10"
+    color: "text-accent bg-accent/10",
+    bgImage: eyeImage,
+    textColor: "text-white"
   },
   {
     icon: AlertTriangle,
     title: "Proactive Health Alert System",
     subtitle: "Catch Problems Before They Catch You",
     description: "BREAKTHROUGH TECH: Your personal early warning system. Ziqsy flags health risks and triggers interventions months before you'd visit a doctor. Prevention isn't just better—it's everything.",
-    color: "text-primary bg-primary/10"
+    color: "text-primary bg-primary/10",
+    bgImage: diaryImage,
+    textColor: "text-black"
   },
   {
     icon: Sparkles,
     title: "Complete Human Optimization",
     subtitle: "Look Incredible, Feel Unstoppable",
     description: "TOTAL TRANSFORMATION: Beyond basic weight loss. Optimize skin radiance, body composition, mental clarity, energy levels, and stress resilience. Become the best version of yourself—inside, outside, everywhere.",
-    color: "text-secondary bg-secondary/10"
+    color: "text-secondary bg-secondary/10",
+    bgImage: tasksImage,
+    textColor: "text-black"
   },
   {
     icon: Smartphone,
     title: "Intelligent Wearable Integration",
     subtitle: "Your Data, Actually Working for You",
     description: "NEXT-LEVEL: Connect Oura, Garmin, Apple Watch, and more. Ziqsy transforms your device data into personalized interventions that deliver results—not just pretty dashboards that collect dust.",
-    color: "text-accent bg-accent/10"
+    color: "text-accent bg-accent/10",
+    bgImage: microscopeImage,
+    textColor: "text-white"
   }
 ];
 
@@ -157,22 +179,29 @@ export default function FeaturesSection() {
                     onMouseEnter={() => setHoveredIndex(index)}
                     onMouseLeave={() => setHoveredIndex(null)}
                   >
-                    <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 border-0 h-full overflow-hidden">
-                      <CardContent className="p-4 h-full flex flex-col">
+                    <Card className="shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 border-0 h-full overflow-hidden relative">
+                      <div 
+                        className="absolute inset-0 bg-cover bg-center"
+                        style={{ 
+                          backgroundImage: `url(${feature.bgImage})`,
+                        }}
+                      />
+                      <div className="absolute inset-0 bg-black/40" />
+                      <CardContent className="p-4 h-full flex flex-col relative z-10">
                         {/* Icon and title section - repositioned based on hover */}
                         {isHovered ? (
                           <div className="flex flex-col items-center text-center mb-2">
-                            <div className={`w-12 h-12 rounded-lg flex items-center justify-center ${feature.color} mb-3`}>
-                              <feature.icon className="h-6 w-6" />
+                            <div className={`w-12 h-12 rounded-lg flex items-center justify-center bg-white/20 backdrop-blur-sm mb-3`}>
+                              <feature.icon className={`h-6 w-6 ${feature.textColor}`} />
                             </div>
-                            <h3 className="text-black text-sm font-bold leading-tight">
+                            <h3 className={`${feature.textColor} text-sm font-bold leading-tight drop-shadow-md`}>
                               {feature.title}
                             </h3>
                           </div>
                         ) : (
                           <div className="flex justify-center mb-4">
-                            <div className={`w-12 h-12 rounded-lg flex items-center justify-center ${feature.color}`}>
-                              <feature.icon className="h-6 w-6" />
+                            <div className={`w-12 h-12 rounded-lg flex items-center justify-center bg-white/20 backdrop-blur-sm`}>
+                              <feature.icon className={`h-6 w-6 ${feature.textColor}`} />
                             </div>
                           </div>
                         )}
@@ -186,13 +215,13 @@ export default function FeaturesSection() {
                             className="flex-1 overflow-hidden"
                           >
                             {/* Subtitle */}
-                            <p className="text-primary text-xs font-semibold mb-3 leading-tight text-center">
+                            <p className={`${feature.textColor} text-xs font-semibold mb-3 leading-tight text-center drop-shadow-md`}>
                               {feature.subtitle}
                             </p>
                             
                             {/* Description */}
                             <div className="overflow-y-auto max-h-[140px] scrollbar-thin scrollbar-thumb-gray-300">
-                              <p className="text-black/70 text-[10px] leading-relaxed">
+                              <p className={`${feature.textColor} text-[10px] leading-relaxed drop-shadow-md`}>
                                 {feature.description}
                               </p>
                             </div>
@@ -202,10 +231,10 @@ export default function FeaturesSection() {
                         {/* Title at bottom when not hovered */}
                         {!isHovered && (
                           <div className="mt-auto text-center">
-                            <h3 className="text-black text-sm font-bold leading-tight mb-2">
+                            <h3 className={`${feature.textColor} text-sm font-bold leading-tight mb-2 drop-shadow-md`}>
                               {feature.title}
                             </h3>
-                            <div className="text-xs text-primary/60 font-medium">
+                            <div className={`text-xs font-medium drop-shadow-md ${feature.textColor === 'text-white' ? 'text-white/80' : 'text-black/80'}`}>
                               Hover for details
                             </div>
                           </div>
