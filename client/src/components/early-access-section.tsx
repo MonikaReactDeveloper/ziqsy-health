@@ -91,41 +91,29 @@ export default function EarlyAccessSection() {
   };
 
   return (
-    <section id="early-access" className="section section-dark full-width">
+    <section id="early-access" className="section" style={{ backgroundColor: '#1a1a1a' }}>
       <div className="container">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8 lg:gap-12">
-          {/* Early Adopter Signup */}
+        <div className="text-center" style={{ maxWidth: '600px', margin: '0 auto' }}>
           <motion.div
-            initial={{ opacity: 0, x: -20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8 }}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
             viewport={{ once: true }}
-            className="order-1 lg:order-1"
           >
-            <Card className="bg-white shadow-lg border-0 h-full">
-              <CardContent className="p-4 md:p-6 lg:p-8 h-full flex flex-col">
-                <div className="text-center mb-6 md:mb-8 lg:mb-12">
-                  <h3 style={{ 
-                    fontFamily: 'var(--font-primary)',
-                    fontWeight: 'var(--weight-thin)',
-                    fontSize: 'clamp(24px, 4vw, 32px)',
-                    lineHeight: '1.3',
-                    color: '#ffffff',
-                    marginBottom: 'var(--space-lg)'
-                  }}>
-                    Ready to Transform Your Wellness?
-                  </h3>
-                  <p style={{ 
-                    fontFamily: 'var(--font-primary)',
-                    fontWeight: 'var(--weight-thin)',
-                    fontSize: 'clamp(16px, 2.5vw, 18px)',
-                    lineHeight: '1.8',
-                    letterSpacing: '0.01em',
-                    color: '#ffffff'
-                  }}>
-                    Join early access for personalized health plans that automatically adapt to your life
-                  </p>
-                </div>
+            <h2 style={{ 
+              color: '#ffffff',
+              marginBottom: 'var(--space-lg)'
+            }}>
+              Start your wellness journey
+            </h2>
+            <p style={{ 
+              fontSize: '18px',
+              lineHeight: '1.6',
+              color: '#a3a3a3',
+              marginBottom: 'var(--space-3xl)'
+            }}>
+              Join early access for personalized health plans that adapt to your lifestyle
+            </p>
                 
                 <form onSubmit={earlyAccessForm.handleSubmit(onEarlyAccessSubmit)} className="flex flex-col gap-4 md:gap-6 flex-1">
                   <div className="flex flex-col gap-2">

@@ -25,100 +25,76 @@ const features = [
 
 export default function FeaturesSection() {
   return (
-    <section id="features" className="section section-wellness full-width">
+    <section id="features" className="section" style={{ backgroundColor: '#fafafa' }}>
       <div className="container">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
+          transition={{ duration: 0.6 }}
           viewport={{ once: true }}
-          className="text-center content-block"
+          className="text-center"
+          style={{ marginBottom: 'var(--space-4xl)' }}
         >
-          <h2 style={{ 
-            fontFamily: 'var(--font-primary)',
-            fontWeight: 'var(--weight-thin)',
-            fontSize: 'clamp(32px, 6vw, 48px)',
-            lineHeight: '1.2',
-            letterSpacing: '-0.01em',
-            color: '#000000',
-            textAlign: 'center',
-            marginBottom: 'var(--space-lg)'
-          }}>
-            Personalized Wellness Intelligence
+          <h2 style={{ marginBottom: 'var(--space-lg)' }}>
+            Advanced health analysis
           </h2>
           <p style={{ 
-            fontFamily: 'var(--font-primary)',
-            fontWeight: 'var(--weight-thin)',
-            fontSize: 'clamp(16px, 2.5vw, 18px)',
-            lineHeight: '1.8',
-            letterSpacing: '0.01em',
-            color: '#000000',
-            maxWidth: '600px', 
+            fontSize: '18px',
+            lineHeight: '1.6',
+            color: '#737373',
+            maxWidth: '580px', 
             margin: '0 auto'
           }}>
-            Adaptive health plans that learn from your unique biomarkers, lifestyle patterns, and wellness goals.
+            Multi-modal approach combining biomarkers, genetics, and traditional medicine for precise health optimization.
           </p>
         </motion.div>
         
-        <div className="grid-3" style={{ marginTop: 'var(--space-3xl)' }}>
+        <div className="grid-3">
           {features.map((feature, index) => (
             <motion.div
               key={feature.title}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: index * 0.2 }}
+              transition={{ duration: 0.6, delay: index * 0.1 }}
               viewport={{ once: true }}
             >
-              <Card className="bg-white border-0" style={{ 
-                minHeight: '300px',
-                boxShadow: '0 1px 3px rgba(0,0,0,0.1)',
-                transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)'
-              }}>
-                <CardContent style={{ 
-                  padding: 'var(--space-2xl)', 
-                  height: '100%', 
-                  display: 'flex', 
+              <div className="card">
+                <div style={{ 
+                  display: 'flex',
                   flexDirection: 'column',
+                  alignItems: 'center',
                   textAlign: 'center'
                 }}>
                   <div style={{ 
-                    padding: 'var(--space-lg)', 
-                    borderRadius: '50%', 
-                    backgroundColor: '#f8fafb', 
-                    marginBottom: 'var(--space-xl)',
-                    display: 'inline-flex',
+                    width: '48px',
+                    height: '48px',
+                    borderRadius: '12px',
+                    backgroundColor: '#f5f5f5',
+                    display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    alignSelf: 'center',
-                    width: '80px',
-                    height: '80px'
+                    marginBottom: 'var(--space-lg)'
                   }}>
-                    <feature.icon style={{ height: '32px', width: '32px', color: '#000000' }} />
+                    <feature.icon style={{ 
+                      width: '24px', 
+                      height: '24px', 
+                      color: '#1a1a1a' 
+                    }} />
                   </div>
-                  <div style={{ flex: '1', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
-                    <h3 style={{ 
-                      fontFamily: 'var(--font-primary)',
-                      fontWeight: 'var(--weight-thin)',
-                      fontSize: 'clamp(20px, 3vw, 24px)',
-                      lineHeight: '1.3',
-                      color: '#000000',
-                      marginBottom: 'var(--space-lg)'
-                    }}>
-                      {feature.title}
-                    </h3>
-                    <p style={{ 
-                      fontFamily: 'var(--font-primary)',
-                      fontWeight: 'var(--weight-thin)',
-                      fontSize: 'clamp(14px, 2vw, 16px)',
-                      lineHeight: '1.8',
-                      letterSpacing: '0.01em',
-                      color: '#000000'
-                    }}>
-                      {feature.description}
-                    </p>
-                  </div>
-                </CardContent>
-              </Card>
+                  <h3 style={{ 
+                    marginBottom: 'var(--space-md)',
+                    color: '#1a1a1a'
+                  }}>
+                    {feature.title}
+                  </h3>
+                  <p style={{ 
+                    color: '#737373',
+                    lineHeight: '1.6'
+                  }}>
+                    {feature.description}
+                  </p>
+                </div>
+              </div>
             </motion.div>
           ))}
         </div>
