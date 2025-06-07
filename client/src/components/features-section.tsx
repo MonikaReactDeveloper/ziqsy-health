@@ -159,11 +159,14 @@ export default function FeaturesSection() {
                   >
                     <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 border-0 h-full overflow-hidden">
                       <CardContent className="p-4 h-full flex flex-col">
-                        {/* Icon - always visible at top */}
-                        <div className="flex justify-center mb-4">
-                          <div className={`w-12 h-12 rounded-lg flex items-center justify-center ${feature.color}`}>
+                        {/* Icon and title section - moves up on hover */}
+                        <div className={`flex flex-col items-center text-center transition-all duration-300 ${isHovered ? 'mb-2' : 'mb-4'}`}>
+                          <div className={`w-12 h-12 rounded-lg flex items-center justify-center ${feature.color} mb-3`}>
                             <feature.icon className="h-6 w-6" />
                           </div>
+                          <h3 className="text-black text-sm font-bold leading-tight">
+                            {feature.title}
+                          </h3>
                         </div>
                         
                         {/* Expandable content - only shown on hover */}
@@ -172,7 +175,7 @@ export default function FeaturesSection() {
                             initial={{ opacity: 0, y: 10 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.2 }}
-                            className="flex-1 overflow-hidden mb-4"
+                            className="flex-1 overflow-hidden"
                           >
                             {/* Subtitle */}
                             <p className="text-primary text-xs font-semibold mb-3 leading-tight text-center">
@@ -188,17 +191,14 @@ export default function FeaturesSection() {
                           </motion.div>
                         )}
                         
-                        {/* Title - always visible at bottom */}
-                        <div className="mt-auto text-center">
-                          <h3 className="text-black text-sm font-bold leading-tight">
-                            {feature.title}
-                          </h3>
-                          {!isHovered && (
-                            <div className="text-xs text-primary/60 font-medium mt-2">
+                        {/* Hover indicator for non-hovered state */}
+                        {!isHovered && (
+                          <div className="mt-auto text-center">
+                            <div className="text-xs text-primary/60 font-medium">
                               Hover for details
                             </div>
-                          )}
-                        </div>
+                          </div>
+                        )}
                       </CardContent>
                     </Card>
                   </motion.div>
