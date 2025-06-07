@@ -133,7 +133,7 @@ export default function FeaturesSection() {
                   whileInView={{ opacity: 1, x: 0 }}
                   transition={{ duration: 0.8, delay: index * 0.1 }}
                   viewport={{ once: true }}
-                  className="flex-shrink-0 w-[200px] h-[200px] md:w-[220px] md:h-[220px]"
+                  className="flex-shrink-0 w-[170px] h-[170px] md:w-[187px] md:h-[187px]"
                 >
                   <Card className="bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 border-0 h-full aspect-square">
                     <CardContent className="p-4 lg:p-5 h-full flex flex-col justify-between">
