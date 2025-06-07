@@ -29,19 +29,19 @@ export default function Navigation() {
     <div className="hidden md:flex items-center space-x-8">
       <button
         onClick={() => scrollToSection("features")}
-        className={`${scrolled ? 'text-white' : 'text-black'} hover:text-primary px-3 py-2 rounded-md text-sm transition-colors`}
+        className={`${scrolled ? 'text-white' : 'text-black'} hover:text-primary px-3 py-2 rounded-md text-sm font-semibold transition-colors`}
       >
         Features
       </button>
       <button
         onClick={() => scrollToSection("methodology")}
-        className={`${scrolled ? 'text-white' : 'text-black'} hover:text-primary px-3 py-2 rounded-md text-sm transition-colors`}
+        className={`${scrolled ? 'text-white' : 'text-black'} hover:text-primary px-3 py-2 rounded-md text-sm font-semibold transition-colors`}
       >
         Why Ziqsy?
       </button>
       <button
         onClick={() => scrollToSection("blog")}
-        className={`${scrolled ? 'text-white' : 'text-black'} hover:text-primary px-3 py-2 rounded-md text-sm transition-colors`}
+        className={`${scrolled ? 'text-white' : 'text-black'} hover:text-primary px-3 py-2 rounded-md text-sm font-semibold transition-colors`}
       >
         Health Insights
       </button>
@@ -52,19 +52,19 @@ export default function Navigation() {
     <>
       <button
         onClick={() => scrollToSection("features")}
-        className="text-black hover:text-primary px-3 py-2 rounded-md text-sm transition-colors"
+        className="text-black hover:text-primary px-3 py-2 rounded-md text-sm font-semibold transition-colors"
       >
         Features
       </button>
       <button
         onClick={() => scrollToSection("methodology")}
-        className="text-black hover:text-primary px-3 py-2 rounded-md text-sm transition-colors"
+        className="text-black hover:text-primary px-3 py-2 rounded-md text-sm font-semibold transition-colors"
       >
         Why Ziqsy?
       </button>
       <button
         onClick={() => scrollToSection("blog")}
-        className="text-black hover:text-primary px-3 py-2 rounded-md text-sm transition-colors"
+        className="text-black hover:text-primary px-3 py-2 rounded-md text-sm font-semibold transition-colors"
       >
         Health Insights
       </button>
