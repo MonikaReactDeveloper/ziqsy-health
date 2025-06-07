@@ -4,6 +4,7 @@ import { Globe, Dna, Target, Zap, Microscope, Shield, AlertTriangle, Sparkles, S
 import { motion } from "framer-motion";
 import { useRef, useState, useEffect } from "react";
 import { ArrowRight } from "lucide-react";
+import dnaImage from "@assets/dna-6517209_1280.jpg";
 
 const features = [
   {
@@ -21,7 +22,7 @@ const features = [
     subtitle: "Your Genes Command Your Results",
     description: "BREAKTHROUGH: Your genetics control how you metabolize everything. Ziqsy automatically factors YOUR DNA and pharmacogenomics into every single recommendation. No more supplement roulette—just what works for YOUR biology.",
     color: "text-secondary bg-secondary/10",
-    bgImage: "https://images.unsplash.com/photo-1576670159805-381ccreate8b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    bgImage: dnaImage,
     textColor: "text-white"
   },
   {
