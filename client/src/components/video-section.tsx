@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Play } from "lucide-react";
 import { motion } from "framer-motion";
-import diaryImage from "@assets/diary-2116244_1280.jpg";
+import tasksImage from "@assets/tasks-4026398_1280.jpg";
 
 const videoCards = [
   {
@@ -57,14 +57,14 @@ export default function VideoSection() {
           >
             <div className="relative bg-white rounded-2xl overflow-hidden shadow-2xl">
               <img 
-                src={diaryImage}
-                alt="Health planning and tracking workspace with weekly planner" 
+                src={tasksImage}
+                alt="To-do list and task planning workspace" 
                 className="w-full h-64 object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex items-end">
                 <div className="p-6 text-white">
-                  <h4 className="text-lg font-semibold mb-2">Personalized Health Planning</h4>
-                  <p className="text-sm opacity-90">See how Ziqsy creates adaptive weekly plans that fit your lifestyle</p>
+                  <h4 className="text-lg font-semibold mb-2">Your Health To-Do List, Simplified</h4>
+                  <p className="text-sm opacity-90">Transform overwhelming health goals into manageable daily actions</p>
                 </div>
               </div>
             </div>
