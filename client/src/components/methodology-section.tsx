@@ -91,12 +91,8 @@ export default function MethodologySection() {
             viewport={{ once: true }}
             className="order-1 lg:order-1"
           >
-            <h3 className="text-white mb-6 md:mb-8 lg:mb-12 flex items-center text-xl font-light">
-              <TestTube className="mr-3 h-5 w-5 md:h-6 md:w-6 text-primary flex-shrink-0" />
-              <span className="leading-tight">Our Multi-Modal Approach</span>
-            </h3>
             <div className="flex flex-col gap-4 md:gap-6">
-              {methodologies.map((method, index) => (
+              {methodologies.slice(0, 3).map((method, index) => (
                 <motion.div
                   key={method.title}
                   initial={{ opacity: 0, y: 20 }}
@@ -104,22 +100,22 @@ export default function MethodologySection() {
                   transition={{ duration: 0.6, delay: index * 0.1 }}
                   viewport={{ once: true }}
                 >
-                  <Card className="bg-white shadow-sm hover:shadow-md transition-all border-0 overflow-hidden">
-                    <CardContent className="p-0">
-                      <div className="flex items-stretch">
-                        <div className="bg-primary/5 p-4 md:p-6 flex items-center justify-center min-w-[60px] md:min-w-[80px]">
-                          <method.icon className="h-5 w-5 md:h-6 md:w-6 text-primary" />
+                  <Card className="bg-white shadow-lg hover:shadow-xl transition-all border-0 overflow-hidden rounded-2xl">
+                    <CardContent className="p-6">
+                      <div className="flex items-center gap-4">
+                        <div className="w-16 h-16 bg-gray-100 rounded-full flex items-center justify-center flex-shrink-0">
+                          <method.icon className="h-8 w-8 text-gray-600" />
                         </div>
-                        <div className="flex-1 p-4 md:p-6">
-                          <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-3">
-                            <h4 className="text-black text-lg font-light leading-tight">
+                        <div className="flex-1">
+                          <div className="flex items-center justify-between mb-2">
+                            <h4 className="text-black text-lg font-medium leading-tight">
                               {method.title}
                             </h4>
-                            <span className="text-sm font-light text-primary/80 uppercase tracking-wide self-start">
+                            <Badge variant="secondary" className="text-xs font-light bg-gray-100 text-gray-600 border-0 rounded-full px-3 py-1">
                               {method.badge}
-                            </span>
+                            </Badge>
                           </div>
-                          <p className="text-black/70 text-sm font-light leading-relaxed">
+                          <p className="text-gray-600 text-sm font-light leading-relaxed">
                             {method.description}
                           </p>
                         </div>
@@ -139,33 +135,28 @@ export default function MethodologySection() {
             viewport={{ once: true }}
             className="order-2 lg:order-2"
           >
-            <h3 className="text-white mb-6 md:mb-8 lg:mb-12 flex items-center text-lg md:text-xl">
-              <Clock className="mr-3 h-5 w-5 md:h-6 md:w-6 text-secondary flex-shrink-0" />
-              <span className="leading-tight">Effortless Health Management</span>
-            </h3>
-            <Card className="bg-white border-0 shadow-lg">
-              <CardContent className="p-4 md:p-6 lg:p-8">
-                <div className="flex flex-col gap-4 md:gap-6">
-                  {benefits.map((benefit, index) => (
-                    <motion.div
-                      key={benefit}
-                      initial={{ opacity: 0, x: 20 }}
-                      whileInView={{ opacity: 1, x: 0 }}
-                      transition={{ duration: 0.6, delay: index * 0.1 }}
-                      viewport={{ once: true }}
-                      className="flex items-start gap-3 md:gap-4"
-                    >
-                      <div className="bg-primary rounded-full w-2 h-2 mt-2 flex-shrink-0"></div>
-                      <p className="text-black leading-relaxed text-sm md:text-base">
-                        {benefit}
-                      </p>
-                    </motion.div>
-                  ))}
-                </div>
-                
-
-              </CardContent>
-            </Card>
+            <div className="space-y-3 md:space-y-4">
+              {benefits.map((benefit, index) => (
+                <motion.div
+                  key={benefit}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.6, delay: index * 0.1 }}
+                  viewport={{ once: true }}
+                >
+                  <Card className="bg-white shadow-lg hover:shadow-xl transition-all border-0 overflow-hidden rounded-2xl">
+                    <CardContent className="p-4">
+                      <div className="flex items-center gap-3">
+                        <div className="bg-primary/20 rounded-full p-2 flex-shrink-0">
+                          <div className="bg-primary w-2 h-2 rounded-full"></div>
+                        </div>
+                        <p className="text-black text-sm font-light leading-relaxed">{benefit}</p>
+                      </div>
+                    </CardContent>
+                  </Card>
+                </motion.div>
+              ))}
+            </div>
           </motion.div>
         </div>
       </div>
