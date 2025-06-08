@@ -116,17 +116,17 @@ export default function MethodologySection() {
                 >
                   <Card className="bg-white shadow-sm hover:shadow-md transition-all border-0 overflow-hidden relative">
                     <div 
-                      className="absolute inset-0 bg-cover bg-center opacity-10"
+                      className="absolute inset-0 bg-cover bg-center"
                       style={{ 
-                        backgroundImage: `url(${method.bgImage})`,
+                        backgroundImage: `linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.8)), url(${method.bgImage})`,
                       }}
                     />
                     <CardContent className="p-0 relative z-10">
                       <div className="flex items-stretch">
-                        <div className="bg-primary/5 p-4 md:p-6 flex items-center justify-center min-w-[60px] md:min-w-[80px] backdrop-blur-sm">
+                        <div className="bg-primary/10 p-4 md:p-6 flex items-center justify-center min-w-[60px] md:min-w-[80px]">
                           <method.icon className="h-5 w-5 md:h-6 md:w-6 text-primary" />
                         </div>
-                        <div className="flex-1 p-4 md:p-6 bg-white/90 backdrop-blur-sm">
+                        <div className="flex-1 p-4 md:p-6">
                           <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-3">
                             <h4 className="text-black text-lg font-light leading-tight">
                               {method.title}
