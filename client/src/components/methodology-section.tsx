@@ -72,7 +72,13 @@ export default function MethodologySection() {
             Why Ziqsy?
           </h2>
           <p style={{ color: '#ffffff', maxWidth: '64rem', margin: '0 auto' }}>
-            Health is personal, but traditional methods take too long. Ziqsy uses smart science and automation to deliver effortless, evolving health plans that fit your life.
+            Stop settling for "okay" health when you could be unstoppable.
+          </p>
+          <p style={{ color: '#ffffff', maxWidth: '64rem', margin: 'var(--space-md) auto 0 auto' }}>
+            While others focus on symptoms, Ziqsy optimizes everything—your energy, skin, mind, and longevity. We unite modern science with ancient wisdom, factor in your DNA and heritage, and automate the complexity so you can focus on living your best life.
+          </p>
+          <p style={{ color: '#ffffff', maxWidth: '64rem', margin: 'var(--space-md) auto 0 auto', fontStyle: 'italic' }}>
+            Because your health journey should be as extraordinary as you are.
           </p>
         </motion.div>
 

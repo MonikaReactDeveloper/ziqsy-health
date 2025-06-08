@@ -3,6 +3,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
+import { useLocation } from "wouter";
 
 const blogPosts = [
   {
@@ -35,6 +36,7 @@ const blogPosts = [
 ];
 
 export default function BlogSection() {
+  const [, navigate] = useLocation();
   return (
     <section id="blog" className="full-width-bg section-spacing relative" style={{ background: 'linear-gradient(135deg, #e8e5e2 0%, #d4d0cc 100%)' }}>
       {/* Top gradient fade */}
@@ -76,7 +78,10 @@ export default function BlogSection() {
               viewport={{ once: true }}
               className="h-full"
             >
-              <Card className="bg-white overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 border-0 h-full relative group">
+              <Card 
+                className="bg-white overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 border-0 h-full relative group cursor-pointer"
+                onClick={() => navigate(`/article/${post.id}`)}
+              >
                 <div 
                   className="relative bg-cover bg-center bg-no-repeat h-full flex flex-col justify-end transition-all duration-300"
                   style={{ 
