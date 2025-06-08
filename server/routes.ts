@@ -150,6 +150,26 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
+  // Serve documentation download
+  app.get("/download-documentation", (req, res) => {
+    try {
+      const fs = require('fs');
+      const path = require('path');
+      const htmlPath = path.join(process.cwd(), "website-documentation.html");
+      
+      if (fs.existsSync(htmlPath)) {
+        res.setHeader('Content-Type', 'text/html');
+        res.setHeader('Content-Disposition', 'attachment; filename="ziqsy-website-documentation.html"');
+        res.sendFile(htmlPath);
+      } else {
+        res.status(404).send('Documentation file not found');
+      }
+    } catch (error) {
+      console.error("Documentation download error:", error);
+      res.status(500).send('Error downloading documentation');
+    }
+  });
+
   const httpServer = createServer(app);
   return httpServer;
 }
