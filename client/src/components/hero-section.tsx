@@ -35,12 +35,12 @@ export default function HeroSection() {
           className="text-center max-w-6xl mx-auto"
         >
           <h1 
-            className="font-light text-5xl md:text-6xl lg:text-7xl tracking-wide leading-tight"
+            className="font-normal text-5xl md:text-6xl lg:text-7xl tracking-wide leading-tight"
             style={{ 
               color: '#ffffff', 
               marginBottom: '2rem', 
               textShadow: '2px 2px 8px rgba(0,0,0,0.8)',
-              fontWeight: '300'
+              fontWeight: '400'
             }}
           >
             Wellness, Simplified
@@ -61,10 +61,10 @@ export default function HeroSection() {
           <div className="flex justify-center items-center">
             <Button 
               onClick={() => scrollToSection("early-access")}
-              className="bg-white hover:bg-gray-100 text-black font-medium rounded-full px-8 py-3 text-base transition-all transform hover:scale-105 shadow-lg border-0"
+              className="bg-primary hover:bg-[#7e5b48] text-white font-normal rounded-lg px-8 py-3 text-base transition-all transform hover:scale-105 shadow-lg border-0"
               style={{ 
                 fontSize: '16px',
-                fontWeight: '500'
+                fontWeight: '400'
               }}
             >
               <Rocket className="mr-2 h-4 w-4" />

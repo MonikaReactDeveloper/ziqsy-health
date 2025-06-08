@@ -138,7 +138,7 @@ export default function Navigation() {
           <div className="hidden md:flex items-center">
             <Button
               onClick={() => scrollToSection("early-access")}
-              className="bg-primary text-white hover:opacity-90"
+              className="bg-primary text-white hover:opacity-90 rounded-lg px-6 py-2"
             >
               Join Beta
             </Button>
