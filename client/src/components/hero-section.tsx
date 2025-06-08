@@ -34,19 +34,40 @@ export default function HeroSection() {
           transition={{ duration: 0.8 }}
           className="text-center max-w-6xl mx-auto"
         >
-          <h1 style={{ color: '#ffffff', marginBottom: 'var(--space-lg)', textShadow: '2px 2px 4px rgba(0,0,0,0.7)' }}>
+          <h1 
+            className="font-light text-5xl md:text-6xl lg:text-7xl tracking-wide leading-tight"
+            style={{ 
+              color: '#ffffff', 
+              marginBottom: '2rem', 
+              textShadow: '2px 2px 8px rgba(0,0,0,0.8)',
+              fontWeight: '300'
+            }}
+          >
             Wellness, Simplified
           </h1>
-          <p style={{ color: '#ffffff', marginBottom: 'var(--space-3xl)', maxWidth: '64rem', margin: '0 auto var(--space-3xl) auto', textShadow: '1px 1px 3px rgba(0,0,0,0.7)' }}>
+          <p 
+            className="text-lg md:text-xl font-normal leading-relaxed"
+            style={{ 
+              color: '#ffffff', 
+              marginBottom: '3rem', 
+              maxWidth: '50rem', 
+              margin: '0 auto 3rem auto', 
+              textShadow: '1px 1px 4px rgba(0,0,0,0.8)',
+              fontWeight: '400'
+            }}
+          >
             No time for health? Ziqsy syncs with your life - Highly personalised health optimisation that follows your plan and not fight it
           </p>
           <div className="flex justify-center items-center">
             <Button 
               onClick={() => scrollToSection("early-access")}
-              className="bg-primary hover:bg-[#7e5b48] transition-all transform hover:scale-105 shadow-lg"
-              style={{ color: '#ffffff', padding: 'var(--space-lg) var(--space-3xl)', fontSize: '18px' }}
+              className="bg-white hover:bg-gray-100 text-black font-medium rounded-full px-8 py-3 text-base transition-all transform hover:scale-105 shadow-lg border-0"
+              style={{ 
+                fontSize: '16px',
+                fontWeight: '500'
+              }}
             >
-              <Rocket className="mr-2 h-5 w-5" />
+              <Rocket className="mr-2 h-4 w-4" />
               Join Early Access
             </Button>
           </div>
