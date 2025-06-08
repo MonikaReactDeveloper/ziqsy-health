@@ -211,16 +211,16 @@ export default function FeaturesSection() {
                             
                             {/* Content at bottom */}
                             <div className="text-center">
-                              <h3 className={`${feature.textColor} text-base font-bold leading-tight mb-3 drop-shadow-md`}>
+                              <h3 className={`${feature.textColor} text-base font-light leading-tight mb-3 drop-shadow-md`}>
                                 {feature.title}
                               </h3>
                               
-                              <p className={`${feature.textColor} text-xs font-semibold mb-3 leading-tight drop-shadow-md`}>
+                              <p className={`${feature.textColor} text-xs font-light mb-3 leading-tight drop-shadow-md`}>
                                 {feature.subtitle}
                               </p>
                               
                               <div className="overflow-y-auto max-h-[120px] scrollbar-thin scrollbar-thumb-gray-300">
-                                <p className={`${feature.textColor} text-[10px] leading-relaxed drop-shadow-md`}>
+                                <p className={`${feature.textColor} text-[10px] font-light leading-relaxed drop-shadow-md`}>
                                   {feature.description}
                                 </p>
                               </div>
@@ -229,7 +229,7 @@ export default function FeaturesSection() {
                         ) : (
                           <div className="mt-auto relative">
                             <div className="text-center pr-8">
-                              <h3 className={`${feature.textColor} text-base font-bold leading-tight mb-2 drop-shadow-md`}>
+                              <h3 className={`${feature.textColor} text-base font-light leading-tight mb-2 drop-shadow-md`}>
                                 {feature.title}
                               </h3>
                             </div>
