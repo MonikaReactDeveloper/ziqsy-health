@@ -216,7 +216,7 @@ export default function FeaturesSection() {
                                 {feature.title}
                               </h3>
                               
-                              <p className={`${feature.textColor} text-sm font-light mb-3 leading-tight drop-shadow-md`}>
+                              <p className={`${feature.textColor} text-sm font-light italic mb-3 leading-tight drop-shadow-md`}>
                                 {feature.subtitle}
                               </p>
                               
