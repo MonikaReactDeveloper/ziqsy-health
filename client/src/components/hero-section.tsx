@@ -61,7 +61,7 @@ export default function HeroSection() {
           <div className="flex justify-center items-center">
             <Button 
               onClick={() => scrollToSection("early-access")}
-              className="bg-primary hover:bg-[#7e5b48] text-white rounded-lg px-8 py-3 text-base transition-all transform hover:scale-105 shadow-lg border-0"
+              className="bg-primary hover:bg-[#7e5b48] text-white rounded-full px-8 py-3 text-base transition-all transform hover:scale-105 shadow-lg border-0"
               style={{ 
                 fontSize: '16px',
                 fontWeight: '300'
