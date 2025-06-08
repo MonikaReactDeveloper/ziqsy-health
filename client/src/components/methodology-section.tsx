@@ -2,6 +2,11 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Clock, TestTube, Eye, Leaf, Dna, Calendar } from "lucide-react";
 import { motion } from "framer-motion";
+import bloodTestImage from "@assets/blood-test-5601437_1280.jpg";
+import eyeImage from "@assets/eye-2681783_1280.jpg";
+import microscopeImage from "@assets/microscope-385364_1280.jpg";
+import dnaImage from "@assets/dna-6517209_1280.jpg";
+import tasksImage from "@assets/tasks-4026398_1280.jpg";
 
 const methodologies = [
   {
@@ -9,35 +14,35 @@ const methodologies = [
     title: "Biomarker Analysis",
     description: "Advanced blood and metabolic testing for sharper, smarter health insights",
     badge: "Free & Paid Tests",
-    bgImage: "/blood-test-5601437_1280.jpg"
+    bgImage: bloodTestImage
   },
   {
     icon: Eye,
     title: "Visual Analysis",
     description: "Advanced imaging and visual assessment for health pattern recognition",
     badge: "AI-Powered",
-    bgImage: "/eye-2681783_1280.jpg"
+    bgImage: eyeImage
   },
   {
     icon: Leaf,
     title: "Traditional Medicine",
     description: "Ayurveda and TCM principles integrated with modern science",
     badge: "Holistic",
-    bgImage: "/microscope-385364_1280.jpg"
+    bgImage: microscopeImage
   },
   {
     icon: Dna,
     title: "Genetic Profiling",
     description: "DNA analysis and pharmacogenomics for personalized treatment paths",
     badge: "Precision Medicine",
-    bgImage: "/dna-6517209_1280.jpg"
+    bgImage: dnaImage
   },
   {
     icon: Calendar,
     title: "Smart Scheduling",
     description: "Ziqsy handles test scheduling, tracks results, and updates your health plan with no effort or input needed from you",
     badge: "Automated",
-    bgImage: "/tasks-4026398_1280.jpg"
+    bgImage: tasksImage
   }
 ];
 
