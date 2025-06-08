@@ -4,7 +4,7 @@ import { Play } from "lucide-react";
 import { motion } from "framer-motion";
 import tasksImage from "@assets/tasks-4026398_1280.jpg";
 
-const videoCards = [];
+const videoCards: Array<{title: string; description: string}> = [];
 
 export default function VideoSection() {
   const handlePlayVideo = () => {
