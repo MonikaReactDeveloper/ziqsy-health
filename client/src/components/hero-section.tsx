@@ -38,7 +38,7 @@ export default function HeroSection() {
             Wellness, Simplified
           </h1>
           <p style={{ color: '#ffffff', marginBottom: 'var(--space-3xl)', maxWidth: '64rem', margin: '0 auto var(--space-3xl) auto', textShadow: '1px 1px 3px rgba(0,0,0,0.7)' }}>
-            No time for health? Ziqsy syncs with your life - Dynamic plans that follow your routine, not fight it
+            No time for health? Ziqsy syncs with your life - Highly personalised health optimisation that follows your plan and not fight it
           </p>
           <div className="flex justify-center items-center">
             <Button 

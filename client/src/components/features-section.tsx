@@ -168,8 +168,8 @@ export default function FeaturesSection() {
             <div className="flex gap-4 pb-4" style={{ width: 'max-content' }}>
               {features.map((feature, index) => {
                 const isHovered = hoveredIndex === index;
-                const baseWidth = "w-[217px]";
-                const expandedWidth = "w-[423px]";
+                const baseWidth = "w-[282px]";
+                const expandedWidth = "w-[550px]";
                 
                 return (
                   <motion.div
