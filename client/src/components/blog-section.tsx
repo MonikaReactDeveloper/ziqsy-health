@@ -40,7 +40,7 @@ const blogPosts = [
     category: "Science",
     categoryColor: "bg-secondary/10 text-secondary",
     date: "Dec 8, 2024",
-    image: "/dna-image.jpg"
+    image: "/stethoscope-image.jpg"
   },
   {
     id: 5,
@@ -49,7 +49,7 @@ const blogPosts = [
     category: "Traditional Medicine",
     categoryColor: "bg-primary/10 text-primary",
     date: "Dec 5, 2024",
-    image: "/microscope-image.jpg"
+    image: "/ayurveda-image.jpg"
   },
   {
     id: 6,
@@ -58,7 +58,7 @@ const blogPosts = [
     category: "Prevention",
     categoryColor: "bg-accent/10 text-accent",
     date: "Dec 3, 2024",
-    image: "/lab-image.jpg"
+    image: "/analysis-image.jpg"
   }
 ];
 

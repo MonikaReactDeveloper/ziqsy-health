@@ -266,7 +266,7 @@ Your genetics don't determine your destiny—they reveal your potential. Persona
 Welcome to the future of healthcare. It's been waiting for you.`,
     category: "Science",
     date: "Dec 8, 2024",
-    image: "/dna-image.jpg"
+    image: "/stethoscope-image.jpg"
   },
   5: {
     title: "Ancient Wisdom Meets Modern Science",
@@ -372,7 +372,7 @@ At Ziqsy, we honor the wisdom of our ancestors while embracing the precision of 
 Ancient wisdom, modern precision, personal transformation.`,
     category: "Traditional Medicine",
     date: "Dec 5, 2024",
-    image: "/microscope-image.jpg"
+    image: "/ayurveda-image.jpg"
   },
   6: {
     title: "The Future of Preventive Healthcare",
@@ -527,7 +527,7 @@ Don't wait for the healthcare system to change. Your health is too important, an
 Prevention isn't just the future of healthcare—it's the future of human potential. Because the best treatment for disease is never getting it in the first place.`,
     category: "Prevention",
     date: "Dec 3, 2024",
-    image: "/lab-image.jpg"
+    image: "/analysis-image.jpg"
   }
 };
 
