@@ -32,6 +32,33 @@ const blogPosts = [
     categoryColor: "bg-accent/10 text-accent",
     date: "Dec 10, 2024",
     image: "/eye-image.jpg"
+  },
+  {
+    id: 4,
+    title: "The Personalized Medicine Revolution",
+    excerpt: "One-size-fits-all health advice is dead. Learn how DNA analysis, pharmacogenomics, and biomarker testing create truly personalized health strategies that work for your unique biology.",
+    category: "Science",
+    categoryColor: "bg-secondary/10 text-secondary",
+    date: "Dec 8, 2024",
+    image: "/dna-image.jpg"
+  },
+  {
+    id: 5,
+    title: "Ancient Wisdom Meets Modern Science",
+    excerpt: "Ayurveda and Traditional Chinese Medicine have guided health for millennia. Discover how integrating these time-tested approaches with modern research creates powerful healing protocols.",
+    category: "Traditional Medicine",
+    categoryColor: "bg-primary/10 text-primary",
+    date: "Dec 5, 2024",
+    image: "/microscope-image.jpg"
+  },
+  {
+    id: 6,
+    title: "The Future of Preventive Healthcare",
+    excerpt: "Early detection saves lives and money. Explore how AI-powered health monitoring and predictive analytics are revolutionizing preventive care and catching problems before they start.",
+    category: "Prevention",
+    categoryColor: "bg-accent/10 text-accent",
+    date: "Dec 3, 2024",
+    image: "/lab-image.jpg"
   }
 ];
 
