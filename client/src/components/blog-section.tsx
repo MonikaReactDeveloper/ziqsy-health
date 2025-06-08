@@ -95,70 +95,69 @@ export default function BlogSection() {
           </p>
         </motion.div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 grid-rows-1" style={{ gap: 'var(--space-3xl)' }}>
-          {blogPosts.map((post, index) => (
-            <motion.article
-              key={post.id}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: index * 0.2 }}
-              viewport={{ once: true }}
-              className="h-full"
-            >
-              <Card 
-                className="bg-white overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 border-0 h-full relative group cursor-pointer"
-                onClick={() => navigate(`/article/${post.id}`)}
+        <div className="overflow-x-auto pb-4">
+          <div className="flex gap-6 md:gap-8 min-w-max">
+            {blogPosts.map((post, index) => (
+              <motion.article
+                key={post.id}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.8, delay: index * 0.2 }}
+                viewport={{ once: true }}
+                className="h-full flex-shrink-0 w-80"
               >
-                <div 
-                  className="relative bg-cover bg-center bg-no-repeat h-full flex flex-col justify-end transition-all duration-300"
-                  style={{ 
-                    backgroundImage: `linear-gradient(to top, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.5) 25%, rgba(255,255,255,0.1) 50%, transparent 100%), url(${post.image})`,
-                    minHeight: '400px'
-                  }}
+                <Card 
+                  className="bg-white overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 border-0 h-full relative group cursor-pointer"
+                  onClick={() => navigate(`/article/${post.id}`)}
                 >
-                  <div className="absolute inset-0 bg-gradient-to-t from-white/90 via-white/30 to-transparent group-hover:from-white/95 group-hover:via-white/60 group-hover:to-white/10 transition-all duration-300"></div>
-                  <CardContent className="relative z-10 p-4 md:p-6 bg-gradient-to-t from-white/95 via-white/80 to-transparent backdrop-blur-sm transition-all duration-300 group-hover:from-white/98 group-hover:via-white/95 group-hover:to-white/40"
+                  <div 
+                    className="relative bg-cover bg-center bg-no-repeat h-full flex flex-col justify-end transition-all duration-300"
                     style={{ 
-                      maxHeight: '40%',
-                      transition: 'all 0.3s ease-in-out'
+                      backgroundImage: `linear-gradient(to top, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.5) 25%, rgba(255,255,255,0.1) 50%, transparent 100%), url(${post.image})`,
+                      minHeight: '400px'
                     }}
                   >
-                    <style>{`
-                      .group:hover .line-clamp-2 {
-                        -webkit-line-clamp: unset;
-                        overflow: visible;
-                      }
-                      .group:hover {
-                        height: auto !important;
-                      }
-                      .group:hover .relative.z-10 {
-                        max-height: none !important;
-                        height: auto !important;
-                      }
-                    `}</style>
-                    <div className="flex items-center justify-between mb-2 transition-all duration-300">
-                      <Badge className={`${post.categoryColor} text-xs`}>
-                        {post.category}
-                      </Badge>
-                      <span className="text-black text-xs opacity-80">
-                        {post.date}
-                      </span>
-                    </div>
-                    <h3 className="text-black mb-2 text-sm md:text-base font-semibold leading-tight">
-                      {post.title}
-                    </h3>
-                    <p className="text-black mb-3 text-xs md:text-sm leading-relaxed line-clamp-2 group-hover:line-clamp-none transition-all duration-300">
-                      {post.excerpt}
-                    </p>
-
-                  </CardContent>
-                </div>
-              </Card>
-            </motion.article>
-          ))}
+                    <div className="absolute inset-0 bg-gradient-to-t from-white/90 via-white/30 to-transparent group-hover:from-white/95 group-hover:via-white/60 group-hover:to-white/10 transition-all duration-300"></div>
+                    <CardContent className="relative z-10 p-4 md:p-6 bg-gradient-to-t from-white/95 via-white/80 to-transparent backdrop-blur-sm transition-all duration-300 group-hover:from-white/98 group-hover:via-white/95 group-hover:to-white/40"
+                      style={{ 
+                        maxHeight: '40%',
+                        transition: 'all 0.3s ease-in-out'
+                      }}
+                    >
+                      <style>{`
+                        .group:hover .line-clamp-2 {
+                          -webkit-line-clamp: unset;
+                          overflow: visible;
+                        }
+                        .group:hover {
+                          height: auto !important;
+                        }
+                        .group:hover .relative.z-10 {
+                          max-height: none !important;
+                          height: auto !important;
+                        }
+                      `}</style>
+                      <div className="flex items-center justify-between mb-2 transition-all duration-300">
+                        <Badge className={`${post.categoryColor} text-xs`}>
+                          {post.category}
+                        </Badge>
+                        <span className="text-black text-xs opacity-80">
+                          {post.date}
+                        </span>
+                      </div>
+                      <h3 className="text-black mb-2 text-sm md:text-base font-semibold leading-tight">
+                        {post.title}
+                      </h3>
+                      <p className="text-black mb-3 text-xs md:text-sm leading-relaxed line-clamp-2 group-hover:line-clamp-none transition-all duration-300">
+                        {post.excerpt}
+                      </p>
+                    </CardContent>
+                  </div>
+                </Card>
+              </motion.article>
+            ))}
+          </div>
         </div>
-        
-
       </div>
     </section>
   );
