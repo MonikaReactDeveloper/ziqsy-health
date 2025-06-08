@@ -104,17 +104,17 @@ export default function EarlyAccessSection() {
             <Card className="bg-white shadow-lg border-0 h-full">
               <CardContent className="p-4 md:p-6 lg:p-8 h-full flex flex-col">
                 <div className="text-center mb-6 md:mb-8 lg:mb-12">
-                  <h3 className="text-black mb-4 md:mb-6 text-lg md:text-xl font-semibold leading-tight">
+                  <h3 className="text-black mb-4 md:mb-6 text-xl font-light leading-tight">
                     Early Access
                   </h3>
-                  <p className="text-black text-sm md:text-base leading-relaxed">
+                  <p className="text-black text-lg font-light leading-relaxed">
                     Join early access for personalized health plans that automatically adapt to your life
                   </p>
                 </div>
                 
                 <form onSubmit={earlyAccessForm.handleSubmit(onEarlyAccessSubmit)} className="flex flex-col gap-4 md:gap-6 flex-1">
                   <div className="flex flex-col gap-2">
-                    <Label htmlFor="earlyAccessEmail" className="text-black text-sm md:text-base">Email Address <span className="text-black">*</span></Label>
+                    <Label htmlFor="earlyAccessEmail" className="text-black text-sm font-light">Email Address <span className="text-black">*</span></Label>
                     <Input
                       id="earlyAccessEmail"
                       type="email"

@@ -60,10 +60,10 @@ export default function BlogSection() {
           className="text-center"
           style={{ marginBottom: 'var(--space-3xl)' }}
         >
-          <h2 style={{ color: '#000000', marginBottom: 'var(--space-lg)' }}>
+          <h2 className="text-3xl md:text-4xl font-light" style={{ color: '#000000', marginBottom: 'var(--space-lg)' }}>
             Personalized Health Insights
           </h2>
-          <p style={{ color: '#000000', maxWidth: '48rem', margin: '0 auto' }}>
+          <p className="text-lg font-light" style={{ color: '#000000', maxWidth: '48rem', margin: '0 auto' }}>
             Discover how modern science meets traditional wisdom to create health plans that actually work for your lifestyle
           </p>
         </motion.div>

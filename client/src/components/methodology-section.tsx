@@ -68,16 +68,16 @@ export default function MethodologySection() {
           className="text-center"
           style={{ marginBottom: 'var(--space-3xl)' }}
         >
-          <h2 style={{ color: '#ffffff', marginBottom: 'var(--space-lg)' }}>
+          <h2 className="text-3xl md:text-4xl font-light" style={{ color: '#ffffff', marginBottom: 'var(--space-lg)' }}>
             Why Ziqsy?
           </h2>
-          <p style={{ color: '#ffffff', maxWidth: '64rem', margin: '0 auto' }}>
+          <p className="text-lg font-light" style={{ color: '#ffffff', maxWidth: '64rem', margin: '0 auto' }}>
             Stop settling for "okay" health when you could be unstoppable.
           </p>
-          <p style={{ color: '#ffffff', maxWidth: '64rem', margin: 'var(--space-md) auto 0 auto' }}>
+          <p className="text-lg font-light" style={{ color: '#ffffff', maxWidth: '64rem', margin: 'var(--space-md) auto 0 auto' }}>
             While others focus on symptoms, Ziqsy optimizes everything—your energy, skin, mind, and longevity. We unite modern science with ancient wisdom, factor in your DNA and heritage, and automate the complexity so you can focus on living your best life.
           </p>
-          <p style={{ color: '#ffffff', maxWidth: '64rem', margin: 'var(--space-md) auto 0 auto', fontStyle: 'italic' }}>
+          <p className="text-lg font-light italic" style={{ color: '#ffffff', maxWidth: '64rem', margin: 'var(--space-md) auto 0 auto' }}>
             Because your health journey should be as extraordinary as you are.
           </p>
         </motion.div>
@@ -91,7 +91,7 @@ export default function MethodologySection() {
             viewport={{ once: true }}
             className="order-1 lg:order-1"
           >
-            <h3 className="text-white mb-6 md:mb-8 lg:mb-12 flex items-center text-lg md:text-xl">
+            <h3 className="text-white mb-6 md:mb-8 lg:mb-12 flex items-center text-xl font-light">
               <TestTube className="mr-3 h-5 w-5 md:h-6 md:w-6 text-primary flex-shrink-0" />
               <span className="leading-tight">Our Multi-Modal Approach</span>
             </h3>
@@ -112,14 +112,14 @@ export default function MethodologySection() {
                         </div>
                         <div className="flex-1 p-4 md:p-6">
                           <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-3">
-                            <h4 className="text-black text-sm md:text-base font-semibold leading-tight">
+                            <h4 className="text-black text-lg font-light leading-tight">
                               {method.title}
                             </h4>
-                            <span className="text-xs font-medium text-primary/80 uppercase tracking-wide self-start">
+                            <span className="text-sm font-light text-primary/80 uppercase tracking-wide self-start">
                               {method.badge}
                             </span>
                           </div>
-                          <p className="text-black/70 text-xs md:text-sm leading-relaxed">
+                          <p className="text-black/70 text-sm font-light leading-relaxed">
                             {method.description}
                           </p>
                         </div>
