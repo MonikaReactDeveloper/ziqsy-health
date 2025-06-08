@@ -82,60 +82,83 @@ export default function MethodologySection() {
           </p>
         </motion.div>
 
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
-          className="max-w-4xl mx-auto"
-        >
-          <Card className="bg-white shadow-lg border-0 overflow-hidden rounded-2xl">
-            <CardContent className="p-8">
-              <h3 className="text-black text-xl font-light mb-6 text-center">
-                Our Comprehensive Approach
-              </h3>
-              
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                {/* All methodologies combined */}
-                <div className="space-y-4">
-                  {methodologies.map((method, index) => (
-                    <div key={method.title} className="flex items-start gap-3">
-                      <div className="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
-                        <method.icon className="h-5 w-5 text-gray-600" />
-                      </div>
-                      <div className="flex-1">
-                        <div className="flex items-center gap-2 mb-1">
-                          <h4 className="text-black text-sm font-medium leading-tight">
-                            {method.title}
-                          </h4>
-                          <Badge variant="secondary" className="text-xs font-light bg-gray-100 text-gray-600 border-0 rounded-full px-2 py-0.5">
-                            {method.badge}
-                          </Badge>
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8 lg:gap-12 mb-8 md:mb-12 lg:mb-16">
+          {/* Methodologies */}
+          <motion.div
+            initial={{ opacity: 0, x: -20 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.8 }}
+            viewport={{ once: true }}
+            className="order-1 lg:order-1"
+          >
+            <div className="flex flex-col gap-4 md:gap-6">
+              {methodologies.slice(0, 3).map((method, index) => (
+                <motion.div
+                  key={method.title}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.6, delay: index * 0.1 }}
+                  viewport={{ once: true }}
+                >
+                  <Card className="bg-white shadow-lg hover:shadow-xl transition-all border-0 overflow-hidden rounded-2xl">
+                    <CardContent className="p-6">
+                      <div className="flex items-center gap-4">
+                        <div className="w-16 h-16 bg-gray-100 rounded-full flex items-center justify-center flex-shrink-0">
+                          <method.icon className="h-8 w-8 text-gray-600" />
                         </div>
-                        <p className="text-gray-600 text-xs font-light leading-relaxed">
-                          {method.description}
-                        </p>
+                        <div className="flex-1">
+                          <div className="flex items-center justify-between mb-2">
+                            <h4 className="text-black text-lg font-medium leading-tight">
+                              {method.title}
+                            </h4>
+                            <Badge variant="secondary" className="text-xs font-light bg-gray-100 text-gray-600 border-0 rounded-full px-3 py-1">
+                              {method.badge}
+                            </Badge>
+                          </div>
+                          <p className="text-gray-600 text-sm font-light leading-relaxed">
+                            {method.description}
+                          </p>
+                        </div>
                       </div>
-                    </div>
-                  ))}
-                </div>
+                    </CardContent>
+                  </Card>
+                </motion.div>
+              ))}
+            </div>
+          </motion.div>
 
-                {/* Benefits */}
-                <div className="space-y-4">
-                  <h4 className="text-black text-sm font-medium mb-3">What This Means for You:</h4>
-                  {benefits.map((benefit, index) => (
-                    <div key={benefit} className="flex items-start gap-3">
-                      <div className="bg-primary/20 rounded-full p-1.5 flex-shrink-0 mt-1">
-                        <div className="bg-primary w-1.5 h-1.5 rounded-full"></div>
+          {/* Benefits */}
+          <motion.div
+            initial={{ opacity: 0, x: 20 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
+            viewport={{ once: true }}
+            className="order-2 lg:order-2"
+          >
+            <div className="space-y-3 md:space-y-4">
+              {benefits.map((benefit, index) => (
+                <motion.div
+                  key={benefit}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.6, delay: index * 0.1 }}
+                  viewport={{ once: true }}
+                >
+                  <Card className="bg-white shadow-lg hover:shadow-xl transition-all border-0 overflow-hidden rounded-2xl">
+                    <CardContent className="p-4">
+                      <div className="flex items-center gap-3">
+                        <div className="bg-primary/20 rounded-full p-2 flex-shrink-0">
+                          <div className="bg-primary w-2 h-2 rounded-full"></div>
+                        </div>
+                        <p className="text-black text-sm font-light leading-relaxed">{benefit}</p>
                       </div>
-                      <p className="text-black text-xs font-light leading-relaxed">{benefit}</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </CardContent>
-          </Card>
-        </motion.div>
+                    </CardContent>
+                  </Card>
+                </motion.div>
+              ))}
+            </div>
+          </motion.div>
+        </div>
       </div>
     </section>
   );
