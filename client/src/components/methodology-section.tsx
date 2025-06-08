@@ -8,31 +8,36 @@ const methodologies = [
     icon: TestTube,
     title: "Biomarker Analysis",
     description: "Advanced blood and metabolic testing for sharper, smarter health insights",
-    badge: "Free & Paid Tests"
+    badge: "Free & Paid Tests",
+    bgImage: "/blood-test-5601437_1280.jpg"
   },
   {
     icon: Eye,
     title: "Visual Analysis",
     description: "Advanced imaging and visual assessment for health pattern recognition",
-    badge: "AI-Powered"
+    badge: "AI-Powered",
+    bgImage: "/eye-2681783_1280.jpg"
   },
   {
     icon: Leaf,
     title: "Traditional Medicine",
     description: "Ayurveda and TCM principles integrated with modern science",
-    badge: "Holistic"
+    badge: "Holistic",
+    bgImage: "/microscope-385364_1280.jpg"
   },
   {
     icon: Dna,
     title: "Genetic Profiling",
     description: "DNA analysis and pharmacogenomics for personalized treatment paths",
-    badge: "Precision Medicine"
+    badge: "Precision Medicine",
+    bgImage: "/dna-6517209_1280.jpg"
   },
   {
     icon: Calendar,
     title: "Smart Scheduling",
     description: "Ziqsy handles test scheduling, tracks results, and updates your health plan with no effort or input needed from you",
-    badge: "Automated"
+    badge: "Automated",
+    bgImage: "/tasks-4026398_1280.jpg"
   }
 ];
 
@@ -104,13 +109,19 @@ export default function MethodologySection() {
                   transition={{ duration: 0.6, delay: index * 0.1 }}
                   viewport={{ once: true }}
                 >
-                  <Card className="bg-white shadow-sm hover:shadow-md transition-all border-0 overflow-hidden">
-                    <CardContent className="p-0">
+                  <Card className="bg-white shadow-sm hover:shadow-md transition-all border-0 overflow-hidden relative">
+                    <div 
+                      className="absolute inset-0 bg-cover bg-center opacity-10"
+                      style={{ 
+                        backgroundImage: `url(${method.bgImage})`,
+                      }}
+                    />
+                    <CardContent className="p-0 relative z-10">
                       <div className="flex items-stretch">
-                        <div className="bg-primary/5 p-4 md:p-6 flex items-center justify-center min-w-[60px] md:min-w-[80px]">
+                        <div className="bg-primary/5 p-4 md:p-6 flex items-center justify-center min-w-[60px] md:min-w-[80px] backdrop-blur-sm">
                           <method.icon className="h-5 w-5 md:h-6 md:w-6 text-primary" />
                         </div>
-                        <div className="flex-1 p-4 md:p-6">
+                        <div className="flex-1 p-4 md:p-6 bg-white/90 backdrop-blur-sm">
                           <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-3">
                             <h4 className="text-black text-lg font-light leading-tight">
                               {method.title}
