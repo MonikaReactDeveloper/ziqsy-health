@@ -104,10 +104,10 @@ export default function EarlyAccessSection() {
             <Card className="bg-white shadow-lg border-0 h-full">
               <CardContent className="p-4 md:p-6 lg:p-8 h-full flex flex-col">
                 <div className="text-center mb-6 md:mb-8 lg:mb-12">
-                  <h3 className="text-black mb-4 md:mb-6 text-xl leading-tight" style={{ fontWeight: '600' }}>
+                  <h3 className="text-black mb-4 md:mb-6 text-xl font-light leading-tight">
                     Early Access
                   </h3>
-                  <p className="text-black text-lg leading-relaxed" style={{ fontWeight: '400' }}>
+                  <p className="text-black text-lg font-light leading-relaxed">
                     Join early access for personalized health plans that automatically adapt to your life
                   </p>
                 </div>
@@ -196,10 +196,10 @@ export default function EarlyAccessSection() {
             <Card className="shadow-lg border-0 h-full" style={{ background: 'linear-gradient(135deg, #3a3835 0%, #2c2a27 100%)' }}>
               <CardContent className="p-4 md:p-6 lg:p-8 h-full flex flex-col">
                 <div className="text-center mb-6 md:mb-8 lg:mb-12">
-                  <h3 className="text-white mb-4 md:mb-6 text-lg md:text-xl leading-tight" style={{ fontWeight: '600' }}>
+                  <h3 className="text-white mb-4 md:mb-6 text-lg md:text-xl font-semibold leading-tight">
                     Partner with us
                   </h3>
-                  <p className="text-white text-sm md:text-base leading-relaxed" style={{ fontWeight: '400' }}>
+                  <p className="text-white text-sm md:text-base leading-relaxed">
                     Partner with us to revolutionize global health management
                   </p>
                 </div>
