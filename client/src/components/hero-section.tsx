@@ -35,25 +35,29 @@ export default function HeroSection() {
           className="text-center max-w-6xl mx-auto"
         >
           <h1 
-            className="text-5xl md:text-6xl lg:text-7xl tracking-wide leading-tight"
+            className="text-4xl md:text-5xl lg:text-6xl leading-tight"
             style={{ 
               color: '#ffffff', 
-              marginBottom: '2rem', 
+              marginBottom: '1.5rem', 
               textShadow: '2px 2px 8px rgba(0,0,0,0.8)',
-              fontWeight: '300'
+              fontWeight: '200',
+              fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif',
+              letterSpacing: '-0.025em'
             }}
           >
             Wellness, Simplified
           </h1>
           <p 
-            className="text-lg md:text-xl leading-relaxed"
+            className="text-base md:text-lg leading-relaxed"
             style={{ 
               color: '#ffffff', 
-              marginBottom: '3rem', 
-              maxWidth: '50rem', 
-              margin: '0 auto 3rem auto', 
+              marginBottom: '2.5rem', 
+              maxWidth: '42rem', 
+              margin: '0 auto 2.5rem auto', 
               textShadow: '1px 1px 4px rgba(0,0,0,0.8)',
-              fontWeight: '300'
+              fontWeight: '300',
+              fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif',
+              lineHeight: '1.6'
             }}
           >
             No time for health? Ziqsy syncs with your life - Highly personalised health optimisation that follows your plan and not fight it
