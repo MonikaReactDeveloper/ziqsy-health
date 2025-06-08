@@ -40,7 +40,8 @@ export default function HeroSection() {
               color: '#ffffff', 
               marginBottom: '1.5rem', 
               textShadow: '2px 2px 8px rgba(0,0,0,0.8)',
-              fontWeight: '600',
+              fontWeight: '200',
+              fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif',
               letterSpacing: '-0.025em'
             }}
           >
@@ -54,7 +55,8 @@ export default function HeroSection() {
               maxWidth: '42rem', 
               margin: '0 auto 2.5rem auto', 
               textShadow: '1px 1px 4px rgba(0,0,0,0.8)',
-              fontWeight: '400',
+              fontWeight: '300',
+              fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif',
               lineHeight: '1.6'
             }}
           >

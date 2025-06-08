@@ -149,10 +149,10 @@ export default function FeaturesSection() {
           className="text-center"
           style={{ marginBottom: 'var(--space-3xl)' }}
         >
-          <h2 className="text-3xl md:text-4xl" style={{ color: '#000000', marginBottom: 'var(--space-lg)', fontWeight: '600' }}>
+          <h2 className="text-3xl md:text-4xl font-light" style={{ color: '#000000', marginBottom: 'var(--space-lg)' }}>
             Beyond Traditional Wellness
           </h2>
-          <p className="text-lg" style={{ color: '#000000', maxWidth: '48rem', margin: '0 auto', fontWeight: '400' }}>
+          <p className="text-lg font-light" style={{ color: '#000000', maxWidth: '48rem', margin: '0 auto' }}>
             Your life, your data, your biomarkers - Ziqsy does the rest
           </p>
         </motion.div>
