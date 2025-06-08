@@ -19,12 +19,12 @@ export default function HeroSection() {
       <div 
         className="absolute inset-0"
         style={{
-          backgroundImage: `url(${heroImage})`,
+          backgroundImage: `linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), url(${heroImage})`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundAttachment: 'fixed',
-          filter: 'blur(3.5px)',
-          transform: 'scale(1.1)'
+          filter: 'blur(1px)',
+          transform: 'scale(1.05)'
         }}
       />
       <div className="container relative z-10 pb-80">

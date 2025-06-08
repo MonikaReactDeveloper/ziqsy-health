@@ -178,7 +178,7 @@ export default function FeaturesSection() {
                     whileInView={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.8, delay: index * 0.1 }}
                     viewport={{ once: true }}
-                    className={`flex-shrink-0 h-[346px] transition-all duration-300 ${isHovered ? expandedWidth : baseWidth}`}
+                    className={`flex-shrink-0 h-[381px] transition-all duration-300 ${isHovered ? expandedWidth : baseWidth}`}
                     onMouseEnter={() => setHoveredIndex(index)}
                     onMouseLeave={() => setHoveredIndex(null)}
                   >
