@@ -2,6 +2,11 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Clock, TestTube, Eye, Leaf, Dna, Calendar } from "lucide-react";
 import { motion } from "framer-motion";
+import bloodTestImage from "@assets/blood-test-5601437_1280.jpg";
+import eyeImage from "@assets/eye-2681783_1280.jpg";
+import microscopeImage from "@assets/microscope-385364_1280.jpg";
+import dnaImage from "@assets/dna-6517209_1280.jpg";
+import tasksImage from "@assets/tasks-4026398_1280.jpg";
 
 const methodologies = [
   {
@@ -95,7 +100,7 @@ export default function MethodologySection() {
               <TestTube className="mr-3 h-5 w-5 md:h-6 md:w-6 text-primary flex-shrink-0" />
               <span className="leading-tight">Our Multi-Modal Approach</span>
             </h3>
-            <div className="flex flex-col gap-4 md:gap-6">
+            <div className="flex flex-col gap-4">
               {methodologies.map((method, index) => (
                 <motion.div
                   key={method.title}
@@ -104,22 +109,25 @@ export default function MethodologySection() {
                   transition={{ duration: 0.6, delay: index * 0.1 }}
                   viewport={{ once: true }}
                 >
-                  <Card className="bg-white shadow-sm hover:shadow-md transition-all border-0 overflow-hidden">
-                    <CardContent className="p-0">
-                      <div className="flex items-stretch">
-                        <div className="bg-primary/5 p-4 md:p-6 flex items-center justify-center min-w-[60px] md:min-w-[80px]">
-                          <method.icon className="h-5 w-5 md:h-6 md:w-6 text-primary" />
+                  <Card className="bg-white shadow-lg hover:shadow-xl transition-all border-0 overflow-hidden rounded-xl">
+                    <CardContent className="p-6">
+                      <div className="flex items-start gap-4">
+                        {/* Icon */}
+                        <div className="w-12 h-12 rounded-lg bg-gray-100 flex items-center justify-center flex-shrink-0">
+                          <method.icon className="h-6 w-6 text-gray-600" />
                         </div>
-                        <div className="flex-1 p-4 md:p-6">
-                          <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-3">
+                        
+                        {/* Content */}
+                        <div className="flex-1">
+                          <div className="flex items-start justify-between mb-3">
                             <h4 className="text-black text-lg font-light leading-tight">
                               {method.title}
                             </h4>
-                            <span className="text-sm font-light text-primary/80 uppercase tracking-wide self-start">
+                            <span className="text-sm font-light text-gray-500 bg-gray-100 px-3 py-1 rounded-full ml-2">
                               {method.badge}
                             </span>
                           </div>
-                          <p className="text-black/70 text-sm font-light leading-relaxed">
+                          <p className="text-gray-600 text-sm font-light leading-relaxed">
                             {method.description}
                           </p>
                         </div>
