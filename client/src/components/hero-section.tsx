@@ -35,25 +35,25 @@ export default function HeroSection() {
           className="text-center max-w-6xl mx-auto"
         >
           <h1 
-            className="font-normal text-5xl md:text-6xl lg:text-7xl tracking-wide leading-tight"
+            className="text-5xl md:text-6xl lg:text-7xl tracking-wide leading-tight"
             style={{ 
               color: '#ffffff', 
               marginBottom: '2rem', 
               textShadow: '2px 2px 8px rgba(0,0,0,0.8)',
-              fontWeight: '400'
+              fontWeight: '300'
             }}
           >
             Wellness, Simplified
           </h1>
           <p 
-            className="text-lg md:text-xl font-normal leading-relaxed"
+            className="text-lg md:text-xl leading-relaxed"
             style={{ 
               color: '#ffffff', 
               marginBottom: '3rem', 
               maxWidth: '50rem', 
               margin: '0 auto 3rem auto', 
               textShadow: '1px 1px 4px rgba(0,0,0,0.8)',
-              fontWeight: '400'
+              fontWeight: '300'
             }}
           >
             No time for health? Ziqsy syncs with your life - Highly personalised health optimisation that follows your plan and not fight it
@@ -61,10 +61,10 @@ export default function HeroSection() {
           <div className="flex justify-center items-center">
             <Button 
               onClick={() => scrollToSection("early-access")}
-              className="bg-primary hover:bg-[#7e5b48] text-white font-normal rounded-lg px-8 py-3 text-base transition-all transform hover:scale-105 shadow-lg border-0"
+              className="bg-primary hover:bg-[#7e5b48] text-white rounded-lg px-8 py-3 text-base transition-all transform hover:scale-105 shadow-lg border-0"
               style={{ 
                 fontSize: '16px',
-                fontWeight: '400'
+                fontWeight: '300'
               }}
             >
               <Rocket className="mr-2 h-4 w-4" />
