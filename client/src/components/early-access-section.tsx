@@ -199,7 +199,7 @@ export default function EarlyAccessSection() {
                   <h3 className="text-white mb-4 md:mb-6 text-lg md:text-xl font-semibold leading-tight">
                     Join The Health Intelligence Ecosystem
                   </h3>
-                  <p className="text-white text-xs leading-relaxed">
+                  <p className="text-white text-sm leading-relaxed">
                     <em>For clinics, labs, wellness brands, fitness experts & corporate wellness programs seeking cutting-edge health intelligence.</em>
                   </p>
                 </div>
