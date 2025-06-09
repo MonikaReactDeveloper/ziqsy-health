@@ -39,6 +39,25 @@ export default function EarlyAccessSection() {
     },
   });
 
+  // Listen for preselect events from footer navigation
+  useEffect(() => {
+    const handlePreselectInterest = (event: CustomEvent) => {
+      const preselect = event.detail;
+      
+      if (preselect === 'investor') {
+        investorForm.setValue('interestType', 'investor');
+      } else if (preselect === 'contact') {
+        investorForm.setValue('interestType', 'general-inquiries');
+      }
+    };
+
+    window.addEventListener('preselectInterest', handlePreselectInterest as EventListener);
+    
+    return () => {
+      window.removeEventListener('preselectInterest', handlePreselectInterest as EventListener);
+    };
+  }, [investorForm]);
+
   // Early Access Mutation
   const earlyAccessMutation = useMutation({
     mutationFn: async (data: InsertEarlyAccessSignup) => {

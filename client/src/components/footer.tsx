@@ -9,6 +9,16 @@ export default function Footer() {
     }
   };
 
+  const scrollToSectionWithPreselect = (sectionId: string, preselect: string) => {
+    const element = document.getElementById(sectionId);
+    if (element) {
+      // Dispatch a custom event with the preselect data
+      window.dispatchEvent(new CustomEvent('preselectInterest', { detail: preselect }));
+      
+      element.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     <footer className="bg-slate-900 text-white py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -90,8 +100,8 @@ export default function Footer() {
               <li><button onClick={() => scrollToSection("blog")} className="text-slate-400 hover:text-white text-sm transition-colors">Blog</button></li>
               <li><button className="text-slate-400 hover:text-white text-sm transition-colors">Careers</button></li>
               <li><button className="text-slate-400 hover:text-white text-sm transition-colors">About Us</button></li>
-              <li><button className="text-slate-400 hover:text-white text-sm transition-colors">Contact</button></li>
-              <li><button className="text-slate-400 hover:text-white text-sm transition-colors">Investors</button></li>
+              <li><button onClick={() => scrollToSectionWithPreselect("early-access", "contact")} className="text-slate-400 hover:text-white text-sm transition-colors">Contact</button></li>
+              <li><button onClick={() => scrollToSectionWithPreselect("early-access", "investor")} className="text-slate-400 hover:text-white text-sm transition-colors">Investors</button></li>
             </ul>
           </div>
         </div>
