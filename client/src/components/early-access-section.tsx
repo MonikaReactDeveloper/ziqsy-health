@@ -142,7 +142,7 @@ export default function EarlyAccessSection() {
                         <SelectTrigger className="h-12 bg-slate-700 border-slate-600 text-white text-sm">
                           <SelectValue placeholder="Select your interest" />
                         </SelectTrigger>
-                        <SelectContent>
+                        <SelectContent className="text-sm">
                           <SelectItem value="individual-user">Individual User</SelectItem>
                           <SelectItem value="clinic">Clinic / Medical Practice</SelectItem>
                           <SelectItem value="lab">Laboratory / Testing Center</SelectItem>
