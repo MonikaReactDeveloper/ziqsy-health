@@ -90,20 +90,7 @@ export default function HowItWorksSection() {
             ))}
           </div>
 
-          {/* Continuous Loop Arrow */}
-          <motion.div
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            transition={{ duration: 0.8, delay: 0.6 }}
-            viewport={{ once: true }}
-            className="hidden lg:flex justify-center mt-8"
-          >
-            <div className="flex items-center text-primary/60">
-              <div className="w-32 h-0.5 bg-primary/30"></div>
-              <div className="mx-2 text-sm font-light">Continuous Loop</div>
-              <div className="w-32 h-0.5 bg-primary/30"></div>
-            </div>
-          </motion.div>
+
         </div>
       </div>
     </section>
