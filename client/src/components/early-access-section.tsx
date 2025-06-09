@@ -249,6 +249,7 @@ export default function EarlyAccessSection() {
                         <SelectValue placeholder="Select your interest" />
                       </SelectTrigger>
                       <SelectContent>
+                        <SelectItem value="individual-user">Individual User</SelectItem>
                         <SelectItem value="clinic">Clinic / Medical Practice</SelectItem>
                         <SelectItem value="lab">Laboratory / Testing Center</SelectItem>
                         <SelectItem value="wellness-brand">Wellness Brand</SelectItem>
