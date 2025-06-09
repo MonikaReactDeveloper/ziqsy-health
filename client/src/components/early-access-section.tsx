@@ -241,6 +241,32 @@ export default function EarlyAccessSection() {
                   </div>
                   
                   <div className="space-y-2">
+                    <Label htmlFor="interestType" className="text-slate-300">
+                      I'm interested as a... <span className="text-white">*</span>
+                    </Label>
+                    <Select onValueChange={(value) => investorForm.setValue("interestType", value)}>
+                      <SelectTrigger className="h-12 bg-slate-700 border-slate-600 text-white">
+                        <SelectValue placeholder="Select your interest" />
+                      </SelectTrigger>
+                      <SelectContent>
+                        <SelectItem value="clinic">Clinic / Medical Practice</SelectItem>
+                        <SelectItem value="lab">Laboratory / Testing Center</SelectItem>
+                        <SelectItem value="wellness-brand">Wellness Brand</SelectItem>
+                        <SelectItem value="fitness-expert">Fitness Expert / Trainer</SelectItem>
+                        <SelectItem value="corporate-wellness">Corporate Wellness Program</SelectItem>
+                        <SelectItem value="investor">Investor</SelectItem>
+                        <SelectItem value="partner">Strategic Partner</SelectItem>
+                        <SelectItem value="other">Other</SelectItem>
+                      </SelectContent>
+                    </Select>
+                    {investorForm.formState.errors.interestType && (
+                      <p className="text-sm text-red-400">
+                        {investorForm.formState.errors.interestType.message}
+                      </p>
+                    )}
+                  </div>
+                  
+                  <div className="space-y-2">
                     <Label htmlFor="message" className="text-slate-300">
                       Message
                     </Label>
