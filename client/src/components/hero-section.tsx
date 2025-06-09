@@ -62,7 +62,17 @@ export default function HeroSection() {
           >
             <em>Continuously optimize your entire body -biomarkers, DNA, appearance, nutrition, fitness, therapies & beauty , with an adaptive plan that evolves as you do.</em>
           </p>
-
+          <p 
+            className="text-sm md:text-base font-light text-center mb-8"
+            style={{ 
+              color: '#ffffff',
+              textShadow: '1px 1px 3px rgba(0,0,0,0.5)',
+              fontWeight: '300',
+              marginBottom: '2.5rem'
+            }}
+          >
+            No wearable required — works with your tests & devices • Plans adapt in real-time • Powered by ancient wisdom + modern AI
+          </p>
           <div className="flex justify-center items-center">
             <Button 
               onClick={() => scrollToSection("early-access")}
