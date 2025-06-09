@@ -5,13 +5,20 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Global override for select dropdown text size */
-[data-radix-select-content] {
-  font-size: 12px !important;
-}
-
-[data-radix-select-content] * {
-  font-size: 12px !important;
+@layer base {
+  /* Override all Radix Select text sizes */
+  [data-radix-select-content] {
+    font-size: 10px !important;
+  }
+  
+  [data-radix-select-content] *,
+  [data-radix-select-item],
+  [data-radix-select-item] span,
+  [data-radix-select-item] div,
+  [data-radix-select-item] * {
+    font-size: 10px !important;
+    line-height: 1.1 !important;
+  }
 }
 
 @layer utilities {
