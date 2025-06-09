@@ -10,6 +10,7 @@ import bloodTestImage from "@assets/blood-test-5601437_1280.jpg";
 import labImage from "@assets/lab-2815639_1280.jpg";
 import doctorImage from "@assets/doctor-4303020_1280.jpg";
 import mobileImage from "@assets/on-hand-mobile-4603315_1280.jpg";
+import handsImage from "@assets/hands-5216585_1280_1749484244015.jpg";
 
 const features = [
   {
@@ -18,7 +19,7 @@ const features = [
     subtitle: "5,000 Years of Healing Knowledge + Cutting-Edge Science",
     description: "The only platform combining proven traditional medicine (Ayurveda, TCM) with advanced AI and genetic analysis for unprecedented personalization.",
     color: "text-primary bg-primary/10",
-    bgImage: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    bgImage: handsImage,
     textColor: "text-white"
   },
   {
