@@ -60,7 +60,7 @@ export default function HeroSection() {
               lineHeight: '1.6'
             }}
           >
-            <em>Continuously optimize your entire body -biomarkers, DNA, appearance, nutrition, fitness, therapies & beauty , with an adaptive plan that evolves as you do.</em>
+            <em>Continuously optimize your entire body - biomarkers, DNA, appearance, nutrition, fitness, therapies & beauty , with an adaptive plan that evolves as you do.</em>
           </p>
           <p 
             className="text-sm md:text-base font-light text-center mb-8"
