@@ -5,6 +5,15 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Global override for select dropdown text size */
+[data-radix-select-content] {
+  font-size: 14px !important;
+}
+
+[data-radix-select-content] * {
+  font-size: 14px !important;
+}
+
 @layer utilities {
   .line-clamp-3 {
     display: -webkit-box;
@@ -37,18 +46,25 @@
     background-color: transparent;
   }
   
-  /* Force smaller text in dropdown items - aggressive override */
+  /* Force smaller text in ALL select dropdowns */
+  [data-radix-select-content] {
+    font-size: 0.875rem !important;
+  }
+  
   [data-radix-select-content] [data-radix-select-item] {
     font-size: 0.875rem !important;
     line-height: 1.25rem !important;
   }
   
-  [data-radix-select-content] [data-radix-select-item] span {
+  [data-radix-select-content] [data-radix-select-item] span,
+  [data-radix-select-content] [data-radix-select-item] div,
+  [data-radix-select-content] [data-radix-select-item] * {
     font-size: 0.875rem !important;
   }
   
-  .dropdown-small [data-radix-select-item],
-  .dropdown-small [data-radix-select-item] * {
+  /* Global select override */
+  .select-content-small,
+  .select-content-small * {
     font-size: 0.875rem !important;
   }
 }
