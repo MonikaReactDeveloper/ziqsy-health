@@ -7,11 +7,11 @@
 
 /* Global override for select dropdown text size */
 [data-radix-select-content] {
-  font-size: 14px !important;
+  font-size: 12px !important;
 }
 
 [data-radix-select-content] * {
-  font-size: 14px !important;
+  font-size: 12px !important;
 }
 
 @layer utilities {

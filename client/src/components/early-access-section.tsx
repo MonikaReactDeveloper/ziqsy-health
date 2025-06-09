@@ -142,16 +142,16 @@ export default function EarlyAccessSection() {
                         <SelectTrigger className="h-12 bg-slate-700 border-slate-600 text-white text-sm">
                           <SelectValue placeholder="Select your interest" />
                         </SelectTrigger>
-                        <SelectContent style={{ fontSize: '0.875rem' }}>
-                          <SelectItem value="individual-user" style={{ fontSize: '0.875rem' }}>Individual User</SelectItem>
-                          <SelectItem value="clinic" style={{ fontSize: '0.875rem' }}>Clinic / Medical Practice</SelectItem>
-                          <SelectItem value="lab" style={{ fontSize: '0.875rem' }}>Laboratory / Testing Center</SelectItem>
-                          <SelectItem value="wellness-brand" style={{ fontSize: '0.875rem' }}>Wellness Brand</SelectItem>
-                          <SelectItem value="fitness-expert" style={{ fontSize: '0.875rem' }}>Fitness Expert / Trainer</SelectItem>
-                          <SelectItem value="corporate-wellness" style={{ fontSize: '0.875rem' }}>Corporate Wellness Program</SelectItem>
-                          <SelectItem value="investor" style={{ fontSize: '0.875rem' }}>Investor</SelectItem>
-                          <SelectItem value="partner" style={{ fontSize: '0.875rem' }}>Strategic Partner</SelectItem>
-                          <SelectItem value="general-inquiries" style={{ fontSize: '0.875rem' }}>General inquiries</SelectItem>
+                        <SelectContent style={{ fontSize: '12px' }}>
+                          <SelectItem value="individual-user" style={{ fontSize: '12px' }}>Individual User</SelectItem>
+                          <SelectItem value="clinic" style={{ fontSize: '12px' }}>Clinic / Medical Practice</SelectItem>
+                          <SelectItem value="lab" style={{ fontSize: '12px' }}>Laboratory / Testing Center</SelectItem>
+                          <SelectItem value="wellness-brand" style={{ fontSize: '12px' }}>Wellness Brand</SelectItem>
+                          <SelectItem value="fitness-expert" style={{ fontSize: '12px' }}>Fitness Expert / Trainer</SelectItem>
+                          <SelectItem value="corporate-wellness" style={{ fontSize: '12px' }}>Corporate Wellness Program</SelectItem>
+                          <SelectItem value="investor" style={{ fontSize: '12px' }}>Investor</SelectItem>
+                          <SelectItem value="partner" style={{ fontSize: '12px' }}>Strategic Partner</SelectItem>
+                          <SelectItem value="general-inquiries" style={{ fontSize: '12px' }}>General inquiries</SelectItem>
                         </SelectContent>
                       </Select>
                       {investorForm.formState.errors.interestType && (
