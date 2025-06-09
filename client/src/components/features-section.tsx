@@ -1,6 +1,6 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Globe, Dna, Target, Zap, Microscope, Shield, AlertTriangle, Sparkles, Smartphone, ChevronLeft, ChevronRight } from "lucide-react";
+import { Globe, Dna, Target, Zap, Microscope, Shield, AlertTriangle, Sparkles, Smartphone, ChevronLeft, ChevronRight, TrendingUp } from "lucide-react";
 import { motion } from "framer-motion";
 import { useRef, useState, useEffect } from "react";
 import { ArrowRight } from "lucide-react";

@@ -45,23 +45,38 @@ export default function HeroSection() {
               letterSpacing: '-0.025em'
             }}
           >
-            Wellness, Simplified
+            The World's First AI-Powered Personal Health Intelligence System
           </h1>
           <p 
             className="text-base md:text-lg leading-relaxed"
             style={{ 
               color: '#ffffff', 
-              marginBottom: '2.5rem', 
-              maxWidth: '42rem', 
-              margin: '0 auto 2.5rem auto', 
+              marginBottom: '1.5rem', 
+              maxWidth: '50rem', 
+              margin: '0 auto 1.5rem auto', 
               textShadow: '1px 1px 4px rgba(0,0,0,0.8)',
               fontWeight: '300',
               fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif',
               lineHeight: '1.6'
             }}
           >
-            No time for health? Ziqsy syncs with your life - Highly personalised health optimisation that follows your plan and not fight it
+            Continuously optimize your entire body — biomarkers, DNA, appearance, nutrition, fitness, therapies & beauty — with an adaptive plan that evolves as you do.
           </p>
+          <div 
+            className="mb-8 p-4 bg-white/20 backdrop-blur-sm rounded-full border border-white/30 max-w-4xl mx-auto"
+            style={{ marginBottom: '2.5rem' }}
+          >
+            <p 
+              className="text-sm md:text-base font-light text-center"
+              style={{ 
+                color: '#ffffff',
+                textShadow: '1px 1px 3px rgba(0,0,0,0.5)',
+                fontWeight: '300'
+              }}
+            >
+              No wearable required — works with your tests & devices • Plans adapt in real-time • Powered by ancient wisdom + modern AI
+            </p>
+          </div>
           <div className="flex justify-center items-center">
             <Button 
               onClick={() => scrollToSection("early-access")}
