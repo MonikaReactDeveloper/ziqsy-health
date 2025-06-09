@@ -7,42 +7,42 @@ const goals = [
     id: 1,
     icon: Sparkles,
     title: "Beauty & Skin Intelligence",
-    emoji: "✨",
+
     description: "Optimize skin, hair & appearance — beauty intelligence powered by your biomarkers & DNA."
   },
   {
     id: 2,
     icon: Zap,
     title: "Performance & Energy Optimization",
-    emoji: "⚡",
+
     description: "Athletic performance, cognitive function & daily energy."
   },
   {
     id: 3,
     icon: Dna,
     title: "Longevity & Aging Reversal",
-    emoji: "🧬",
+
     description: "Extend healthspan, prevent aging, optimize longevity markers."
   },
   {
     id: 4,
     icon: Dumbbell,
     title: "Body Composition & Fitness",
-    emoji: "💪",
+
     description: "Muscle building, fat loss, metabolic optimization."
   },
   {
     id: 5,
     icon: Moon,
     title: "Sleep & Recovery Intelligence",
-    emoji: "😴",
+
     description: "Sleep optimization, stress management, recovery protocols."
   },
   {
     id: 6,
     icon: Heart,
     title: "Health Companion for Complex Conditions",
-    emoji: "🩺",
+
     description: "AI support for chronic conditions, medication optimization."
   }
 ];
@@ -79,10 +79,9 @@ export default function SegmentSelectorSection() {
               >
                 <Card className="bg-white hover:shadow-lg transition-all duration-300 border border-gray-200 h-full cursor-pointer group">
                   <CardContent className="p-6 text-center h-full flex flex-col">
-                    {/* Icon and Emoji */}
-                    <div className="flex items-center justify-center mb-4 space-x-2">
+                    {/* Icon */}
+                    <div className="flex items-center justify-center mb-4">
                       <goal.icon className="h-6 w-6 text-primary group-hover:text-primary/80 transition-colors" />
-                      <span className="text-2xl">{goal.emoji}</span>
                     </div>
                     
                     {/* Title */}
