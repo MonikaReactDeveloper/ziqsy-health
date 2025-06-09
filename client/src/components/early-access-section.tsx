@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
@@ -142,7 +142,7 @@ export default function EarlyAccessSection() {
                         <SelectItem value="individual">Individual User</SelectItem>
                         <SelectItem value="healthcare">Healthcare Professional</SelectItem>
                         <SelectItem value="researcher">Researcher</SelectItem>
-                        <SelectItem value="other">Other</SelectItem>
+                        <SelectItem value="general-inquiries">General inquiries</SelectItem>
                       </SelectContent>
                     </Select>
                     {earlyAccessForm.formState.errors.userType && (
@@ -257,7 +257,7 @@ export default function EarlyAccessSection() {
                         <SelectItem value="corporate-wellness">Corporate Wellness Program</SelectItem>
                         <SelectItem value="investor">Investor</SelectItem>
                         <SelectItem value="partner">Strategic Partner</SelectItem>
-                        <SelectItem value="other">Other</SelectItem>
+                        <SelectItem value="general-inquiries">General inquiries</SelectItem>
                       </SelectContent>
                     </Select>
                     {investorForm.formState.errors.interestType && (
