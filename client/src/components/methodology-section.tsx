@@ -78,7 +78,7 @@ export default function MethodologySection() {
           className="text-center"
           style={{ marginBottom: 'var(--space-3xl)' }}
         >
-          <h2 className="text-3xl md:text-4xl font-light" style={{ color: '#ffffff', marginBottom: 'var(--space-lg)' }}>
+          <h2 className="text-3xl md:text-4xl font-light mb-4 md:mb-6" style={{ color: '#ffffff' }}>
             Why Ziqsy?
           </h2>
           <p className="text-lg font-light" style={{ color: '#ffffff', maxWidth: '64rem', margin: '0 auto' }}>

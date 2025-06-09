@@ -43,7 +43,7 @@ export default function HowItWorksSection() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-3xl md:text-4xl font-light mb-6" style={{ color: '#000000' }}>
+          <h2 className="text-3xl md:text-4xl font-light mb-4 md:mb-6" style={{ color: '#000000' }}>
             How It Works
           </h2>
         </motion.div>
