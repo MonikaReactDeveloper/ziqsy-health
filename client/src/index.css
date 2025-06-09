@@ -36,6 +36,21 @@
   .scrollbar-thumb-gray-300::-webkit-scrollbar-track {
     background-color: transparent;
   }
+  
+  /* Force smaller text in dropdown items - aggressive override */
+  [data-radix-select-content] [data-radix-select-item] {
+    font-size: 0.875rem !important;
+    line-height: 1.25rem !important;
+  }
+  
+  [data-radix-select-content] [data-radix-select-item] span {
+    font-size: 0.875rem !important;
+  }
+  
+  .dropdown-small [data-radix-select-item],
+  .dropdown-small [data-radix-select-item] * {
+    font-size: 0.875rem !important;
+  }
 }
 
 :root {
