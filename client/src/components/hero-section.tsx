@@ -71,7 +71,7 @@ export default function HeroSection() {
               marginBottom: '2.5rem'
             }}
           >
-            No wearable required — works with your tests & devices • Plans adapt in real-time • Powered by ancient wisdom + modern AI
+            No wearable required - works with your tests & devices • Plans adapt in real-time • Powered by ancient wisdom + modern AI
           </p>
           <div className="flex justify-center items-center">
             <Button 
