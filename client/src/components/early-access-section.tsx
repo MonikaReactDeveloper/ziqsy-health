@@ -142,16 +142,16 @@ export default function EarlyAccessSection() {
                         <SelectTrigger className="h-12 bg-slate-700 border-slate-600 text-white text-sm">
                           <SelectValue placeholder="Select your interest" />
                         </SelectTrigger>
-                        <SelectContent className="text-sm">
-                          <SelectItem value="individual-user">Individual User</SelectItem>
-                          <SelectItem value="clinic">Clinic / Medical Practice</SelectItem>
-                          <SelectItem value="lab">Laboratory / Testing Center</SelectItem>
-                          <SelectItem value="wellness-brand">Wellness Brand</SelectItem>
-                          <SelectItem value="fitness-expert">Fitness Expert / Trainer</SelectItem>
-                          <SelectItem value="corporate-wellness">Corporate Wellness Program</SelectItem>
-                          <SelectItem value="investor">Investor</SelectItem>
-                          <SelectItem value="partner">Strategic Partner</SelectItem>
-                          <SelectItem value="general-inquiries">General inquiries</SelectItem>
+                        <SelectContent>
+                          <SelectItem value="individual-user" className="text-sm">Individual User</SelectItem>
+                          <SelectItem value="clinic" className="text-sm">Clinic / Medical Practice</SelectItem>
+                          <SelectItem value="lab" className="text-sm">Laboratory / Testing Center</SelectItem>
+                          <SelectItem value="wellness-brand" className="text-sm">Wellness Brand</SelectItem>
+                          <SelectItem value="fitness-expert" className="text-sm">Fitness Expert / Trainer</SelectItem>
+                          <SelectItem value="corporate-wellness" className="text-sm">Corporate Wellness Program</SelectItem>
+                          <SelectItem value="investor" className="text-sm">Investor</SelectItem>
+                          <SelectItem value="partner" className="text-sm">Strategic Partner</SelectItem>
+                          <SelectItem value="general-inquiries" className="text-sm">General inquiries</SelectItem>
                         </SelectContent>
                       </Select>
                       {investorForm.formState.errors.interestType && (
