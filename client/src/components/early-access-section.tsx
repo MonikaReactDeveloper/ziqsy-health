@@ -104,7 +104,7 @@ export default function EarlyAccessSection() {
                         id="investorName"
                         placeholder="Your name or organization"
                         {...investorForm.register("name")}
-                        className="h-12 bg-slate-700 border-slate-600 text-white placeholder:text-slate-400"
+                        className="h-12 bg-slate-700 border-slate-600 text-white placeholder:text-slate-400 text-sm"
                       />
                       {investorForm.formState.errors.name && (
                         <p className="text-sm text-red-400">
@@ -122,7 +122,7 @@ export default function EarlyAccessSection() {
                         type="email"
                         placeholder="contact@example.com"
                         {...investorForm.register("email")}
-                        className="h-12 bg-slate-700 border-slate-600 text-white placeholder:text-slate-400"
+                        className="h-12 bg-slate-700 border-slate-600 text-white placeholder:text-slate-400 text-sm"
                       />
                       {investorForm.formState.errors.email && (
                         <p className="text-sm text-red-400">
@@ -139,7 +139,7 @@ export default function EarlyAccessSection() {
                         value={investorForm.watch("interestType")} 
                         onValueChange={(value) => investorForm.setValue("interestType", value)}
                       >
-                        <SelectTrigger className="h-12 bg-slate-700 border-slate-600 text-white">
+                        <SelectTrigger className="h-12 bg-slate-700 border-slate-600 text-white text-sm">
                           <SelectValue placeholder="Select your interest" />
                         </SelectTrigger>
                         <SelectContent>
@@ -170,7 +170,7 @@ export default function EarlyAccessSection() {
                         rows={3}
                         placeholder="Tell us about your interests..."
                         {...investorForm.register("message")}
-                        className="bg-slate-700 border-slate-600 text-white placeholder:text-slate-400"
+                        className="bg-slate-700 border-slate-600 text-white placeholder:text-slate-400 text-sm"
                       />
                       {investorForm.formState.errors.message && (
                         <p className="text-sm text-red-400">
