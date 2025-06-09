@@ -108,7 +108,7 @@ export default function EarlyAccessSection() {
                     Reserve Your Health Intelligence Experience
                   </h3>
                   <p className="text-black text-xs font-light leading-relaxed">
-                    <em>Be among the first to experience AI-powered health optimization that works. Join our select early user community.</em>
+                    Be among the first to experience AI-powered health optimization that works. Join our select early user community.
                   </p>
                 </div>
                 
@@ -200,7 +200,7 @@ export default function EarlyAccessSection() {
                     Join The Health Intelligence Ecosystem
                   </h3>
                   <p className="text-white text-xs leading-relaxed">
-                    <em>For clinics, labs, wellness brands, fitness experts & corporate wellness programs seeking cutting-edge health intelligence.</em>
+                    For clinics, labs, wellness brands, fitness experts & corporate wellness programs seeking cutting-edge health intelligence.
                   </p>
                 </div>
                 
