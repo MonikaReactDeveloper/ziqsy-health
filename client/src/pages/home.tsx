@@ -1,5 +1,7 @@
 import Navigation from "@/components/navigation";
 import HeroSection from "@/components/hero-section";
+import HowItWorksSection from "@/components/how-it-works-section";
+import SegmentSelectorSection from "@/components/segment-selector-section";
 import FeaturesSection from "@/components/features-section";
 import MethodologySection from "@/components/methodology-section";
 import BlogSection from "@/components/blog-section";
@@ -11,6 +13,8 @@ export default function Home() {
     <div className="min-h-screen bg-neutral">
       <Navigation />
       <HeroSection />
+      <HowItWorksSection />
+      <SegmentSelectorSection />
       <FeaturesSection />
       <MethodologySection />
       <BlogSection />

@@ -9,26 +9,26 @@ import { useRef, useState, useEffect } from "react";
 const blogPosts = [
   {
     id: 1,
-    title: "Why Your Health Plan Should Adapt to Your Schedule",
-    excerpt: "Traditional health tracking fails because it doesn't fit real life. Learn how dynamic, calendar-integrated plans deliver better results.",
-    category: "Personalization",
+    title: "How Ziqsy's Health Intelligence Predicted My Health Issue 6 Months Before My Doctor",
+    excerpt: "Real-world case study of AI-powered early detection preventing serious health complications through predictive analysis.",
+    category: "Prevention",
     categoryColor: "bg-primary/10 text-primary",
     date: "Dec 15, 2024",
     image: "/diary-image.jpg"
   },
   {
     id: 2,
-    title: "The Future of Biomarker-Based Medicine",
-    excerpt: "How combining traditional wisdom from Ayurveda and TCM with modern genetics creates precision health plans tailored to you.",
-    category: "Science",
+    title: "Why Your Health Plan Should Predict What Works Before You Try It",
+    excerpt: "Revolutionary approach to personalized health using predictive modeling and genetic analysis to eliminate trial-and-error.",
+    category: "Innovation",
     categoryColor: "bg-secondary/10 text-secondary",
     date: "Dec 12, 2024",
     image: "/microscope-image.jpg"
   },
   {
     id: 3,
-    title: "Beyond Wearables: Visual Health Analysis",
-    excerpt: "Advanced imaging and AI-powered visual analysis reveal health patterns that traditional tracking methods miss entirely.",
+    title: "What Your Tongue Photo Reveals That $3,000 in Lab Tests Missed",
+    excerpt: "Traditional diagnostic techniques combined with AI visual analysis uncover health insights missed by conventional testing.",
     category: "Technology",
     categoryColor: "bg-accent/10 text-accent",
     date: "Dec 10, 2024",
@@ -36,17 +36,17 @@ const blogPosts = [
   },
   {
     id: 4,
-    title: "The Personalized Medicine Revolution",
-    excerpt: "One-size-fits-all health advice is dead. Learn how DNA analysis, pharmacogenomics, and biomarker testing create truly personalized health strategies that work for your unique biology.",
-    category: "Science",
+    title: "How I Finally Found My Optimal Diet Using Genetic Heritage Analysis",
+    excerpt: "Personal journey of discovering the perfect nutrition plan through DNA analysis and cultural heritage optimization.",
+    category: "Genetics",
     categoryColor: "bg-secondary/10 text-secondary",
     date: "Dec 8, 2024",
     image: "/stethoscope-image.jpg"
   },
   {
     id: 5,
-    title: "Ancient Wisdom Meets Modern Science",
-    excerpt: "Ayurveda and Traditional Chinese Medicine have guided health for millennia. Discover how integrating these time-tested approaches with modern research creates powerful healing protocols.",
+    title: "How 3,000-Year-Old Ayurvedic Principles Fixed My Modern Health Problems",
+    excerpt: "Ancient wisdom meets modern science as traditional Ayurvedic practices solve contemporary health challenges.",
     category: "Traditional Medicine",
     categoryColor: "bg-primary/10 text-primary",
     date: "Dec 5, 2024",
@@ -54,9 +54,9 @@ const blogPosts = [
   },
   {
     id: 6,
-    title: "The Future of Preventive Healthcare",
-    excerpt: "Early detection saves lives and money. Explore how AI-powered health monitoring and predictive analytics are revolutionizing preventive care and catching problems before they start.",
-    category: "Prevention",
+    title: "Why Health Intelligence Is the New Standard for Beauty Optimization",
+    excerpt: "Data-driven beauty enhancement using biomarkers and genetic analysis for lasting, measurable aesthetic improvements.",
+    category: "Beauty Tech",
     categoryColor: "bg-accent/10 text-accent",
     date: "Dec 3, 2024",
     image: "/analysis-image.jpg"

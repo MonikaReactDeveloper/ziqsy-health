@@ -105,10 +105,10 @@ export default function EarlyAccessSection() {
               <CardContent className="p-4 md:p-6 lg:p-8 h-full flex flex-col">
                 <div className="text-center mb-6 md:mb-8 lg:mb-12">
                   <h3 className="text-black mb-4 md:mb-6 text-xl font-light leading-tight">
-                    Early Access
+                    Reserve Your Health Intelligence Experience
                   </h3>
                   <p className="text-black text-lg font-light leading-relaxed">
-                    Join early access for personalized health plans that automatically adapt to your life
+                    Be among the first to experience AI-powered health optimization that works. Join our select early user community.
                   </p>
                 </div>
                 
@@ -177,8 +177,8 @@ export default function EarlyAccessSection() {
                     ) : (
                       <Rocket className="mr-2 h-4 w-4" />
                     )}
-                    {earlyAccessMutation.isPending ? "Joining..." : 
-                     earlyAccessMutation.isSuccess ? "Success!" : "Join Early Access"}
+                    {earlyAccessMutation.isPending ? "Reserving..." : 
+                     earlyAccessMutation.isSuccess ? "Success!" : "Reserve My Spot"}
                   </Button>
                 </form>
               </CardContent>
@@ -197,10 +197,10 @@ export default function EarlyAccessSection() {
               <CardContent className="p-4 md:p-6 lg:p-8 h-full flex flex-col">
                 <div className="text-center mb-6 md:mb-8 lg:mb-12">
                   <h3 className="text-white mb-4 md:mb-6 text-lg md:text-xl font-semibold leading-tight">
-                    Partner with us
+                    Join The Health Intelligence Ecosystem
                   </h3>
                   <p className="text-white text-sm md:text-base leading-relaxed">
-                    Partner with us to revolutionize global health management
+                    For clinics, labs, wellness brands, fitness experts & corporate wellness programs seeking cutting-edge health intelligence.
                   </p>
                 </div>
                 
@@ -266,7 +266,7 @@ export default function EarlyAccessSection() {
                       <Handshake className="mr-2 h-4 w-4" />
                     )}
                     {investorMutation.isPending ? "Sending..." : 
-                     investorMutation.isSuccess ? "Sent!" : "Express Interest"}
+                     investorMutation.isSuccess ? "Sent!" : "Apply to Partner with Ziqsy"}
                   </Button>
                 </form>
               </CardContent>

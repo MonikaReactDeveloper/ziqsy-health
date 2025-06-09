@@ -14,83 +14,74 @@ import mobileImage from "@assets/on-hand-mobile-4603315_1280.jpg";
 const features = [
   {
     icon: Globe,
-    title: "Multimodal Health Engine",
-    subtitle: "East Meets West, Personalized to YOU",
-    description: "WORLD'S FIRST: The only longevity system combining cutting-edge science with 5,000-year-old Ayurveda and Traditional Chinese Medicine. Tailored to your body type, DNA, and ethnic background—because generic health advice is dead.",
+    title: "Ancient Wisdom Meets Modern AI",
+    subtitle: "5,000 Years of Healing Knowledge + Cutting-Edge Science",
+    description: "The only platform combining proven traditional medicine (Ayurveda, TCM) with advanced AI and genetic analysis for unprecedented personalization.",
     color: "text-primary bg-primary/10",
     bgImage: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
     textColor: "text-white"
   },
   {
     icon: Dna,
-    title: "DNA + Pharmacogenomics Health AI",
-    subtitle: "Your Genes Command Your Results",
-    description: "BREAKTHROUGH: Your genetics control how you metabolize everything. Ziqsy automatically factors YOUR DNA and pharmacogenomics into every single recommendation. No more supplement roulette—just what works for YOUR biology.",
+    title: "Your Genetic Health Blueprint",
+    subtitle: "DNA-Guided Personalization",
+    description: "Health recommendations based on YOUR unique genetics and heritage, not population averages. Finally, protocols that work with your biology.",
     color: "text-secondary bg-secondary/10",
     bgImage: dnaImage,
     textColor: "text-white"
   },
   {
-    icon: Target,
-    title: "Body Type + Ethnic Intelligence Engine",
-    subtitle: "Finally, Health That Fits Your Heritage",
-    description: "REVOLUTIONARY: Different bodies, different rules. The first platform adapting interventions to your body type, ethnic background, and gender-specific risks. Stop forcing your Korean metabolism to follow Mediterranean diets.",
+    icon: Sparkles,
+    title: "Beauty & Appearance Intelligence",
+    subtitle: "Data-Driven Beauty Optimization",
+    description: "Leverage biomarkers, DNA & visual analysis to optimize skin, hair & appearance — with measurable, lasting results.",
     color: "text-accent bg-accent/10",
+    bgImage: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    textColor: "text-white"
+  },
+  {
+    icon: Target,
+    title: "Cultural & Heritage Intelligence",
+    subtitle: "Health Optimization for Your Background",
+    description: "Different ethnicities have different health patterns. Ziqsy adapts interventions to your genetic heritage and cultural constitution.",
+    color: "text-primary bg-primary/10",
     bgImage: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
     textColor: "text-white"
   },
   {
-    icon: Zap,
-    title: "Longevity Autopilot",
-    subtitle: "Time-Saving Health for Busy Legends",
-    description: "GAME-CHANGER: Time kills more health goals than genetics. Ziqsy automates the research, testing, planning, and tracking—saving you 10+ hours weekly while keeping you younger, stronger, sharper.",
-    color: "text-primary bg-primary/10",
+    icon: Shield,
+    title: "Risk Prevention Engine",
+    subtitle: "Predict & Prevent Before Symptoms Appear",
+    description: "AI monitors your body's data to predict health risks months or years early — enabling true prevention.",
+    color: "text-secondary bg-secondary/10",
     bgImage: doctorImage,
     textColor: "text-white"
   },
   {
-    icon: Microscope,
-    title: "Testing-Included Health Platform",
-    subtitle: "Proof Your Body Can't Argue With",
-    description: "INDUSTRY FIRST: Stop guessing, start proving. Essential biomarker testing included in your subscription—discover which supplements, nutrition, and therapies actually move the needle for YOUR unique biology.",
-    color: "text-secondary bg-secondary/10",
-    bgImage: bloodTestImage,
-    textColor: "text-white"
-  },
-  {
-    icon: Shield,
-    title: "Smart Health Safety Net",
-    subtitle: "Doctor-Level Safety, Consumer-Level Ease",
-    description: "NEVER BEFORE: Every recommendation cross-checked against your medications, conditions, and existing protocols. Drug interactions flagged, doctor consultations triggered when needed—like having a medical team in your pocket.",
+    icon: AlertTriangle,
+    title: "Safety Cross-Check Intelligence",
+    subtitle: "Optimized Interventions, Zero Dangerous Interactions",
+    description: "Automatically screens supplements, medications & therapies for safety while maximizing beneficial synergies.",
     color: "text-accent bg-accent/10",
     bgImage: labImage,
     textColor: "text-white"
   },
   {
-    icon: AlertTriangle,
-    title: "Proactive Health Alert System",
-    subtitle: "Catch Problems Before They Catch You",
-    description: "BREAKTHROUGH TECH: Your personal early warning system. Ziqsy flags health risks and triggers interventions months before you'd visit a doctor. Prevention isn't just better—it's everything.",
+    icon: TrendingUp,
+    title: "Continuous Health Evolution",
+    subtitle: "Plans That Grow Smarter Over Time",
+    description: "Unlike static protocols, your health strategy evolves with new data — ensuring continuous optimization and better results.",
     color: "text-primary bg-primary/10",
-    bgImage: mobileImage,
-    textColor: "text-white"
-  },
-  {
-    icon: Sparkles,
-    title: "Complete Human Optimization",
-    subtitle: "Look Incredible, Feel Unstoppable",
-    description: "TOTAL TRANSFORMATION: Beyond basic weight loss. Optimize skin radiance, body composition, mental clarity, energy levels, and stress resilience. Become the best version of yourself—inside, outside, everywhere.",
-    color: "text-secondary bg-secondary/10",
-    bgImage: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
-    textColor: "text-white"
-  },
-  {
-    icon: Smartphone,
-    title: "Intelligent Wearable Integration",
-    subtitle: "Your Data, Actually Working for You",
-    description: "NEXT-LEVEL: Connect Oura, Garmin, Apple Watch, and more. Ziqsy transforms your device data into personalized interventions that deliver results—not just pretty dashboards that collect dust.",
-    color: "text-accent bg-accent/10",
     bgImage: trackerImage,
+    textColor: "text-white"
+  },
+  {
+    icon: Zap,
+    title: "Longevity Autopilot",
+    subtitle: "Premium Health with Minimal Time Investment",
+    description: "Automated research, testing & optimization saves 10+ hours weekly while delivering superior health outcomes.",
+    color: "text-secondary bg-secondary/10",
+    bgImage: mobileImage,
     textColor: "text-white"
   }
 ];
