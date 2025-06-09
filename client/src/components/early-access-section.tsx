@@ -135,7 +135,10 @@ export default function EarlyAccessSection() {
                       <Label htmlFor="interestType" className="text-slate-300">
                         I'm interested as a... <span className="text-white">*</span>
                       </Label>
-                      <Select onValueChange={(value) => investorForm.setValue("interestType", value)}>
+                      <Select 
+                        value={investorForm.watch("interestType")} 
+                        onValueChange={(value) => investorForm.setValue("interestType", value)}
+                      >
                         <SelectTrigger className="h-12 bg-slate-700 border-slate-600 text-white">
                           <SelectValue placeholder="Select your interest" />
                         </SelectTrigger>
