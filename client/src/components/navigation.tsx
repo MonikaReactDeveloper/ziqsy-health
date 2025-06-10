@@ -70,7 +70,8 @@ export default function Navigation() {
       </button>
       <Button
         onClick={() => scrollToSection("early-access")}
-        className="bg-primary text-white hover:opacity-90"
+        className="text-black hover:opacity-90"
+        style={{ backgroundColor: '#f5f4f2' }}
       >
         Join Beta
       </Button>
@@ -138,7 +139,8 @@ export default function Navigation() {
           <div className="hidden md:flex items-center">
             <Button
               onClick={() => scrollToSection("early-access")}
-              className="bg-primary text-white hover:opacity-90 rounded-full px-6 py-2"
+              className="rounded-full px-6 py-2 text-black hover:opacity-90"
+              style={{ backgroundColor: '#f5f4f2' }}
             >
               Join Beta
             </Button>
