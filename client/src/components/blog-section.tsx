@@ -145,8 +145,7 @@ export default function BlogSection() {
                   className="h-full flex-shrink-0 w-80"
                 >
                   <Card 
-                    className="bg-white overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 border-0 h-full relative group cursor-pointer"
-                    onClick={() => navigate(`/article/${post.id}`)}
+                    className="bg-white overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 border-0 h-full relative group"
                   >
                     <div 
                       className="relative bg-cover bg-center bg-no-repeat h-full flex flex-col justify-end transition-all duration-300"
@@ -158,7 +157,10 @@ export default function BlogSection() {
                       <div className="absolute inset-0 bg-gradient-to-t from-white/90 via-white/30 to-transparent group-hover:from-white/95 group-hover:via-white/60 group-hover:to-white/10 transition-all duration-300"></div>
                       
                       {/* Northeast Arrow in Circle - appears on hover */}
-                      <div className="absolute bottom-4 right-4 z-20 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                      <div 
+                        className="absolute bottom-4 right-4 z-20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 cursor-pointer"
+                        onClick={() => navigate(`/article/${post.id}`)}
+                      >
                         <div className="w-8 h-8 rounded-full bg-black/30 backdrop-blur-sm flex items-center justify-center">
                           <ArrowUpRight className="w-4 h-4 text-white" />
                         </div>
