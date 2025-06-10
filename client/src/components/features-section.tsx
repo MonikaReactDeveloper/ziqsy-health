@@ -220,14 +220,11 @@ export default function FeaturesSection() {
                             </div>
                           </motion.div>
                         ) : (
-                          <div className="mt-auto relative">
-                            <div className="text-center pr-8">
+                          <div className="mt-auto">
+                            <div className="text-center">
                               <h3 className={`${feature.textColor} text-lg font-light leading-tight mb-2 drop-shadow-md`}>
                                 {feature.title}
                               </h3>
-                            </div>
-                            <div className="absolute bottom-2 right-0 w-6 h-6 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center">
-                              <ArrowRight className={`h-3 w-3 ${feature.textColor}`} />
                             </div>
                           </div>
                         )}
