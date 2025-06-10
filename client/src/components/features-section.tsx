@@ -178,10 +178,13 @@ export default function FeaturesSection() {
                       <div 
                         className="absolute inset-0 bg-cover bg-center"
                         style={{ 
-                          backgroundImage: `url(${feature.bgImage})`,
+                          backgroundImage: index === 3 || index === 5 
+                            ? `linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), url(${feature.bgImage})`
+                            : `url(${feature.bgImage})`,
                           filter: 'blur(0.5px)',
                         }}
                       />
+                      {(index === 3 || index === 5) && <div className="absolute inset-0 bg-black/30" />}
                       <CardContent className="p-4 h-full flex flex-col relative z-10">
                         {/* Icon section - always at top */}
                         <div className="flex justify-center mb-4">
