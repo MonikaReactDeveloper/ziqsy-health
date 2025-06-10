@@ -113,7 +113,7 @@ export default function Footer() {
           </div>
 
           {/* Product Section */}
-          <div>
+          <div className="bg-slate-800 p-4 rounded-lg">
             <h4 className="text-lg font-semibold mb-4">Product</h4>
             <ul className="space-y-2">
               <li><button onClick={() => scrollToSection("features")} className="text-slate-400 hover:text-white text-sm transition-colors">Features</button></li>
@@ -125,7 +125,7 @@ export default function Footer() {
           </div>
 
           {/* Company Section */}
-          <div>
+          <div className="bg-slate-800 p-4 rounded-lg">
             <h4 className="text-lg font-semibold mb-4">Company</h4>
             <ul className="space-y-2">
               <li><button onClick={() => scrollToSection("blog")} className="text-gray-500 hover:text-white text-sm transition-colors">Blog</button></li>
