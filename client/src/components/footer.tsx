@@ -21,7 +21,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-slate-900 text-white py-16">
+    <footer className="bg-slate-800 text-white py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
           {/* Brand Section */}
@@ -113,7 +113,7 @@ export default function Footer() {
           </div>
 
           {/* Product Section */}
-          <div className="bg-slate-800 p-4 rounded-lg">
+          <div>
             <h4 className="text-lg font-semibold mb-4">Product</h4>
             <ul className="space-y-2">
               <li><button onClick={() => scrollToSection("features")} className="text-slate-400 hover:text-white text-sm transition-colors">Features</button></li>
@@ -125,7 +125,7 @@ export default function Footer() {
           </div>
 
           {/* Company Section */}
-          <div className="bg-slate-800 p-4 rounded-lg">
+          <div>
             <h4 className="text-lg font-semibold mb-4">Company</h4>
             <ul className="space-y-2">
               <li><button onClick={() => scrollToSection("blog")} className="text-gray-500 hover:text-white text-sm transition-colors">Blog</button></li>
