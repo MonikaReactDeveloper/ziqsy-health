@@ -180,6 +180,8 @@ export default function FeaturesSection() {
                         style={{ 
                           backgroundImage: index === 3 || index === 5 
                             ? `linear-gradient(rgba(0,0,0,0.32), rgba(0,0,0,0.48)), url(${feature.bgImage})`
+                            : index === 6
+                            ? `linear-gradient(rgba(0,0,0,0.03), rgba(0,0,0,0.03)), url(${feature.bgImage})`
                             : `url(${feature.bgImage})`,
                           filter: 'blur(0.5px)',
                         }}
