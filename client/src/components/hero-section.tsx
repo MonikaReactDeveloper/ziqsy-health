@@ -66,14 +66,15 @@ export default function HeroSection() {
         </p>
       </div>
       
-      <div className="container relative z-10 pb-80" style={{ paddingTop: '15cm' }}>
-        <motion.div 
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          className="text-center max-w-6xl mx-auto"
-        >
-          <h1 
+      <div className="absolute inset-x-0 z-10" style={{ top: '15cm' }}>
+        <div className="container">
+          <motion.div 
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+            className="text-center max-w-6xl mx-auto"
+          >
+            <h1 
             className="text-4xl md:text-5xl lg:text-6xl leading-tight"
             style={{ 
               color: '#ffffff', 
@@ -89,7 +90,8 @@ export default function HeroSection() {
 
 
 
-        </motion.div>
+          </motion.div>
+        </div>
       </div>
     </section>
   );
