@@ -1,5 +1,4 @@
-import { Button } from "@/components/ui/button";
-import { Rocket, Play } from "lucide-react";
+import { Play } from "lucide-react";
 import { motion } from "framer-motion";
 import heroImage from "@assets/image.jpeg";
 
@@ -83,19 +82,7 @@ export default function HeroSection() {
           >
             No wearable required - works with your tests & devices • Plans adapt in real-time • Powered by ancient wisdom + modern AI
           </p>
-          <div className="flex justify-center items-center">
-            <Button 
-              onClick={() => scrollToSection("early-access")}
-              className="bg-primary hover:bg-[#7e5b48] text-white rounded-full px-8 py-3 text-base transition-all transform hover:scale-105 shadow-lg border-0"
-              style={{ 
-                fontSize: '16px',
-                fontWeight: '300'
-              }}
-            >
-              <Rocket className="mr-2 h-4 w-4" />
-              Join Early Access
-            </Button>
-          </div>
+
         </motion.div>
       </div>
     </section>
