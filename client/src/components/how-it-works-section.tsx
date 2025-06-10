@@ -33,7 +33,7 @@ export default function HowItWorksSection() {
     <section 
       id="how-it-works" 
       className="full-width-bg section-spacing" 
-      style={{ background: 'linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%)' }}
+      style={{ background: '#f5f4f2' }}
     >
       <div className="container">
         <motion.div 

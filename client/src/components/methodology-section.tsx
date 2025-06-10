@@ -144,7 +144,7 @@ export default function MethodologySection() {
             viewport={{ once: true }}
             className="order-2 lg:order-2"
           >
-            <h3 className="text-white mb-6 md:mb-8 lg:mb-12 flex items-center text-lg md:text-xl">
+            <h3 className="text-black mb-6 md:mb-8 lg:mb-12 flex items-center text-lg md:text-xl">
               <Clock className="mr-3 h-5 w-5 md:h-6 md:w-6 text-secondary flex-shrink-0" />
               <span className="leading-tight">Effortless Health Management</span>
             </h3>
