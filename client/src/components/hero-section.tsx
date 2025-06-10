@@ -37,8 +37,9 @@ export default function HeroSection() {
       {/* Quote - responsive positioning */}
       <div className="absolute bottom-4 right-4 md:bottom-8 md:right-8 z-20 max-w-[280px] md:max-w-xs lg:max-w-sm text-right">
         <blockquote 
-          className="text-xs leading-tight italic"
+          className="leading-tight italic"
           style={{
+            fontSize: '0.4rem',
             color: '#ffffff',
             textShadow: '1px 1px 4px rgba(0,0,0,0.8)',
             fontWeight: '300',
