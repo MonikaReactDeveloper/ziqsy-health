@@ -37,7 +37,7 @@ export default function HeroSection() {
       {/* Quote - responsive positioning */}
       <div className="absolute bottom-4 right-4 md:bottom-8 md:right-8 z-20 max-w-xs sm:max-w-sm md:max-w-xs text-right">
         <blockquote 
-          className="text-xs sm:text-sm md:text-sm leading-tight italic"
+          className="text-sm leading-tight italic"
           style={{
             color: '#ffffff',
             textShadow: '1px 1px 4px rgba(0,0,0,0.8)',
@@ -47,7 +47,7 @@ export default function HeroSection() {
             fontStyle: 'italic'
           }}
         >
-          <span className="hidden md:inline">
+          <span className="hidden lg:inline">
             "Continuously optimize your entire<br />
             body - biomarkers, DNA,<br />
             appearance, nutrition, fitness,<br />
@@ -56,8 +56,22 @@ export default function HeroSection() {
             plan that evolves<br />
             as you do"
           </span>
+          <span className="hidden md:inline lg:hidden">
+            "Continuously optimize your entire body -<br />
+            biomarkers, DNA, appearance,<br />
+            nutrition, fitness, therapies & beauty,<br />
+            with an adaptive plan that<br />
+            evolves as you do"
+          </span>
           <span className="md:hidden">
-            "Continuously optimize your entire body - biomarkers, DNA, appearance, nutrition, fitness, therapies & beauty, with an adaptive plan that evolves as you do"
+            "Continuously optimize<br />
+            your entire body -<br />
+            biomarkers, DNA,<br />
+            appearance, nutrition,<br />
+            fitness, therapies &<br />
+            beauty, with an adaptive<br />
+            plan that evolves<br />
+            as you do"
           </span>
         </blockquote>
       </div>
