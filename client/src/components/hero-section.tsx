@@ -27,6 +27,29 @@ export default function HeroSection() {
           transform: 'scale(1.05)'
         }}
       />
+      
+      {/* Quote in left corner */}
+      <div className="absolute top-8 left-8 z-20 max-w-xs">
+        <blockquote 
+          className="text-sm leading-tight"
+          style={{
+            color: '#ffffff',
+            textShadow: '1px 1px 4px rgba(0,0,0,0.8)',
+            fontWeight: '300',
+            fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif',
+            lineHeight: '1.4'
+          }}
+        >
+          "Continuously optimize your entire<br />
+          body - biomarkers, DNA,<br />
+          appearance, nutrition, fitness,<br />
+          therapies & beauty,<br />
+          with an adaptive<br />
+          plan that evolves<br />
+          as you do."
+        </blockquote>
+      </div>
+      
       <div className="container relative z-10 pb-80">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
@@ -47,21 +70,7 @@ export default function HeroSection() {
           >
             The World's First AI-Powered Personal Health Intelligence System
           </h1>
-          <p 
-            className="text-base md:text-lg leading-relaxed"
-            style={{ 
-              color: '#ffffff', 
-              marginBottom: '1.5rem', 
-              maxWidth: '50rem', 
-              margin: '0 auto 1.5rem auto', 
-              textShadow: '1px 1px 4px rgba(0,0,0,0.8)',
-              fontWeight: '300',
-              fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif',
-              lineHeight: '1.6'
-            }}
-          >
-            <em>Continuously optimize your entire body - biomarkers, DNA, appearance, nutrition, fitness, therapies & beauty , with an adaptive plan that evolves as you do.</em>
-          </p>
+
           <p 
             className="text-sm md:text-base font-light text-center mb-8"
             style={{ 
