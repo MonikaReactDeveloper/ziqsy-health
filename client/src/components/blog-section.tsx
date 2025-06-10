@@ -103,7 +103,7 @@ export default function BlogSection() {
     }
   }, []);
   return (
-    <section id="blog" className="full-width-bg section-spacing relative" style={{ background: '#f5f4f2', marginTop: '-5vh' }}>
+    <section id="blog" className="full-width-bg section-spacing relative" style={{ background: '#f5f4f2', marginTop: '-10vh' }}>
       
       <div className="container relative z-20">
         <motion.div 
