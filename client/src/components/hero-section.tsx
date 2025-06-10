@@ -66,7 +66,7 @@ export default function HeroSection() {
         </p>
       </div>
       
-      <div className="absolute inset-x-0 z-10" style={{ top: '15cm' }}>
+      <div className="absolute inset-x-0 z-10" style={{ top: '200px' }}>
         <div className="container">
           <motion.div 
             initial={{ opacity: 0, y: 20 }}
