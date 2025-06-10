@@ -182,7 +182,19 @@ export default function EarlyAccessSection() {
                     <Button
                       type="submit"
                       disabled={investorMutation.isPending}
-                      className="w-full bg-white text-slate-900 hover:bg-slate-100 h-12"
+                      className="w-full bg-white text-slate-900 h-12 transition-colors"
+                      onMouseEnter={(e) => {
+                        if (!investorMutation.isPending) {
+                          e.currentTarget.style.backgroundColor = '#89735f';
+                          e.currentTarget.style.color = '#ffffff';
+                        }
+                      }}
+                      onMouseLeave={(e) => {
+                        if (!investorMutation.isPending) {
+                          e.currentTarget.style.backgroundColor = '#ffffff';
+                          e.currentTarget.style.color = '#1e293b';
+                        }
+                      }}
                     >
                       {investorMutation.isPending ? (
                         <Loader2 className="mr-2 h-4 w-4 animate-spin" />
