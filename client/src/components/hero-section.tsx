@@ -27,32 +27,11 @@ export default function HeroSection() {
         }}
       />
       
-      {/* Quote in bottom left corner */}
-      <div className="absolute bottom-8 left-8 z-20 max-w-xs">
-        <blockquote 
-          className="text-sm leading-tight italic"
-          style={{
-            color: '#ffffff',
-            textShadow: '1px 1px 4px rgba(0,0,0,0.8)',
-            fontWeight: '300',
-            fontFamily: 'Georgia, "Times New Roman", serif',
-            lineHeight: '1.5',
-            fontStyle: 'italic'
-          }}
-        >
-          "Continuously optimize your entire<br />
-          body - biomarkers, DNA,<br />
-          appearance, nutrition, fitness,<br />
-          therapies & beauty,<br />
-          with an adaptive<br />
-          plan that evolves<br />
-          as you do."
-        </blockquote>
-      </div>
+
       
-      {/* Text in bottom right corner */}
+      {/* Quote in bottom right corner */}
       <div className="absolute bottom-8 right-8 z-20 max-w-xs text-right">
-        <p 
+        <blockquote 
           className="text-sm leading-tight"
           style={{
             color: '#ffffff',
@@ -62,8 +41,14 @@ export default function HeroSection() {
             lineHeight: '1.4'
           }}
         >
-          No wearable required - works with your tests & devices • Plans adapt in real-time • Powered by ancient wisdom + modern AI
-        </p>
+          "Continuously optimize your entire<br />
+          body - biomarkers, DNA,<br />
+          appearance, nutrition, fitness,<br />
+          therapies & beauty,<br />
+          with an adaptive<br />
+          plan that evolves<br />
+          as you do"
+        </blockquote>
       </div>
       
       <div className="absolute inset-x-0 z-10" style={{ top: '200px' }}>
