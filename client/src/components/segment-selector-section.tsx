@@ -19,24 +19,24 @@ const goals = [
   },
   {
     id: 3,
+    icon: Moon,
+    title: "Sleep & Recovery Intelligence",
+
+    description: "Sleep optimization, stress management, recovery protocols."
+  },
+  {
+    id: 4,
     icon: Dna,
     title: "Longevity & Aging Reversal",
 
     description: "Extend healthspan, prevent aging, optimize longevity markers."
   },
   {
-    id: 4,
+    id: 5,
     icon: Dumbbell,
     title: "Body Composition & Fitness",
 
     description: "Muscle building, fat loss, metabolic optimization."
-  },
-  {
-    id: 5,
-    icon: Moon,
-    title: "Sleep & Recovery Intelligence",
-
-    description: "Sleep optimization, stress management, recovery protocols."
   },
 
 ];
