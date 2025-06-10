@@ -74,7 +74,7 @@ export default function Footer() {
                 </svg>
               </span><span>QSY</span>
             </h3>
-            <p className="text-slate-300 mb-6 max-w-md">
+            <p className="text-slate-300 mb-4 max-w-md italic">
               Empowering individuals to take control of their health journey through intelligent technology and personalized insights.
             </p>
             <div className="flex space-x-4">
