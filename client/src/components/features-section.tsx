@@ -197,14 +197,11 @@ export default function FeaturesSection() {
                             initial={{ opacity: 0, y: 10 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.2 }}
-                            className="flex-1 flex flex-col"
+                            className="flex-1 flex flex-col justify-center"
                           >
-                            {/* Spacer to push content to bottom */}
-                            <div className="flex-1"></div>
-                            
-                            {/* Content at bottom */}
+                            {/* Content centered in card */}
                             <div className="text-center">
-                              <h3 className={`${feature.textColor} text-lg font-light leading-tight mb-3 drop-shadow-md`}>
+                              <h3 className={`${feature.textColor} text-lg font-thin leading-tight mb-3 drop-shadow-md`}>
                                 {feature.title}
                               </h3>
                               
@@ -222,7 +219,7 @@ export default function FeaturesSection() {
                         ) : (
                           <div className="mt-auto">
                             <div className="text-center">
-                              <h3 className={`${feature.textColor} text-lg font-light leading-tight mb-2 drop-shadow-md`}>
+                              <h3 className={`${feature.textColor} text-lg font-thin leading-tight mb-2 drop-shadow-md`}>
                                 {feature.title}
                               </h3>
                             </div>
