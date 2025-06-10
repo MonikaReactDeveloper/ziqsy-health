@@ -13,7 +13,7 @@ export default function HeroSection() {
   return (
     <section 
       id="hero"
-      className="full-width-bg section-spacing min-h-screen flex items-end relative overflow-hidden"
+      className="full-width-bg section-spacing min-h-screen relative overflow-hidden"
     >
       <div 
         className="absolute inset-0"
