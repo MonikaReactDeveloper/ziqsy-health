@@ -159,8 +159,8 @@ export default function BlogSection() {
                       
                       {/* Northeast Arrow in Circle - appears on hover */}
                       <div className="absolute bottom-4 right-4 z-20 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                        <div className="w-10 h-10 rounded-full bg-white/30 border border-white/40 backdrop-blur-sm flex items-center justify-center shadow-lg">
-                          <ArrowUpRight className="w-5 h-5 text-black font-bold" />
+                        <div className="w-9 h-9 rounded-full bg-black/30 backdrop-blur-sm flex items-center justify-center">
+                          <ArrowUpRight className="w-4 h-4 text-white" />
                         </div>
                       </div>
                       <CardContent className="relative z-10 p-4 md:p-6 bg-gradient-to-t from-white/95 via-white/80 to-transparent backdrop-blur-sm transition-all duration-300 group-hover:from-white/98 group-hover:via-white/95 group-hover:to-white/40"
