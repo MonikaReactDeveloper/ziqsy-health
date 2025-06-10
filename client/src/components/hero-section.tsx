@@ -66,7 +66,7 @@ export default function HeroSection() {
         </p>
       </div>
       
-      <div className="container relative z-10 pb-80 pt-32">
+      <div className="container relative z-10 pb-80" style={{ paddingTop: '15cm' }}>
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
