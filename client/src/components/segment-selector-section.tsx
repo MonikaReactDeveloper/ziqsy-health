@@ -52,7 +52,7 @@ export default function SegmentSelectorSection() {
     <section 
       id="segment-selector" 
       className="full-width-bg section-spacing" 
-      style={{ background: '#f5f4f2' }}
+      style={{ background: 'linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%)' }}
     >
       <div className="container">
         <motion.div 
