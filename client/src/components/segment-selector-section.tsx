@@ -38,13 +38,7 @@ const goals = [
 
     description: "Sleep optimization, stress management, recovery protocols."
   },
-  {
-    id: 6,
-    icon: Heart,
-    title: "Health Companion for Complex Conditions",
 
-    description: "AI support for chronic conditions, medication optimization."
-  }
 ];
 
 export default function SegmentSelectorSection() {
