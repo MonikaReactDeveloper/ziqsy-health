@@ -22,7 +22,7 @@ export default function HeroSection() {
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundAttachment: 'fixed',
-          filter: 'blur(1px) brightness(0.95)',
+          filter: 'blur(1px) brightness(0.95) drop-shadow(0 0 20px rgba(0,0,0,0.05))',
           transform: 'scale(1.05)'
         }}
       />
