@@ -110,11 +110,11 @@ export default function Footer() {
           <div>
             <h4 className="text-lg font-semibold mb-4">Product</h4>
             <ul className="space-y-2">
-              <li><button onClick={() => scrollToSection("features")} className="text-slate-400 hover:text-white text-sm transition-colors">Features</button></li>
-              <li><button className="text-gray-500 hover:text-white text-sm transition-colors">Pricing</button></li>
-              <li><button className="text-gray-500 hover:text-white text-sm transition-colors">API</button></li>
-              <li><button className="text-gray-500 hover:text-white text-sm transition-colors">Integrations</button></li>
-              <li><button className="text-gray-500 hover:text-white text-sm transition-colors">Documentation</button></li>
+              <li><button onClick={() => scrollToSection("features")} className="text-white hover:text-gray-300 text-sm transition-colors">Features</button></li>
+              <li><button className="text-white hover:text-gray-300 text-sm transition-colors">Pricing</button></li>
+              <li><button className="text-white hover:text-gray-300 text-sm transition-colors">API</button></li>
+              <li><button className="text-white hover:text-gray-300 text-sm transition-colors">Integrations</button></li>
+              <li><button className="text-white hover:text-gray-300 text-sm transition-colors">Documentation</button></li>
             </ul>
           </div>
 
@@ -122,25 +122,25 @@ export default function Footer() {
           <div>
             <h4 className="text-lg font-semibold mb-4">Company</h4>
             <ul className="space-y-2">
-              <li><button onClick={() => scrollToSection("blog")} className="text-gray-500 hover:text-white text-sm transition-colors">Blog</button></li>
-              <li><button className="text-gray-500 hover:text-white text-sm transition-colors">Careers</button></li>
-              <li><button className="text-slate-400 hover:text-white text-sm transition-colors">About Us</button></li>
-              <li><button onClick={() => scrollToSectionWithPreselect("early-access", "contact")} className="text-slate-400 hover:text-white text-sm transition-colors">Contact</button></li>
-              <li><button onClick={() => scrollToSectionWithPreselect("early-access", "investor")} className="text-slate-400 hover:text-white text-sm transition-colors">Investors</button></li>
+              <li><button onClick={() => scrollToSection("blog")} className="text-white hover:text-gray-300 text-sm transition-colors">Blog</button></li>
+              <li><button className="text-white hover:text-gray-300 text-sm transition-colors">Careers</button></li>
+              <li><button className="text-white hover:text-gray-300 text-sm transition-colors">About Us</button></li>
+              <li><button onClick={() => scrollToSectionWithPreselect("early-access", "contact")} className="text-white hover:text-gray-300 text-sm transition-colors">Contact</button></li>
+              <li><button onClick={() => scrollToSectionWithPreselect("early-access", "investor")} className="text-white hover:text-gray-300 text-sm transition-colors">Investors</button></li>
             </ul>
           </div>
         </div>
         
         <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center">
-          <p className="text-slate-400 text-sm">© 2024 Ziqsy. All rights reserved.</p>
+          <p className="text-white text-sm">© 2024 Ziqsy. All rights reserved.</p>
           <div className="flex space-x-6 mt-4 md:mt-0">
-            <button className="text-slate-400 hover:text-white text-sm transition-colors">
+            <button className="text-white hover:text-gray-300 text-sm transition-colors">
               Privacy Policy
             </button>
-            <button className="text-slate-400 hover:text-white text-sm transition-colors">
+            <button className="text-white hover:text-gray-300 text-sm transition-colors">
               Terms of Service
             </button>
-            <button className="text-slate-400 hover:text-white text-sm transition-colors">
+            <button className="text-white hover:text-gray-300 text-sm transition-colors">
               Cookie Policy
             </button>
           </div>
