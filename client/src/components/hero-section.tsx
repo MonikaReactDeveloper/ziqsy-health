@@ -1,6 +1,6 @@
 import { Play } from "lucide-react";
 import { motion } from "framer-motion";
-import heroImage from "@assets/vitamin-b-871135_1280_1749586782115.jpg";
+import heroImage from "@assets/vitamin-b-871135_1920_1749586869121.jpg";
 
 export default function HeroSection() {
   const scrollToSection = (sectionId: string) => {
