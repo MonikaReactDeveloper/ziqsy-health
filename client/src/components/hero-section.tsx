@@ -1,6 +1,6 @@
 import { Play } from "lucide-react";
 import { motion } from "framer-motion";
-import ayurvedaBackground from "@assets/ayurveda-7065689_1280_1749410025471.jpg";
+import heroImage from "@assets/image.jpeg";
 
 export default function HeroSection() {
   const scrollToSection = (sectionId: string) => {
@@ -18,7 +18,7 @@ export default function HeroSection() {
       <div 
         className="absolute inset-0"
         style={{
-          backgroundImage: `url(${ayurvedaBackground})`,
+          backgroundImage: `url(${heroImage})`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundAttachment: 'fixed',
