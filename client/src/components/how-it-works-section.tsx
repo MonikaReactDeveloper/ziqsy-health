@@ -71,10 +71,10 @@ export default function HowItWorksSection() {
                   </div>
                   
                   {/* Content */}
-                  <h3 className="text-lg font-medium text-center mb-3 text-black">
+                  <h3 className="text-lg font-light text-center mb-3 text-black">
                     {step.title}
                   </h3>
-                  <p className="text-sm text-gray-600 text-center leading-relaxed">
+                  <p className="text-sm font-light text-black text-center leading-relaxed">
                     {step.description}
                   </p>
                 </div>
