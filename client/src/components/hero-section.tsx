@@ -22,11 +22,16 @@ export default function HeroSection() {
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundAttachment: 'fixed',
-          filter: 'blur(1px) brightness(0.95) drop-shadow(0 0 20px rgba(0,0,0,0.05))',
+          filter: 'blur(1px) brightness(0.8)',
           transform: 'scale(1.05)'
         }}
       />
       
+      {/* Dark overlay */}
+      <div 
+        className="absolute inset-0 bg-black"
+        style={{ opacity: 0.2 }}
+      />
 
       
       {/* Quote in bottom right corner */}
