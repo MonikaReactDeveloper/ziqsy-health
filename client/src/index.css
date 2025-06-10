@@ -74,6 +74,11 @@
   .select-content-small * {
     font-size: 0.875rem !important;
   }
+  
+  /* Ash black footer background */
+  .footer-ash-black {
+    background-color: #1a1a1a !important;
+  }
 }
 
 :root {
