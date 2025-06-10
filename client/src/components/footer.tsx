@@ -86,10 +86,10 @@ export default function Footer() {
             <h4 className="text-lg font-semibold mb-4">Product</h4>
             <ul className="space-y-2">
               <li><button onClick={() => scrollToSection("features")} className="text-slate-400 hover:text-white text-sm transition-colors">Features</button></li>
-              <li><button className="text-slate-400 hover:text-white text-sm transition-colors">Pricing</button></li>
-              <li><button className="text-slate-400 hover:text-white text-sm transition-colors">API</button></li>
-              <li><button className="text-slate-400 hover:text-white text-sm transition-colors">Integrations</button></li>
-              <li><button className="text-slate-400 hover:text-white text-sm transition-colors">Documentation</button></li>
+              <li><button className="text-gray-500 hover:text-white text-sm transition-colors">Pricing</button></li>
+              <li><button className="text-gray-500 hover:text-white text-sm transition-colors">API</button></li>
+              <li><button className="text-gray-500 hover:text-white text-sm transition-colors">Integrations</button></li>
+              <li><button className="text-gray-500 hover:text-white text-sm transition-colors">Documentation</button></li>
             </ul>
           </div>
 
@@ -97,8 +97,8 @@ export default function Footer() {
           <div>
             <h4 className="text-lg font-semibold mb-4">Company</h4>
             <ul className="space-y-2">
-              <li><button onClick={() => scrollToSection("blog")} className="text-slate-400 hover:text-white text-sm transition-colors">Blog</button></li>
-              <li><button className="text-slate-400 hover:text-white text-sm transition-colors">Careers</button></li>
+              <li><button onClick={() => scrollToSection("blog")} className="text-gray-500 hover:text-white text-sm transition-colors">Blog</button></li>
+              <li><button className="text-gray-500 hover:text-white text-sm transition-colors">Careers</button></li>
               <li><button className="text-slate-400 hover:text-white text-sm transition-colors">About Us</button></li>
               <li><button onClick={() => scrollToSectionWithPreselect("early-access", "contact")} className="text-slate-400 hover:text-white text-sm transition-colors">Contact</button></li>
               <li><button onClick={() => scrollToSectionWithPreselect("early-access", "investor")} className="text-slate-400 hover:text-white text-sm transition-colors">Investors</button></li>
