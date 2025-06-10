@@ -28,16 +28,17 @@ export default function HeroSection() {
         }}
       />
       
-      {/* Quote in left corner */}
-      <div className="absolute top-8 left-8 z-20 max-w-xs">
+      {/* Quote in bottom left corner */}
+      <div className="absolute bottom-8 left-8 z-20 max-w-xs">
         <blockquote 
-          className="text-sm leading-tight"
+          className="text-sm leading-tight italic"
           style={{
             color: '#ffffff',
             textShadow: '1px 1px 4px rgba(0,0,0,0.8)',
             fontWeight: '300',
-            fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif',
-            lineHeight: '1.4'
+            fontFamily: 'Georgia, "Times New Roman", serif',
+            lineHeight: '1.5',
+            fontStyle: 'italic'
           }}
         >
           "Continuously optimize your entire<br />
