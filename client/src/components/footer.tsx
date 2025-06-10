@@ -21,25 +21,24 @@ export default function Footer() {
   };
 
   return (
-    <footer className="relative bg-slate-900 text-white py-16 overflow-hidden">
-      {/* Background Image */}
-      <div 
-        className="absolute inset-0 z-0"
-        style={{
-          backgroundImage: `url(${ayurvedaBackground})`,
-          backgroundSize: 'cover',
-          backgroundPosition: 'center',
-          filter: 'brightness(0.2) contrast(1.1)',
-          transform: 'scale(1.05)'
-        }}
-      />
-      
-      {/* Content overlay */}
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <footer className="bg-slate-900 text-white py-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
           {/* Brand Section */}
-          <div className="col-span-1 md:col-span-2">
-            <h3 className="text-3xl font-bold text-white mb-4 flex items-center">
+          <div className="col-span-1 md:col-span-2 relative overflow-hidden rounded-lg">
+            {/* Background Image for Brand Section Only */}
+            <div 
+              className="absolute inset-0 z-0"
+              style={{
+                backgroundImage: `url(${ayurvedaBackground})`,
+                backgroundSize: 'cover',
+                backgroundPosition: 'center',
+                filter: 'brightness(0.2) contrast(1.1)',
+                transform: 'scale(1.05)'
+              }}
+            />
+            <div className="relative z-10 p-6">
+              <h3 className="text-3xl font-bold text-white mb-4 flex items-center">
               <span>Z</span><span className="relative inline-block w-3 h-6">
                 <svg className="absolute inset-0 w-full h-full" viewBox="0 0 12 24" fill="none">
                   {/* DNA double helix with more pronounced twisting */}
@@ -92,6 +91,7 @@ export default function Footer() {
               <Button variant="ghost" size="icon" className="text-slate-400 hover:text-white">
                 <Github className="h-5 w-5" />
               </Button>
+            </div>
             </div>
           </div>
 
