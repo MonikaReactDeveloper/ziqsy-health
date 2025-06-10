@@ -50,6 +50,22 @@ export default function HeroSection() {
         </blockquote>
       </div>
       
+      {/* Text in bottom right corner */}
+      <div className="absolute bottom-8 right-8 z-20 max-w-xs text-right">
+        <p 
+          className="text-sm leading-tight"
+          style={{
+            color: '#ffffff',
+            textShadow: '1px 1px 4px rgba(0,0,0,0.8)',
+            fontWeight: '300',
+            fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif',
+            lineHeight: '1.4'
+          }}
+        >
+          No wearable required - works with your tests & devices • Plans adapt in real-time • Powered by ancient wisdom + modern AI
+        </p>
+      </div>
+      
       <div className="container relative z-10 pb-80">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
@@ -71,17 +87,7 @@ export default function HeroSection() {
             The World's First AI-Powered Personal Health Intelligence System
           </h1>
 
-          <p 
-            className="text-sm md:text-base font-light text-center mb-8"
-            style={{ 
-              color: '#ffffff',
-              textShadow: '1px 1px 3px rgba(0,0,0,0.5)',
-              fontWeight: '300',
-              marginBottom: '2.5rem'
-            }}
-          >
-            No wearable required - works with your tests & devices • Plans adapt in real-time • Powered by ancient wisdom + modern AI
-          </p>
+
 
         </motion.div>
       </div>
