@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Twitter, Instagram, Linkedin, Mail, Github } from "lucide-react";
-
+import ayurvedaBackground from "@assets/ayurveda-7065689_1280_1749410025471.jpg";
 
 export default function Footer() {
   const scrollToSection = (sectionId: string) => {
@@ -25,12 +25,12 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
           {/* Brand Section */}
-          <div className="col-span-1 md:col-span-2 relative overflow-hidden rounded-lg min-h-[200px]">
+          <div className="col-span-1 md:col-span-2 relative overflow-hidden rounded-lg">
             {/* Background Image for Brand Section Only */}
             <div 
               className="absolute inset-0 z-0"
               style={{
-                backgroundImage: `url('/attached_assets/ayurveda-7065689_1280_1749410025471.jpg')`,
+                backgroundImage: `url(${ayurvedaBackground})`,
                 backgroundSize: 'cover',
                 backgroundPosition: 'center',
                 filter: 'brightness(0.2) contrast(1.1)',
