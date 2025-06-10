@@ -16,7 +16,7 @@ export default function VideoSection() {
     <section 
       id="videos" 
       className="full-width-bg section-spacing relative"
-      style={{ background: '#ede8e0' }}
+      style={{ background: '#f5f4f2' }}
     >
       <div className="container">
         <motion.div 

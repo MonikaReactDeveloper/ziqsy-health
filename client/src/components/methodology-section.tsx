@@ -56,18 +56,7 @@ const benefits = [
 
 export default function MethodologySection() {
   return (
-    <section id="methodology" className="full-width-bg section-spacing relative" style={{ background: 'linear-gradient(135deg, #3a3835 0%, #2c2a27 100%)' }}>
-      {/* Top gradient fade to blend with features section */}
-      <div className="absolute top-0 left-0 right-0 h-32 pointer-events-none z-10"
-           style={{
-             background: 'linear-gradient(to bottom, rgba(245,244,242,0.95) 0%, rgba(245,244,242,0.7) 25%, rgba(245,244,242,0.3) 50%, rgba(245,244,242,0.1) 75%, transparent 100%)'
-           }}></div>
-      
-      {/* Bottom gradient fade to blend with videos section */}
-      <div className="absolute bottom-0 left-0 right-0 h-32 pointer-events-none z-10"
-           style={{
-             background: 'linear-gradient(to top, rgba(237,232,224,0.95) 0%, rgba(237,232,224,0.7) 25%, rgba(237,232,224,0.3) 50%, rgba(237,232,224,0.1) 75%, transparent 100%)'
-           }}></div>
+    <section id="methodology" className="full-width-bg section-spacing relative" style={{ background: '#f5f4f2' }}>
       
       <div className="container relative z-20">
         <motion.div 
@@ -78,16 +67,16 @@ export default function MethodologySection() {
           className="text-center"
           style={{ marginBottom: 'var(--space-3xl)' }}
         >
-          <h2 className="text-3xl md:text-4xl font-light mb-4 md:mb-6" style={{ color: '#ffffff' }}>
+          <h2 className="text-3xl md:text-4xl font-light mb-4 md:mb-6" style={{ color: '#000000' }}>
             Why Ziqsy?
           </h2>
-          <p className="text-lg font-light" style={{ color: '#ffffff', maxWidth: '64rem', margin: '0 auto' }}>
+          <p className="text-lg font-light" style={{ color: '#000000', maxWidth: '64rem', margin: '0 auto' }}>
             Stop settling for "okay" health when you could be unstoppable.
           </p>
-          <p className="text-lg font-light" style={{ color: '#ffffff', maxWidth: '64rem', margin: 'var(--space-md) auto 0 auto' }}>
+          <p className="text-lg font-light" style={{ color: '#000000', maxWidth: '64rem', margin: 'var(--space-md) auto 0 auto' }}>
             While others focus on symptoms, Ziqsy optimizes everything—your energy, skin, mind, and longevity. We unite modern science with ancient wisdom, factor in your DNA and heritage, and automate the complexity so you can focus on living your best life.
           </p>
-          <p className="text-lg font-light italic" style={{ color: '#ffffff', maxWidth: '64rem', margin: 'var(--space-md) auto 0 auto' }}>
+          <p className="text-lg font-light italic" style={{ color: '#000000', maxWidth: '64rem', margin: 'var(--space-md) auto 0 auto' }}>
             Because your health journey should be as extraordinary as you are.
           </p>
         </motion.div>
@@ -101,7 +90,7 @@ export default function MethodologySection() {
             viewport={{ once: true }}
             className="order-1 lg:order-1"
           >
-            <h3 className="text-white mb-6 md:mb-8 lg:mb-12 flex items-center text-xl font-light">
+            <h3 className="text-black mb-6 md:mb-8 lg:mb-12 flex items-center text-xl font-light">
               <TestTube className="mr-3 h-5 w-5 md:h-6 md:w-6 text-primary flex-shrink-0" />
               <span className="leading-tight">Our Multi-Modal Approach</span>
             </h3>

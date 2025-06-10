@@ -74,7 +74,7 @@ export default function EarlyAccessSection() {
   };
 
   return (
-    <section id="early-access" className="full-width-bg section-spacing" style={{ background: '#f8f7f5' }}>
+    <section id="early-access" className="full-width-bg section-spacing" style={{ background: '#f5f4f2' }}>
       <div className="container">
         <div className="flex justify-center">
           <div className="w-full max-w-2xl">
