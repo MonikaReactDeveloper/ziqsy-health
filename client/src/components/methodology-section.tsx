@@ -103,14 +103,8 @@ export default function MethodologySection() {
                   transition={{ duration: 0.6, delay: index * 0.1 }}
                   viewport={{ once: true }}
                 >
-                  <Card className="bg-white shadow-sm hover:shadow-md transition-all border-0 overflow-hidden relative">
-                    <div 
-                      className="absolute inset-0 bg-cover bg-center"
-                      style={{ 
-                        backgroundImage: `linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.8)), url(${method.bgImage})`,
-                      }}
-                    />
-                    <CardContent className="p-0 relative z-10">
+                  <Card className="bg-white shadow-sm hover:shadow-md transition-all border-0 overflow-hidden">
+                    <CardContent className="p-0">
                       <div className="flex items-stretch">
                         <div className="bg-primary/10 p-4 md:p-6 flex items-center justify-center min-w-[60px] md:min-w-[80px]">
                           <method.icon className="h-5 w-5 md:h-6 md:w-6 text-primary" />
