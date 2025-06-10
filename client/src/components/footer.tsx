@@ -33,7 +33,6 @@ export default function Footer() {
                 backgroundImage: `url(${medicineBackground})`,
                 backgroundSize: 'cover',
                 backgroundPosition: 'center',
-                filter: 'brightness(0.2) contrast(1.1)',
                 transform: 'scale(1.05)'
               }}
             />
