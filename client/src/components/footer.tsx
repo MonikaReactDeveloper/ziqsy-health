@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Twitter, Instagram, Linkedin, Mail, Github } from "lucide-react";
-import ayurvedaBackground from "@assets/ayurveda-7065689_1280_1749410025471.jpg";
+import medicineBackground from "@assets/medicine-5068385_1280_1749580559703.jpg";
 
 export default function Footer() {
   const scrollToSection = (sectionId: string) => {
@@ -30,7 +30,7 @@ export default function Footer() {
             <div 
               className="absolute inset-0 z-0"
               style={{
-                backgroundImage: `url(${ayurvedaBackground})`,
+                backgroundImage: `url(${medicineBackground})`,
                 backgroundSize: 'cover',
                 backgroundPosition: 'center',
                 filter: 'brightness(0.2) contrast(1.1)',
