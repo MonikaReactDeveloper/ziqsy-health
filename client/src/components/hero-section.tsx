@@ -39,7 +39,7 @@ export default function HeroSection() {
         <blockquote 
           className="leading-tight italic"
           style={{
-            fontSize: '0.787rem',
+            fontSize: '0.7rem',
             color: '#ffffff',
             textShadow: '1px 1px 4px rgba(0,0,0,0.8)',
             fontWeight: '300',
