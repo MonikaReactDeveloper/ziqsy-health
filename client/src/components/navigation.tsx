@@ -72,8 +72,14 @@ export default function Navigation() {
         onClick={() => scrollToSection("early-access")}
         className="text-black transition-colors"
         style={{ backgroundColor: '#f5f4f2' }}
-        onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#89735f'}
-        onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#f5f4f2'}
+        onMouseEnter={(e) => {
+          e.currentTarget.style.backgroundColor = '#89735f';
+          e.currentTarget.style.color = '#ffffff';
+        }}
+        onMouseLeave={(e) => {
+          e.currentTarget.style.backgroundColor = '#f5f4f2';
+          e.currentTarget.style.color = '#000000';
+        }}
       >
         Join Beta
       </Button>
@@ -143,8 +149,14 @@ export default function Navigation() {
               onClick={() => scrollToSection("early-access")}
               className="rounded-full px-6 py-2 text-black transition-colors"
               style={{ backgroundColor: '#f5f4f2' }}
-              onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#89735f'}
-              onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#f5f4f2'}
+              onMouseEnter={(e) => {
+                e.currentTarget.style.backgroundColor = '#89735f';
+                e.currentTarget.style.color = '#ffffff';
+              }}
+              onMouseLeave={(e) => {
+                e.currentTarget.style.backgroundColor = '#f5f4f2';
+                e.currentTarget.style.color = '#000000';
+              }}
             >
               Join Beta
             </Button>
