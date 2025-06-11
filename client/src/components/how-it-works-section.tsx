@@ -49,6 +49,92 @@ export default function HowItWorksSection() {
         </motion.div>
 
         <div className="max-w-6xl mx-auto">
+          
+          {/* Circular Icon Layout */}
+          <div className="relative h-[400px] mb-16">
+            
+            {/* Central "How It Works" text */}
+            <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-center">
+              <h3 className="text-2xl md:text-3xl font-light" style={{ color: '#000000' }}>
+                How It Works
+              </h3>
+            </div>
+
+            {/* Icon 1 - Top */}
+            <motion.div
+              initial={{ opacity: 0, scale: 0 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.6, delay: 0 * 0.1 }}
+              viewport={{ once: true }}
+              className="absolute top-[8%] left-1/2 transform -translate-x-1/2"
+            >
+              <div className="w-16 h-16 bg-white rounded-full shadow-lg flex items-center justify-center relative">
+                <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+                  <Upload className="w-6 h-6 text-primary" />
+                </div>
+                <div className="absolute -bottom-2 -right-2 w-8 h-8 bg-primary rounded-full flex items-center justify-center">
+                  <span className="text-white font-semibold text-sm">1</span>
+                </div>
+              </div>
+            </motion.div>
+
+            {/* Icon 2 - Right */}
+            <motion.div
+              initial={{ opacity: 0, scale: 0 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.6, delay: 1 * 0.1 }}
+              viewport={{ once: true }}
+              className="absolute top-1/2 right-[12%] transform -translate-y-1/2"
+            >
+              <div className="w-16 h-16 bg-white rounded-full shadow-lg flex items-center justify-center relative">
+                <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+                  <Brain className="w-6 h-6 text-primary" />
+                </div>
+                <div className="absolute -bottom-2 -right-2 w-8 h-8 bg-primary rounded-full flex items-center justify-center">
+                  <span className="text-white font-semibold text-sm">2</span>
+                </div>
+              </div>
+            </motion.div>
+
+            {/* Icon 3 - Bottom */}
+            <motion.div
+              initial={{ opacity: 0, scale: 0 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.6, delay: 2 * 0.1 }}
+              viewport={{ once: true }}
+              className="absolute bottom-[8%] left-1/2 transform -translate-x-1/2"
+            >
+              <div className="w-16 h-16 bg-white rounded-full shadow-lg flex items-center justify-center relative">
+                <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+                  <TrendingUp className="w-6 h-6 text-primary" />
+                </div>
+                <div className="absolute -bottom-2 -right-2 w-8 h-8 bg-primary rounded-full flex items-center justify-center">
+                  <span className="text-white font-semibold text-sm">3</span>
+                </div>
+              </div>
+            </motion.div>
+
+            {/* Icon 4 - Left */}
+            <motion.div
+              initial={{ opacity: 0, scale: 0 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.6, delay: 3 * 0.1 }}
+              viewport={{ once: true }}
+              className="absolute top-1/2 left-[12%] transform -translate-y-1/2"
+            >
+              <div className="w-16 h-16 bg-white rounded-full shadow-lg flex items-center justify-center relative">
+                <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+                  <Target className="w-6 h-6 text-primary" />
+                </div>
+                <div className="absolute -bottom-2 -right-2 w-8 h-8 bg-primary rounded-full flex items-center justify-center">
+                  <span className="text-white font-semibold text-sm">4</span>
+                </div>
+              </div>
+            </motion.div>
+
+          </div>
+
+          {/* Step Content Cards Below */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {steps.map((step, index) => (
               <motion.div
@@ -65,11 +151,6 @@ export default function HowItWorksSection() {
                     <span className="text-primary font-semibold text-lg">{step.id}</span>
                   </div>
                   
-                  {/* Icon */}
-                  <div className="flex items-center justify-center mb-4">
-                    <step.icon className="h-8 w-8 text-primary" />
-                  </div>
-                  
                   {/* Content */}
                   <h3 className="text-lg font-light text-center mb-3 text-black">
                     {step.title}
@@ -78,17 +159,10 @@ export default function HowItWorksSection() {
                     {step.description}
                   </p>
                 </div>
-
-                {/* Arrow for flow (except last item) */}
-                {index < steps.length - 1 && (
-                  <div className="hidden lg:block absolute top-1/2 -right-4 transform -translate-y-1/2 z-10">
-                    <div className="w-8 h-0.5 bg-primary/30"></div>
-                    <div className="absolute -right-1 -top-1 w-0 h-0 border-l-4 border-l-primary/30 border-t-2 border-t-transparent border-b-2 border-b-transparent"></div>
-                  </div>
-                )}
               </motion.div>
             ))}
           </div>
+
         </div>
       </div>
     </section>
