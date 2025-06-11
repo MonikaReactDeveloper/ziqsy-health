@@ -50,87 +50,99 @@ export default function HowItWorksSection() {
 
         <div className="max-w-6xl mx-auto">
           
-          {/* Circular Icon Layout */}
-          <div className="relative h-[400px] mb-16">
+          {/* Perfect Circular Icon Layout */}
+          <div className="relative w-[500px] h-[500px] mx-auto mb-16">
             
             {/* Central "How It Works" text */}
-            <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-center">
+            <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-center z-10">
               <h3 className="text-2xl md:text-3xl font-light" style={{ color: '#000000' }}>
                 How It Works
               </h3>
             </div>
 
-            {/* Icon 1 - Top */}
-            <motion.div
-              initial={{ opacity: 0, scale: 0 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.6, delay: 0 * 0.1 }}
-              viewport={{ once: true }}
-              className="absolute top-[8%] left-1/2 transform -translate-x-1/2"
-            >
-              <div className="w-16 h-16 bg-white rounded-full shadow-lg flex items-center justify-center relative">
-                <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
-                  <Upload className="w-6 h-6 text-primary" />
-                </div>
-                <div className="absolute -bottom-2 -right-2 w-8 h-8 bg-primary rounded-full flex items-center justify-center">
-                  <span className="text-white font-semibold text-sm">1</span>
-                </div>
-              </div>
-            </motion.div>
+            {/* Curved connecting lines between icons */}
+            <svg className="absolute inset-0 w-full h-full" viewBox="0 0 500 500">
+              {/* Main circle path */}
+              <circle
+                cx="250"
+                cy="250"
+                r="180"
+                fill="none"
+                stroke="hsl(var(--primary))"
+                strokeWidth="2"
+                strokeDasharray="8,8"
+                className="opacity-30"
+              />
+              
+              {/* Curved connecting lines between each step */}
+              {[0, 1, 2, 3].map((index) => {
+                const startAngle = index * 90 - 90; // Start from top (0°)
+                const endAngle = (index + 1) * 90 - 90;
+                
+                const radius = 180;
+                const centerX = 250;
+                const centerY = 250;
+                
+                const startX = centerX + radius * Math.cos((startAngle * Math.PI) / 180);
+                const startY = centerY + radius * Math.sin((startAngle * Math.PI) / 180);
+                const endX = centerX + radius * Math.cos((endAngle * Math.PI) / 180);
+                const endY = centerY + radius * Math.sin((endAngle * Math.PI) / 180);
+                
+                // Calculate control points for smooth curve
+                const midAngle = (startAngle + endAngle) / 2;
+                const controlRadius = radius + 20;
+                const controlX = centerX + controlRadius * Math.cos((midAngle * Math.PI) / 180);
+                const controlY = centerY + controlRadius * Math.sin((midAngle * Math.PI) / 180);
+                
+                return (
+                  <path
+                    key={index}
+                    d={`M ${startX} ${startY} Q ${controlX} ${controlY} ${endX} ${endY}`}
+                    fill="none"
+                    stroke="hsl(var(--primary))"
+                    strokeWidth="2"
+                    className="opacity-20"
+                  />
+                );
+              })}
+            </svg>
 
-            {/* Icon 2 - Right */}
-            <motion.div
-              initial={{ opacity: 0, scale: 0 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.6, delay: 1 * 0.1 }}
-              viewport={{ once: true }}
-              className="absolute top-1/2 right-[12%] transform -translate-y-1/2"
-            >
-              <div className="w-16 h-16 bg-white rounded-full shadow-lg flex items-center justify-center relative">
-                <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
-                  <Brain className="w-6 h-6 text-primary" />
-                </div>
-                <div className="absolute -bottom-2 -right-2 w-8 h-8 bg-primary rounded-full flex items-center justify-center">
-                  <span className="text-white font-semibold text-sm">2</span>
-                </div>
-              </div>
-            </motion.div>
-
-            {/* Icon 3 - Bottom */}
-            <motion.div
-              initial={{ opacity: 0, scale: 0 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.6, delay: 2 * 0.1 }}
-              viewport={{ once: true }}
-              className="absolute bottom-[8%] left-1/2 transform -translate-x-1/2"
-            >
-              <div className="w-16 h-16 bg-white rounded-full shadow-lg flex items-center justify-center relative">
-                <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
-                  <TrendingUp className="w-6 h-6 text-primary" />
-                </div>
-                <div className="absolute -bottom-2 -right-2 w-8 h-8 bg-primary rounded-full flex items-center justify-center">
-                  <span className="text-white font-semibold text-sm">3</span>
-                </div>
-              </div>
-            </motion.div>
-
-            {/* Icon 4 - Left */}
-            <motion.div
-              initial={{ opacity: 0, scale: 0 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.6, delay: 3 * 0.1 }}
-              viewport={{ once: true }}
-              className="absolute top-1/2 left-[12%] transform -translate-y-1/2"
-            >
-              <div className="w-16 h-16 bg-white rounded-full shadow-lg flex items-center justify-center relative">
-                <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
-                  <Target className="w-6 h-6 text-primary" />
-                </div>
-                <div className="absolute -bottom-2 -right-2 w-8 h-8 bg-primary rounded-full flex items-center justify-center">
-                  <span className="text-white font-semibold text-sm">4</span>
-                </div>
-              </div>
-            </motion.div>
+            {/* Icons positioned in perfect circle */}
+            {steps.map((step, index) => {
+              const angle = index * 90 - 90; // Start from top (0°), then 90°, 180°, 270°
+              const radius = 180;
+              const centerX = 250;
+              const centerY = 250;
+              
+              const x = centerX + radius * Math.cos((angle * Math.PI) / 180);
+              const y = centerY + radius * Math.sin((angle * Math.PI) / 180);
+              
+              const IconComponent = step.icon;
+              
+              return (
+                <motion.div
+                  key={step.id}
+                  initial={{ opacity: 0, scale: 0 }}
+                  whileInView={{ opacity: 1, scale: 1 }}
+                  transition={{ duration: 0.6, delay: index * 0.15 }}
+                  viewport={{ once: true }}
+                  className="absolute transform -translate-x-1/2 -translate-y-1/2"
+                  style={{
+                    left: `${x}px`,
+                    top: `${y}px`,
+                  }}
+                >
+                  <div className="w-20 h-20 bg-white rounded-full shadow-xl flex items-center justify-center relative hover:shadow-2xl transition-all duration-300 border-2 border-primary/10 hover:border-primary/30">
+                    <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center">
+                      <IconComponent className="w-7 h-7 text-primary" />
+                    </div>
+                    <div className="absolute -bottom-3 -right-3 w-10 h-10 bg-primary rounded-full flex items-center justify-center shadow-lg">
+                      <span className="text-white font-bold text-sm">{step.id}</span>
+                    </div>
+                  </div>
+                </motion.div>
+              );
+            })}
 
           </div>
 
