@@ -1,30 +1,48 @@
 import { motion } from "framer-motion";
-import { Upload, Brain, TrendingUp, Target } from "lucide-react";
+import { Heart, Activity, Brain, Moon, Zap, Plus } from "lucide-react";
 
-const steps = [
+const healthCategories = [
   {
     id: 1,
-    icon: Upload,
-    title: "Upload Your Complete Health Profile",
-    description: "Blood work, DNA, wearables, appearance photos, lifestyle data — Ziqsy creates your comprehensive health intelligence baseline."
+    icon: Heart,
+    title: "Heart health",
+    position: { top: "5%", left: "50%", transform: "translateX(-50%)" }
   },
   {
     id: 2,
     icon: Brain,
-    title: "Get Your Adaptive Intelligence Plan",
-    description: "AI combines modern science with 5,000 years of traditional wisdom — creating personalized protocols across fitness, nutrition, beauty, longevity."
+    title: "Cognition", 
+    position: { top: "20%", right: "12%" }
   },
   {
     id: 3,
-    icon: TrendingUp,
-    title: "Continuously Evolve & Optimize",
-    description: "Your plan adapts in real-time based on progress, new data, and changing goals. Measurable improvements with predictive insights."
+    icon: Moon,
+    title: "Sleep",
+    position: { top: "50%", right: "5%" }
   },
   {
     id: 4,
-    icon: Target,
-    title: "AI Recommends Your Next Optimization",
-    description: "No more guessing. AI predicts optimal next tests, interventions & timing — maximizing results and continuous improvement."
+    icon: Plus,
+    title: "Recovery",
+    position: { bottom: "20%", right: "12%" }
+  },
+  {
+    id: 5,
+    icon: Activity,
+    title: "Endurance",
+    position: { bottom: "20%", left: "12%" }
+  },
+  {
+    id: 6,
+    icon: Zap,
+    title: "Hormone balance",
+    position: { top: "50%", left: "5%" }
+  },
+  {
+    id: 7,
+    icon: Activity,
+    title: "Inflammation",
+    position: { top: "20%", left: "12%" }
   }
 ];
 
@@ -32,65 +50,65 @@ export default function HowItWorksSection() {
   return (
     <section 
       id="how-it-works" 
-      className="full-width-bg section-spacing" 
-      style={{ background: '#f5f4f2' }}
+      className="full-width-bg section-spacing py-20" 
+      style={{ background: '#e8f4f8' }}
     >
       <div className="container">
-        <motion.div 
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
-          className="text-center mb-16"
-        >
-          <h2 className="text-3xl md:text-4xl font-light mb-4 md:mb-6" style={{ color: '#000000' }}>
-            How It Works
-          </h2>
-        </motion.div>
-
-        <div className="max-w-6xl mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {steps.map((step, index) => (
+        <div className="max-w-5xl mx-auto">
+          <div className="relative h-[600px] md:h-[700px]">
+            
+            {/* Central Content */}
+            <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-center max-w-md">
               <motion.div
-                key={step.id}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
+                initial={{ opacity: 0, scale: 0.8 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                transition={{ duration: 0.8 }}
+                viewport={{ once: true }}
+              >
+                <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: '#2c5530' }}>
+                  Test what matters
+                </h2>
+                <p className="text-lg mb-8 leading-relaxed" style={{ color: '#4a7c59' }}>
+                  Meet your Healthspan Categories. With an Ultimate blood test, you'll get analysis for each one. Then you can follow up with targeted testing where you need it most.
+                </p>
+                <motion.button
+                  whileHover={{ scale: 1.05 }}
+                  whileTap={{ scale: 0.95 }}
+                  className="bg-green-600 hover:bg-green-700 text-white px-8 py-3 rounded-lg font-semibold transition-colors"
+                >
+                  Shop Category Tests
+                </motion.button>
+              </motion.div>
+            </div>
+
+            {/* Health Category Items Positioned in Circle */}
+            {healthCategories.map((category, index) => (
+              <motion.div
+                key={category.id}
+                initial={{ opacity: 0, scale: 0 }}
+                whileInView={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
                 viewport={{ once: true }}
-                className="relative"
+                className="absolute"
+                style={category.position}
               >
-                <div className="bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-all border-0 h-full">
-                  {/* Step Number */}
-                  <div className="flex items-center justify-center w-12 h-12 bg-primary/10 rounded-full mb-4 mx-auto">
-                    <span className="text-primary font-semibold text-lg">{step.id}</span>
-                  </div>
-                  
-                  {/* Icon */}
-                  <div className="flex items-center justify-center mb-4">
-                    <step.icon className="h-8 w-8 text-primary" />
-                  </div>
-                  
-                  {/* Content */}
-                  <h3 className="text-lg font-light text-center mb-3 text-black">
-                    {step.title}
-                  </h3>
-                  <p className="text-sm font-light text-black text-center leading-relaxed">
-                    {step.description}
-                  </p>
-                </div>
+                <div className="flex flex-col items-center text-center">
+                  {/* Icon Circle */}
+                  <div className="w-16 h-16 md:w-20 md:h-20 bg-white rounded-full shadow-lg flex items-center justify-center mb-3 relative">
+                    <div className="w-12 h-12 md:w-14 md:h-14 bg-green-100 rounded-full flex items-center justify-center">
+                      <category.icon className="w-6 h-6 md:w-8 md:h-8 text-green-600" />
+                    </div>
 
-                {/* Arrow for flow (except last item) */}
-                {index < steps.length - 1 && (
-                  <div className="hidden lg:block absolute top-1/2 -right-4 transform -translate-y-1/2 z-10">
-                    <div className="w-8 h-0.5 bg-primary/30"></div>
-                    <div className="absolute -right-1 -top-1 w-0 h-0 border-l-4 border-l-primary/30 border-t-2 border-t-transparent border-b-2 border-b-transparent"></div>
                   </div>
-                )}
+                  {/* Title */}
+                  <span className="text-sm md:text-base font-semibold max-w-20 leading-tight" style={{ color: '#2c5530' }}>
+                    {category.title}
+                  </span>
+                </div>
               </motion.div>
             ))}
+
           </div>
-
-
         </div>
       </div>
     </section>
