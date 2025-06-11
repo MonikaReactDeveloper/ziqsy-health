@@ -48,49 +48,108 @@ export default function HowItWorksSection() {
           </h2>
         </motion.div>
 
-        <div className="max-w-6xl mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {steps.map((step, index) => (
-              <motion.div
-                key={step.id}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: index * 0.1 }}
-                viewport={{ once: true }}
-                className="relative"
-              >
-                <div className="bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-all border-0 h-full">
-                  {/* Step Number */}
-                  <div className="flex items-center justify-center w-12 h-12 bg-primary/10 rounded-full mb-4 mx-auto">
-                    <span className="text-primary font-semibold text-lg">{step.id}</span>
-                  </div>
-                  
-                  {/* Icon */}
-                  <div className="flex items-center justify-center mb-4">
-                    <step.icon className="h-8 w-8 text-primary" />
-                  </div>
-                  
-                  {/* Content */}
-                  <h3 className="text-lg font-light text-center mb-3 text-black">
-                    {step.title}
-                  </h3>
-                  <p className="text-sm font-light text-black text-center leading-relaxed">
-                    {step.description}
-                  </p>
+        <div className="max-w-5xl mx-auto">
+          <div className="relative h-[700px] lg:h-[800px]">
+            
+
+
+            {/* Step positioned in circle - Step 1 (Top) */}
+            <motion.div
+              initial={{ opacity: 0, scale: 0 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.6, delay: 0 * 0.1 }}
+              viewport={{ once: true }}
+              className="absolute top-[5%] left-1/2 transform -translate-x-1/2"
+            >
+              <div className="bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-all border-0 w-64">
+                <div className="flex items-center justify-center w-12 h-12 bg-primary/10 rounded-full mb-4 mx-auto">
+                  <span className="text-primary font-semibold text-lg">1</span>
                 </div>
+                <div className="flex items-center justify-center mb-4">
+                  <Upload className="h-8 w-8 text-primary" />
+                </div>
+                <h3 className="text-lg font-light text-center mb-3 text-black">
+                  Upload Your Complete Health Profile
+                </h3>
+                <p className="text-sm font-light text-black text-center leading-relaxed">
+                  Blood work, DNA, wearables, appearance photos, lifestyle data — Ziqsy creates your comprehensive health intelligence baseline.
+                </p>
+              </div>
+            </motion.div>
 
-                {/* Arrow for flow (except last item) */}
-                {index < steps.length - 1 && (
-                  <div className="hidden lg:block absolute top-1/2 -right-4 transform -translate-y-1/2 z-10">
-                    <div className="w-8 h-0.5 bg-primary/30"></div>
-                    <div className="absolute -right-1 -top-1 w-0 h-0 border-l-4 border-l-primary/30 border-t-2 border-t-transparent border-b-2 border-b-transparent"></div>
-                  </div>
-                )}
-              </motion.div>
-            ))}
+            {/* Step 2 (Right) */}
+            <motion.div
+              initial={{ opacity: 0, scale: 0 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.6, delay: 1 * 0.1 }}
+              viewport={{ once: true }}
+              className="absolute top-1/2 right-[5%] transform -translate-y-1/2"
+            >
+              <div className="bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-all border-0 w-64">
+                <div className="flex items-center justify-center w-12 h-12 bg-primary/10 rounded-full mb-4 mx-auto">
+                  <span className="text-primary font-semibold text-lg">2</span>
+                </div>
+                <div className="flex items-center justify-center mb-4">
+                  <Brain className="h-8 w-8 text-primary" />
+                </div>
+                <h3 className="text-lg font-light text-center mb-3 text-black">
+                  Get Your Adaptive Intelligence Plan
+                </h3>
+                <p className="text-sm font-light text-black text-center leading-relaxed">
+                  AI combines modern science with 5,000 years of traditional wisdom — creating personalized protocols across fitness, nutrition, beauty, longevity.
+                </p>
+              </div>
+            </motion.div>
+
+            {/* Step 3 (Bottom) */}
+            <motion.div
+              initial={{ opacity: 0, scale: 0 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.6, delay: 2 * 0.1 }}
+              viewport={{ once: true }}
+              className="absolute bottom-[5%] left-1/2 transform -translate-x-1/2"
+            >
+              <div className="bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-all border-0 w-64">
+                <div className="flex items-center justify-center w-12 h-12 bg-primary/10 rounded-full mb-4 mx-auto">
+                  <span className="text-primary font-semibold text-lg">3</span>
+                </div>
+                <div className="flex items-center justify-center mb-4">
+                  <TrendingUp className="h-8 w-8 text-primary" />
+                </div>
+                <h3 className="text-lg font-light text-center mb-3 text-black">
+                  Continuously Evolve & Optimize
+                </h3>
+                <p className="text-sm font-light text-black text-center leading-relaxed">
+                  Your plan adapts in real-time based on progress, new data, and changing goals. Measurable improvements with predictive insights.
+                </p>
+              </div>
+            </motion.div>
+
+            {/* Step 4 (Left) */}
+            <motion.div
+              initial={{ opacity: 0, scale: 0 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.6, delay: 3 * 0.1 }}
+              viewport={{ once: true }}
+              className="absolute top-1/2 left-[5%] transform -translate-y-1/2"
+            >
+              <div className="bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-all border-0 w-64">
+                <div className="flex items-center justify-center w-12 h-12 bg-primary/10 rounded-full mb-4 mx-auto">
+                  <span className="text-primary font-semibold text-lg">4</span>
+                </div>
+                <div className="flex items-center justify-center mb-4">
+                  <Target className="h-8 w-8 text-primary" />
+                </div>
+                <h3 className="text-lg font-light text-center mb-3 text-black">
+                  AI Recommends Your Next Optimization
+                </h3>
+                <p className="text-sm font-light text-black text-center leading-relaxed">
+                  No more guessing. AI predicts optimal next tests, interventions & timing — maximizing results and continuous improvement.
+                </p>
+              </div>
+            </motion.div>
+
           </div>
-
-
         </div>
       </div>
     </section>
