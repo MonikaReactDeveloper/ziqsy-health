@@ -49,34 +49,34 @@ export default function SegmentSelectorSection() {
       style={{ background: 'linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%)' }}
     >
       <div className="container">
-        {/* Header Section with Left Heading and Right Quote */}
-        <div className="max-w-6xl mx-auto mb-16">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
-            {/* Left Side - Heading */}
+        {/* Header Section - Two Equal Halves */}
+        <div className="max-w-7xl mx-auto mb-16">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-0 min-h-[300px]">
+            {/* Left Half - Heading Only */}
             <motion.div 
               initial={{ opacity: 0, x: -20 }}
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8 }}
               viewport={{ once: true }}
-              className="text-left"
+              className="flex items-center justify-center bg-white p-12"
             >
-              <h2 className="text-3xl md:text-4xl font-light mb-4" style={{ color: '#000000' }}>
+              <h2 className="text-4xl md:text-5xl font-light text-center" style={{ color: '#000000' }}>
                 Why Ziqsy?
               </h2>
             </motion.div>
 
-            {/* Right Side - Quote and Description */}
+            {/* Right Half - Quote and Description */}
             <motion.div 
               initial={{ opacity: 0, x: 20 }}
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8, delay: 0.2 }}
               viewport={{ once: true }}
-              className="text-left"
+              className="flex flex-col justify-center bg-gray-50 p-12"
             >
-              <blockquote className="text-lg md:text-xl font-light italic mb-6" style={{ color: '#000000' }}>
+              <blockquote className="text-xl md:text-2xl font-light italic mb-8" style={{ color: '#000000' }}>
                 "Stop settling for "okay" health when you could be unstoppable. Because your health journey should be as extraordinary as you are."
               </blockquote>
-              <p className="text-base font-light leading-relaxed" style={{ color: '#000000' }}>
+              <p className="text-lg font-light leading-relaxed" style={{ color: '#000000' }}>
                 While others focus on symptoms, Ziqsy optimizes everything—your energy, skin, mind, and longevity. We unite modern science with ancient wisdom, factor in your DNA and heritage, and automate the complexity so you can focus on living your best life.
               </p>
             </motion.div>
