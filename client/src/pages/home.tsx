@@ -1,6 +1,7 @@
 import Navigation from "@/components/navigation";
 import HeroSection from "@/components/hero-section";
 import HowItWorksSection from "@/components/how-it-works-section";
+import WhyZiqsySection from "@/components/why-ziqsy-section";
 import SegmentSelectorSection from "@/components/segment-selector-section";
 import FeaturesSection from "@/components/features-section";
 import MethodologySection from "@/components/methodology-section";
@@ -14,6 +15,7 @@ export default function Home() {
       <Navigation />
       <HeroSection />
       <HowItWorksSection />
+      <WhyZiqsySection />
       <SegmentSelectorSection />
       <FeaturesSection />
       <MethodologySection />

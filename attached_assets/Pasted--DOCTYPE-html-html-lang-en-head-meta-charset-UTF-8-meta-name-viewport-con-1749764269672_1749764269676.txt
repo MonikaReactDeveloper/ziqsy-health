@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why Ziqsy - Interactive</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', system-ui, sans-serif;
+            background: linear-gradient(135deg, #f5f2ef 0%, #ede6df 100%);
+            min-height: 100vh;
+            transition: all 0.3s ease;
+        }
+
+        .container {
+            display: flex;
+            min-height: 100vh;
+            width: 100%;
+            max-width: 100vw;
+            gap: 2.5vw;
+            padding: 3vw;
+            position: relative;
+            transition: all 0.4s ease;
+        }
+
+        .left-half {
+            width: 42%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 6vw 4vw;
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(10px);
+            border-radius: 25px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .left-half:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+            background: rgba(255, 255, 255, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+
+        .right-half {
+            width: 55.5%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 6vw 5vw;
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(10px);
+            border-radius: 25px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            text-align: left;
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .right-half:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+            background: rgba(255, 255, 255, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+
+        .main-title {
+            font-size: clamp(3rem, 5vw, 4.5rem);
+            font-weight: 400;
+            color: #000000;
+            line-height: 0.9;
+            letter-spacing: -2px;
+            text-align: center;
+            text-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+            transition: all 0.3s ease;
+            opacity: 0;
+            transform: translateX(-100px);
+        }
+
+        .main-title.animate-in {
+            opacity: 1;
+            transform: translateX(0);
+            animation: slideInLeft 1s ease-out forwards;
+        }
+
+        .left-half:hover .main-title {
+            color: #000000;
+            text-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+            transform: scale(1.05);
+        }
+
+        .top-quote {
+            font-size: clamp(1.1rem, 1.5vw, 1.25rem);
+            font-weight: 400;
+            font-style: italic;
+            color: #000000;
+            line-height: 1.4;
+            letter-spacing: 0.5px;
+            margin-bottom: clamp(4rem, 6vw, 5rem);
+            max-width: 100%;
+            transition: all 0.3s ease;
+            opacity: 0;
+            transform: translateX(100px);
+        }
+
+        .top-quote.animate-in {
+            opacity: 1;
+            transform: translateX(0);
+            animation: slideInRight 1s ease-out 0.3s forwards;
+        }
+
+        .right-half:hover .top-quote {
+            color: #000000;
+            transform: translateX(10px);
+        }
+
+        .bottom-quote {
+            font-size: clamp(1.1rem, 1.5vw, 1.25rem);
+            font-weight: 400;
+            font-style: italic;
+            color: #000000;
+            line-height: 1.3;
+            margin-bottom: clamp(2rem, 3vw, 3.125rem);
+            max-width: min(90%, 450px);
+            transition: all 0.3s ease;
+        }
+
+        .description {
+            font-size: clamp(1rem, 1.3vw, 1.125rem);
+            font-weight: 400;
+            color: #4a5568;
+            line-height: 1.7;
+            max-width: 100%;
+            transition: all 0.3s ease;
+            opacity: 0;
+            transform: translateX(100px);
+        }
+
+        .description.animate-in {
+            opacity: 1;
+            transform: translateX(0);
+            animation: slideInRight 1s ease-out 0.6s forwards;
+        }
+
+        .right-half:hover .description {
+            color: #2d3748;
+            transform: translateX(10px);
+        }
+
+        .container::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 42%;
+            transform: translateY(-50%);
+            width: 2px;
+            height: 60%;
+            background: linear-gradient(to bottom, transparent, rgba(255, 255, 255, 0.3), transparent);
+            z-index: 1;
+            transition: all 0.3s ease;
+        }
+
+        .container:hover::before {
+            background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.2), transparent);
+            width: 3px;
+        }
+
+        .container::after {
+            content: '';
+            position: absolute;
+            top: 20%;
+            right: 15%;
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.15) 0%, transparent 70%);
+            z-index: 0;
+            transition: all 0.4s ease;
+        }
+
+        .container:hover::after {
+            transform: scale(1.2);
+            background: radial-gradient(circle, rgba(0, 0, 0, 0.05) 0%, transparent 70%);
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-100px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(100px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .left-half::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            animation: float 6s ease-in-out infinite;
+            transition: all 0.3s ease;
+        }
+
+        .left-half:hover::before {
+            background: radial-gradient(circle, rgba(0, 0, 0, 0.05) 0%, transparent 70%);
+        }
+
+        .right-half::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            animation: float 6s ease-in-out infinite reverse;
+            transition: all 0.3s ease;
+        }
+
+        .right-half:hover::before {
+            background: radial-gradient(circle, rgba(0, 0, 0, 0.05) 0%, transparent 70%);
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(180deg); }
+        }
+
+        /* Add subtle pulsing effect on hover */
+        .left-half:hover, .right-half:hover {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15); }
+            50% { box-shadow: 0 25px 60px rgba(0, 0, 0, 0.2); }
+            100% { box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15); }
+        }
+
+        /* Interactive text selection effects */
+        ::selection {
+            background: rgba(0, 0, 0, 0.1);
+            color: #000;
+        }
+
+        ::-moz-selection {
+            background: rgba(0, 0, 0, 0.1);
+            color: #000;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                min-height: auto;
+                gap: 3vw;
+                padding: 4vw;
+            }
+            
+            .left-half, .right-half {
+                width: 100%;
+                min-height: 50vh;
+                padding: 10vw 8vw;
+                text-align: center;
+                align-items: center;
+            }
+
+            .left-half:hover, .right-half:hover {
+                transform: translateY(-3px) scale(1.01);
+            }
+            
+            .right-half {
+                text-align: center;
+            }
+            
+            .right-half:hover .top-quote,
+            .right-half:hover .description {
+                transform: translateY(-5px);
+            }
+            
+            .main-title {
+                font-size: clamp(2.5rem, 8vw, 3.5rem);
+            }
+            
+            .top-quote {
+                font-size: clamp(1.2rem, 4vw, 1.4rem);
+                max-width: 100%;
+            }
+            
+            .description {
+                font-size: clamp(1rem, 3.5vw, 1.1rem);
+                max-width: 100%;
+            }
+
+            .container::before {
+                display: none;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .left-half, .right-half {
+                padding: 12vw 8vw;
+            }
+            
+            .main-title {
+                font-size: clamp(2rem, 10vw, 3rem);
+            }
+        }
+
+        /* Add focus states for accessibility */
+        .left-half:focus, .right-half:focus {
+            outline: 2px solid #000;
+            outline-offset: 4px;
+        }
+    </style>
+    <script>
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.2,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const element = entry.target;
+                    element.classList.add('animate-in');
+                }
+            });
+        }, observerOptions);
+
+        // Initialize observer when DOM is loaded
+        document.addEventListener('DOMContentLoaded', () => {
+            // Observe all elements that should animate
+            const elementsToObserve = document.querySelectorAll('.main-title, .top-quote, .description');
+            elementsToObserve.forEach(element => {
+                observer.observe(element);
+            });
+        });
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="left-half" tabindex="0" role="button" aria-label="Why Ziqsy section">
+            <h1 class="main-title">Why Ziqsy?</h1>
+        </div>
+        
+        <div class="right-half" tabindex="0" role="button" aria-label="Ziqsy description section">
+            <p class="top-quote">
+                "Stop settling for "okay" health when you could be unstoppable.<br>
+                Because your health journey should be as extraordinary as you are."
+            </p>
+            
+            <p class="description">
+                While others focus on symptoms, Ziqsy optimizes everything - your energy, skin, mind, and longevity. We unite modern science with ancient wisdom, factor in your DNA and heritage, and automate the complexity so you can focus on living your best life.
+            </p>
+        </div>
+    </div>
+</body>
+</html>
