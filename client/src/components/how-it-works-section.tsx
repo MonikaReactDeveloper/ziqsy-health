@@ -107,13 +107,14 @@ export default function HowItWorksSection() {
               })}
             </svg>
 
-            {/* Icons positioned in perfect circle */}
+            {/* Icons positioned exactly at circle intersections */}
             {steps.map((step, index) => {
               const angle = index * 90 - 90; // Start from top (0°), then 90°, 180°, 270°
-              const radius = 180;
+              const radius = 180; // Same radius as the dotted circle
               const centerX = 250;
               const centerY = 250;
               
+              // Calculate exact position on the dotted circle
               const x = centerX + radius * Math.cos((angle * Math.PI) / 180);
               const y = centerY + radius * Math.sin((angle * Math.PI) / 180);
               
