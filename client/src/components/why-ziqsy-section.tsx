@@ -55,15 +55,7 @@ export default function WhyZiqsySection() {
             }}
           />
           
-          <h1 
-            className="text-3xl md:text-4xl font-light text-center transition-all duration-300 group-hover:scale-105 z-10 relative"
-            style={{
-              color: '#000000',
-              textShadow: '0 4px 8px rgba(0, 0, 0, 0.15)'
-            }}
-          >
-            Why Ziqsy?
-          </h1>
+
         </motion.div>
 
         {/* Right Half - Quote and Description */}
@@ -88,31 +80,7 @@ export default function WhyZiqsySection() {
             }}
           />
 
-          <motion.blockquote
-            initial={{ opacity: 0, x: 100 }}
-            animate={isVisible ? { opacity: 1, x: 0 } : {}}
-            transition={{ duration: 1, ease: "easeOut", delay: 0.6 }}
-            className="text-base md:text-lg font-light italic mb-8 max-w-full transition-all duration-300 group-hover:translate-x-[10px] z-10 relative"
-            style={{
-              color: '#000000',
-              lineHeight: 1.6
-            }}
-          >
-            "Stop settling for "okay" health when you could be unstoppable.<br />
-            Because your health journey should be as extraordinary as you are."
-          </motion.blockquote>
 
-          <motion.p
-            initial={{ opacity: 0, x: 100 }}
-            animate={isVisible ? { opacity: 1, x: 0 } : {}}
-            transition={{ duration: 1, ease: "easeOut", delay: 0.9 }}
-            className="text-sm leading-relaxed max-w-full transition-all duration-300 group-hover:translate-x-[10px] group-hover:text-[#2d3748] z-10 relative"
-            style={{
-              color: '#4a5568'
-            }}
-          >
-            While others focus on symptoms, Ziqsy optimizes everything—your energy, skin, mind, and longevity. We unite modern science with ancient wisdom, factor in your DNA and heritage, and automate the complexity so you can focus on living your best life.
-          </motion.p>
         </motion.div>
 
         {/* Divider line */}
