@@ -118,11 +118,11 @@ export default function SegmentSelectorSection() {
             {goals.map((goal, index) => {
               // Exact coordinates for pentagon edge midpoints
               const positions = [
-                { x: 407.1, y: 133.55 }, // Top-right edge midpoint
-                { x: 479.55, y: 309.45 }, // Bottom-right edge midpoint  
-                { x: 372.95, y: 431.8 },  // Bottom edge midpoint
-                { x: 227.05, y: 431.8 },  // Bottom-left edge midpoint
-                { x: 120.45, y: 309.45 }  // Top-left edge midpoint
+                { x: 407.1, y: 133.55 }, // Beauty & Skin Intelligence - Top-right edge
+                { x: 479.55, y: 309.45 }, // Performance & Energy - Bottom-right edge  
+                { x: 300, y: 431.8 },     // Sleep & Recovery - Bottom edge
+                { x: 120.45, y: 309.45 }, // Longevity & Aging - Bottom-left edge
+                { x: 192.9, y: 133.55 }   // Body Composition - Top-left edge
               ];
               
               const position = positions[index];
