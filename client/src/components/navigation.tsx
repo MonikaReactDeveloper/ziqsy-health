@@ -29,21 +29,21 @@ export default function Navigation() {
     <div className="hidden md:flex items-center space-x-8">
       <button
         onClick={() => scrollToSection("features")}
-        className={`${scrolled ? 'text-white' : 'text-black'} hover:text-white px-3 py-2 rounded-md transition-colors`}
+        className="text-white hover:text-white/80 px-3 py-2 rounded-md transition-colors"
         style={{ fontSize: '0.901rem' }}
       >
         Features
       </button>
       <button
         onClick={() => scrollToSection("methodology")}
-        className={`${scrolled ? 'text-white' : 'text-black'} hover:text-white px-3 py-2 rounded-md transition-colors`}
+        className="text-white hover:text-white/80 px-3 py-2 rounded-md transition-colors"
         style={{ fontSize: '0.901rem' }}
       >
         Why Ziqsy?
       </button>
       <button
         onClick={() => scrollToSection("blog")}
-        className={`${scrolled ? 'text-white' : 'text-black'} hover:text-white px-3 py-2 rounded-md transition-colors`}
+        className="text-white hover:text-white/80 px-3 py-2 rounded-md transition-colors"
         style={{ fontSize: '0.901rem' }}
       >
         Health Insights
@@ -110,35 +110,35 @@ export default function Navigation() {
           <div className="flex items-center">
             <button 
               onClick={() => scrollToSection("hero")}
-              className={`text-2xl font-bold ${scrolled ? 'text-white' : 'text-black'} font-serif-modern flex items-center transition-colors hover:opacity-80`}
+              className="text-2xl font-bold text-white font-serif-modern flex items-center transition-colors hover:opacity-80"
             >
               <span>Z</span><span className="relative inline-block w-2.5 h-5">
                 <svg className="absolute inset-0 w-full h-full" viewBox="0 0 12 24" fill="none">
                   {/* DNA double helix with more pronounced twisting */}
                   <path d="M2 0 Q6 3 10 6 Q6 9 2 12 Q6 15 10 18 Q6 21 2 24" 
-                        stroke={scrolled ? "#ffffff" : "#000000"} strokeWidth="1.2" fill="none" strokeLinecap="round"/>
+                        stroke="#ffffff" strokeWidth="1.2" fill="none" strokeLinecap="round"/>
                   <path d="M10 0 Q6 3 2 6 Q6 9 10 12 Q6 15 2 18 Q6 21 10 24" 
-                        stroke={scrolled ? "#ffffff" : "#000000"} strokeWidth="1.2" fill="none" strokeLinecap="round"/>
+                        stroke="#ffffff" strokeWidth="1.2" fill="none" strokeLinecap="round"/>
                   {/* Base pair rungs with slight curves */}
-                  <path d="M4 3 Q6 2.8 8 3" stroke={scrolled ? "#ffffff" : "#000000"} strokeWidth="0.8" opacity="0.8" fill="none"/>
-                  <path d="M6 6 Q6 5.8 6 6" stroke={scrolled ? "#ffffff" : "#000000"} strokeWidth="0.8" opacity="0.8" fill="none"/>
-                  <path d="M4 9 Q6 9.2 8 9" stroke={scrolled ? "#ffffff" : "#000000"} strokeWidth="0.8" opacity="0.8" fill="none"/>
-                  <path d="M6 12 Q6 11.8 6 12" stroke={scrolled ? "#ffffff" : "#000000"} strokeWidth="0.8" opacity="0.8" fill="none"/>
-                  <path d="M4 15 Q6 14.8 8 15" stroke={scrolled ? "#ffffff" : "#000000"} strokeWidth="0.8" opacity="0.8" fill="none"/>
-                  <path d="M6 18 Q6 18.2 6 18" stroke={scrolled ? "#ffffff" : "#000000"} strokeWidth="0.8" opacity="0.8" fill="none"/>
-                  <path d="M4 21 Q6 21.2 8 21" stroke={scrolled ? "#ffffff" : "#000000"} strokeWidth="0.8" opacity="0.8" fill="none"/>
+                  <path d="M4 3 Q6 2.8 8 3" stroke="#ffffff" strokeWidth="0.8" opacity="0.8" fill="none"/>
+                  <path d="M6 6 Q6 5.8 6 6" stroke="#ffffff" strokeWidth="0.8" opacity="0.8" fill="none"/>
+                  <path d="M4 9 Q6 9.2 8 9" stroke="#ffffff" strokeWidth="0.8" opacity="0.8" fill="none"/>
+                  <path d="M6 12 Q6 11.8 6 12" stroke="#ffffff" strokeWidth="0.8" opacity="0.8" fill="none"/>
+                  <path d="M4 15 Q6 14.8 8 15" stroke="#ffffff" strokeWidth="0.8" opacity="0.8" fill="none"/>
+                  <path d="M6 18 Q6 18.2 6 18" stroke="#ffffff" strokeWidth="0.8" opacity="0.8" fill="none"/>
+                  <path d="M4 21 Q6 21.2 8 21" stroke="#ffffff" strokeWidth="0.8" opacity="0.8" fill="none"/>
                   {/* Junction points */}
-                  <circle cx="4" cy="3" r="0.4" fill={scrolled ? "#ffffff" : "#000000"}/>
-                  <circle cx="8" cy="3" r="0.4" fill={scrolled ? "#ffffff" : "#000000"}/>
-                  <circle cx="6" cy="6" r="0.4" fill={scrolled ? "#ffffff" : "#000000"}/>
-                  <circle cx="4" cy="9" r="0.4" fill={scrolled ? "#ffffff" : "#000000"}/>
-                  <circle cx="8" cy="9" r="0.4" fill={scrolled ? "#ffffff" : "#000000"}/>
-                  <circle cx="6" cy="12" r="0.4" fill={scrolled ? "#ffffff" : "#000000"}/>
-                  <circle cx="4" cy="15" r="0.4" fill={scrolled ? "#ffffff" : "#000000"}/>
-                  <circle cx="8" cy="15" r="0.4" fill={scrolled ? "#ffffff" : "#000000"}/>
-                  <circle cx="6" cy="18" r="0.4" fill={scrolled ? "#ffffff" : "#000000"}/>
-                  <circle cx="4" cy="21" r="0.4" fill={scrolled ? "#ffffff" : "#000000"}/>
-                  <circle cx="8" cy="21" r="0.4" fill={scrolled ? "#ffffff" : "#000000"}/>
+                  <circle cx="4" cy="3" r="0.4" fill="#ffffff"/>
+                  <circle cx="8" cy="3" r="0.4" fill="#ffffff"/>
+                  <circle cx="6" cy="6" r="0.4" fill="#ffffff"/>
+                  <circle cx="4" cy="9" r="0.4" fill="#ffffff"/>
+                  <circle cx="8" cy="9" r="0.4" fill="#ffffff"/>
+                  <circle cx="6" cy="12" r="0.4" fill="#ffffff"/>
+                  <circle cx="4" cy="15" r="0.4" fill="#ffffff"/>
+                  <circle cx="8" cy="15" r="0.4" fill="#ffffff"/>
+                  <circle cx="6" cy="18" r="0.4" fill="#ffffff"/>
+                  <circle cx="4" cy="21" r="0.4" fill="#ffffff"/>
+                  <circle cx="8" cy="21" r="0.4" fill="#ffffff"/>
                 </svg>
               </span><span>QSY</span>
             </button>
@@ -173,7 +173,7 @@ export default function Navigation() {
             <Sheet open={isOpen} onOpenChange={setIsOpen}>
               <SheetTrigger asChild>
                 <Button variant="ghost" size="icon">
-                  <Menu className={`h-6 w-6 ${scrolled ? 'text-white' : 'text-black'} transition-colors`} />
+                  <Menu className="h-6 w-6 text-white transition-colors" />
                 </Button>
               </SheetTrigger>
               <SheetContent side="right" className="w-[300px] sm:w-[400px]">
