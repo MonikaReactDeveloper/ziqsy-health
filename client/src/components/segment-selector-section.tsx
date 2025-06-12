@@ -76,54 +76,22 @@ export default function SegmentSelectorSection() {
               </div>
             </div>
 
-            {/* Pentagon Connection Lines */}
+            {/* Pentagon with circles on edges */}
             <svg className="absolute inset-0 w-full h-full" viewBox="0 0 600 600">
-              {/* Outer circle guide */}
-              <circle
-                cx="300"
-                cy="300"
-                r="220"
+              {/* Pentagon path */}
+              <path
+                d="M 300,80 L 514.2,187.1 L 444.9,431.8 L 155.1,431.8 L 85.8,187.1 Z"
                 fill="none"
                 stroke="hsl(var(--primary))"
-                strokeWidth="1"
-                strokeDasharray="12,8"
-                className="opacity-20"
+                strokeWidth="2"
+                strokeDasharray="8,8"
+                className="opacity-30"
               />
               
-              {/* Pentagon edges connecting vertices */}
+              {/* Lines from center to midpoints of edges */}
               {goals.map((_, index) => {
-                const currentAngle = (index * 72) - 90; // Current vertex
-                const nextAngle = (((index + 1) % 5) * 72) - 90; // Next vertex
-                
-                const radius = 220;
-                const centerX = 300;
-                const centerY = 300;
-                
-                // Calculate exact pentagon vertex positions
-                const x1 = centerX + radius * Math.cos((currentAngle * Math.PI) / 180);
-                const y1 = centerY + radius * Math.sin((currentAngle * Math.PI) / 180);
-                const x2 = centerX + radius * Math.cos((nextAngle * Math.PI) / 180);
-                const y2 = centerY + radius * Math.sin((nextAngle * Math.PI) / 180);
-                
-                return (
-                  <line
-                    key={index}
-                    x1={x1}
-                    y1={y1}
-                    x2={x2}
-                    y2={y2}
-                    stroke="hsl(var(--primary))"
-                    strokeWidth="2"
-                    strokeDasharray="6,6"
-                    className="opacity-30"
-                  />
-                );
-              })}
-              
-              {/* Lines from center to each vertex */}
-              {goals.map((_, index) => {
-                const angle = (index * 72) - 90;
-                const radius = 220;
+                const angle = (index * 72) - 90 + 36; // Offset by 36° to point to edge midpoints
+                const radius = 180; // Distance to edge midpoint
                 const centerX = 300;
                 const centerY = 300;
                 
@@ -140,21 +108,21 @@ export default function SegmentSelectorSection() {
                     stroke="hsl(var(--primary))"
                     strokeWidth="1"
                     strokeDasharray="3,3"
-                    className="opacity-15"
+                    className="opacity-20"
                   />
                 );
               })}
             </svg>
 
-            {/* Health Goals positioned at pentagon vertices */}
+            {/* Health Goals positioned at pentagon edge midpoints */}
             {goals.map((goal, index) => {
-              // Pentagon vertices: start from top and go clockwise
-              const angle = (index * 72) - 90; // 72° apart for 5 items, -90° to start from top
-              const radius = 220; // Distance from center to vertex
+              // Position circles at the midpoint of each pentagon edge
+              const angle = (index * 72) - 90 + 36; // Add 36° offset to target edge midpoints
+              const radius = 180; // Distance from center to edge midpoint
               const centerX = 300;
               const centerY = 300;
               
-              // Calculate exact pentagon vertex positions
+              // Calculate midpoint positions on pentagon edges
               const x = (centerX + radius * Math.cos((angle * Math.PI) / 180)) / 600 * 100;
               const y = (centerY + radius * Math.sin((angle * Math.PI) / 180)) / 600 * 100;
               
