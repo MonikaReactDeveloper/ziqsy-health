@@ -114,17 +114,20 @@ export default function SegmentSelectorSection() {
               })}
             </svg>
 
-            {/* Health Goals positioned at pentagon edge midpoints */}
+            {/* Health Goals positioned at exact pentagon edge midpoints */}
             {goals.map((goal, index) => {
-              // Position circles at the midpoint of each pentagon edge
-              const angle = (index * 72) - 90 + 36; // Add 36° offset to target edge midpoints
-              const radius = 180; // Distance from center to edge midpoint
-              const centerX = 300;
-              const centerY = 300;
+              // Exact coordinates for pentagon edge midpoints
+              const positions = [
+                { x: 407.1, y: 133.55 }, // Top-right edge midpoint
+                { x: 479.55, y: 309.45 }, // Bottom-right edge midpoint  
+                { x: 372.95, y: 431.8 },  // Bottom edge midpoint
+                { x: 227.05, y: 431.8 },  // Bottom-left edge midpoint
+                { x: 120.45, y: 309.45 }  // Top-left edge midpoint
+              ];
               
-              // Calculate midpoint positions on pentagon edges
-              const x = (centerX + radius * Math.cos((angle * Math.PI) / 180)) / 600 * 100;
-              const y = (centerY + radius * Math.sin((angle * Math.PI) / 180)) / 600 * 100;
+              const position = positions[index];
+              const x = (position.x / 600) * 100;
+              const y = (position.y / 600) * 100;
               
               const IconComponent = goal.icon;
               
