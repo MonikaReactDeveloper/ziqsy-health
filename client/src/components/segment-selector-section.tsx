@@ -122,7 +122,7 @@ export default function SegmentSelectorSection() {
                 { x: 479.55, y: 309.45 }, // Performance & Energy - Bottom-right edge  
                 { x: 300, y: 431.8 },     // Sleep & Recovery - Bottom edge
                 { x: 120.45, y: 309.45 }, // Longevity & Aging - Bottom-left edge
-                { x: 192.9, y: 133.55 }   // Body Composition - Top-left edge
+                { x: 180, y: 133.55 }     // Body Composition - Top-left edge (shifted left)
               ];
               
               const position = positions[index];
