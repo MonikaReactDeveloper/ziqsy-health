@@ -109,14 +109,15 @@ export default function HowItWorksSection() {
 
             {/* Icons positioned exactly at circle intersections */}
             {steps.map((step, index) => {
-              const angle = index * 90 - 90; // Start from top (0°), then 90°, 180°, 270°
+              const angle = index * 90; // 0°, 90°, 180°, 270° (starting from right, going clockwise)
               const radius = 180; // Same radius as the dotted circle
               const centerX = 250;
               const centerY = 250;
               
               // Calculate exact position on the dotted circle
-              const x = centerX + radius * Math.cos((angle * Math.PI) / 180);
-              const y = centerY + radius * Math.sin((angle * Math.PI) / 180);
+              // Convert to percentage for responsive positioning
+              const x = (centerX + radius * Math.cos((angle * Math.PI) / 180)) / 500 * 100;
+              const y = (centerY + radius * Math.sin((angle * Math.PI) / 180)) / 500 * 100;
               
               const IconComponent = step.icon;
               
@@ -129,8 +130,8 @@ export default function HowItWorksSection() {
                   viewport={{ once: true }}
                   className="absolute transform -translate-x-1/2 -translate-y-1/2"
                   style={{
-                    left: `${x}px`,
-                    top: `${y}px`,
+                    left: `${x}%`,
+                    top: `${y}%`,
                   }}
                 >
                   <div className="w-20 h-20 bg-white rounded-full shadow-xl flex items-center justify-center relative hover:shadow-2xl transition-all duration-300 border-2 border-primary/10 hover:border-primary/30">
