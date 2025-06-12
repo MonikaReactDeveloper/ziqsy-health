@@ -27,7 +27,7 @@ export default function WhyZiqsySection() {
       ref={sectionRef}
       className="full-width-bg section-spacing relative min-h-screen"
       style={{ 
-        background: 'linear-gradient(135deg, #f5f2ef 0%, #ede6df 100%)',
+        background: '#f5f4f2',
         padding: '3vw'
       }}
     >
@@ -40,8 +40,7 @@ export default function WhyZiqsySection() {
           transition={{ duration: 1, ease: "easeOut" }}
           className="w-[42%] flex justify-center items-center p-[6vw_4vw] relative overflow-hidden cursor-pointer group why-ziqsy-card why-ziqsy-left"
           style={{
-            background: 'rgba(255, 255, 255, 0.4)',
-            backdropFilter: 'blur(10px)',
+            background: 'white',
             borderRadius: '25px',
             boxShadow: '0 8px 32px rgba(0, 0, 0, 0.1)',
             border: '1px solid rgba(255, 255, 255, 0.2)',
@@ -74,8 +73,7 @@ export default function WhyZiqsySection() {
           transition={{ duration: 1, ease: "easeOut", delay: 0.3 }}
           className="w-[55.5%] flex flex-col justify-center items-start p-[6vw_5vw] text-left relative overflow-hidden cursor-pointer group why-ziqsy-card why-ziqsy-right"
           style={{
-            background: 'rgba(255, 255, 255, 0.4)',
-            backdropFilter: 'blur(10px)',
+            background: 'white',
             borderRadius: '25px',
             boxShadow: '0 8px 32px rgba(0, 0, 0, 0.1)',
             border: '1px solid rgba(255, 255, 255, 0.2)',
