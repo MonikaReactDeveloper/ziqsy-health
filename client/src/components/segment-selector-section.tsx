@@ -76,28 +76,30 @@ export default function SegmentSelectorSection() {
               </div>
             </div>
 
-            {/* Circular Connection Lines */}
+            {/* Pentagon Connection Lines */}
             <svg className="absolute inset-0 w-full h-full" viewBox="0 0 600 600">
+              {/* Outer circle guide */}
               <circle
                 cx="300"
                 cy="300"
                 r="220"
                 fill="none"
                 stroke="hsl(var(--primary))"
-                strokeWidth="2"
-                strokeDasharray="8,8"
-                className="opacity-30"
+                strokeWidth="1"
+                strokeDasharray="12,8"
+                className="opacity-20"
               />
               
-              {/* Connecting lines between goals */}
+              {/* Pentagon edges connecting vertices */}
               {goals.map((_, index) => {
-                const currentAngle = (index * 72) - 90; // Start from top, 72° apart for 5 items
-                const nextAngle = (((index + 1) % 5) * 72) - 90;
+                const currentAngle = (index * 72) - 90; // Current vertex
+                const nextAngle = (((index + 1) % 5) * 72) - 90; // Next vertex
                 
                 const radius = 220;
                 const centerX = 300;
                 const centerY = 300;
                 
+                // Calculate exact pentagon vertex positions
                 const x1 = centerX + radius * Math.cos((currentAngle * Math.PI) / 180);
                 const y1 = centerY + radius * Math.sin((currentAngle * Math.PI) / 180);
                 const x2 = centerX + radius * Math.cos((nextAngle * Math.PI) / 180);
@@ -112,20 +114,47 @@ export default function SegmentSelectorSection() {
                     y2={y2}
                     stroke="hsl(var(--primary))"
                     strokeWidth="2"
-                    strokeDasharray="4,4"
-                    className="opacity-20"
+                    strokeDasharray="6,6"
+                    className="opacity-30"
+                  />
+                );
+              })}
+              
+              {/* Lines from center to each vertex */}
+              {goals.map((_, index) => {
+                const angle = (index * 72) - 90;
+                const radius = 220;
+                const centerX = 300;
+                const centerY = 300;
+                
+                const x = centerX + radius * Math.cos((angle * Math.PI) / 180);
+                const y = centerY + radius * Math.sin((angle * Math.PI) / 180);
+                
+                return (
+                  <line
+                    key={`center-${index}`}
+                    x1={centerX}
+                    y1={centerY}
+                    x2={x}
+                    y2={y}
+                    stroke="hsl(var(--primary))"
+                    strokeWidth="1"
+                    strokeDasharray="3,3"
+                    className="opacity-15"
                   />
                 );
               })}
             </svg>
 
-            {/* Health Goals positioned in circle */}
+            {/* Health Goals positioned at pentagon vertices */}
             {goals.map((goal, index) => {
-              const angle = (index * 72) - 90; // 72° apart for 5 items, starting from top
-              const radius = 220;
+              // Pentagon vertices: start from top and go clockwise
+              const angle = (index * 72) - 90; // 72° apart for 5 items, -90° to start from top
+              const radius = 220; // Distance from center to vertex
               const centerX = 300;
               const centerY = 300;
               
+              // Calculate exact pentagon vertex positions
               const x = (centerX + radius * Math.cos((angle * Math.PI) / 180)) / 600 * 100;
               const y = (centerY + radius * Math.sin((angle * Math.PI) / 180)) / 600 * 100;
               
