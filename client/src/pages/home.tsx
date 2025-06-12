@@ -15,9 +15,9 @@ export default function Home() {
       <Navigation />
       <HeroSection />
       <HowItWorksSection />
-      <WhyZiqsySection />
       <SegmentSelectorSection />
       <FeaturesSection />
+      <WhyZiqsySection />
       <MethodologySection />
       <BlogSection />
       <EarlyAccessSection />
