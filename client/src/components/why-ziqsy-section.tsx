@@ -57,13 +57,9 @@ export default function WhyZiqsySection() {
           />
           
           <h1 
-            className="text-center transition-all duration-300 group-hover:scale-105 z-10 relative"
+            className="text-3xl md:text-4xl font-light text-center transition-all duration-300 group-hover:scale-105 z-10 relative"
             style={{
-              fontSize: 'clamp(3rem, 5vw, 4.5rem)',
-              fontWeight: 400,
               color: '#000000',
-              lineHeight: 0.9,
-              letterSpacing: '-2px',
               textShadow: '0 4px 8px rgba(0, 0, 0, 0.15)'
             }}
           >
@@ -98,14 +94,10 @@ export default function WhyZiqsySection() {
             initial={{ opacity: 0, x: 100 }}
             animate={isVisible ? { opacity: 1, x: 0 } : {}}
             transition={{ duration: 1, ease: "easeOut", delay: 0.6 }}
-            className="mb-[clamp(4rem,6vw,5rem)] max-w-full transition-all duration-300 group-hover:translate-x-[10px] z-10 relative"
+            className="text-lg md:text-xl font-light italic mb-8 max-w-full transition-all duration-300 group-hover:translate-x-[10px] z-10 relative"
             style={{
-              fontSize: 'clamp(1.1rem, 1.5vw, 1.25rem)',
-              fontWeight: 400,
-              fontStyle: 'italic',
               color: '#000000',
-              lineHeight: 1.4,
-              letterSpacing: '0.5px'
+              lineHeight: 1.6
             }}
           >
             "Stop settling for "okay" health when you could be unstoppable.<br />
@@ -116,12 +108,9 @@ export default function WhyZiqsySection() {
             initial={{ opacity: 0, x: 100 }}
             animate={isVisible ? { opacity: 1, x: 0 } : {}}
             transition={{ duration: 1, ease: "easeOut", delay: 0.9 }}
-            className="max-w-full transition-all duration-300 group-hover:translate-x-[10px] group-hover:text-[#2d3748] z-10 relative"
+            className="text-base md:text-lg font-light leading-relaxed max-w-full transition-all duration-300 group-hover:translate-x-[10px] group-hover:text-[#2d3748] z-10 relative"
             style={{
-              fontSize: 'clamp(1rem, 1.3vw, 1.125rem)',
-              fontWeight: 400,
-              color: '#4a5568',
-              lineHeight: 1.7
+              color: '#4a5568'
             }}
           >
             While others focus on symptoms, Ziqsy optimizes everything—your energy, skin, mind, and longevity. We unite modern science with ancient wisdom, factor in your DNA and heritage, and automate the complexity so you can focus on living your best life.
