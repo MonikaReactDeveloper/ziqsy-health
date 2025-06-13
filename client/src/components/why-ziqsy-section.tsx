@@ -73,13 +73,7 @@ export default function WhyZiqsySection() {
           transition={{ duration: 1, ease: "easeOut", delay: 0.3 }}
           className="w-[55.5%] flex flex-col justify-center items-start p-[6vw_5vw] text-left relative overflow-hidden cursor-pointer group why-ziqsy-card why-ziqsy-right"
         >
-          {/* Floating background effect */}
-          <div 
-            className="absolute -top-1/2 -right-1/2 w-[200%] h-[200%] pointer-events-none group-hover:opacity-80 transition-opacity duration-300 why-ziqsy-float-reverse"
-            style={{
-              background: 'radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%)'
-            }}
-          />
+
 
           <motion.blockquote
             initial={{ opacity: 0, x: 100 }}
