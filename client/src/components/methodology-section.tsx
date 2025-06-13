@@ -175,12 +175,12 @@ export default function MethodologySection() {
   }, [visibleCards]);
 
   return (
-    <section id="methodology" className="full-width-bg section-spacing relative" style={{ background: '#f8f9fa' }}>
+    <section id="methodology" className="full-width-bg section-spacing relative" style={{ background: '#f5f4f2' }}>
       <div className="container mx-auto px-8 py-16" style={{ maxWidth: '1400px', minHeight: 'calc(100vh - 4rem)' }}>
         
         {/* Header */}
         <div className="text-center mb-12">
-          <h1 className="text-3xl md:text-4xl font-light text-[#2c3e50] mb-6">
+          <h1 className="text-2xl md:text-3xl font-light text-[#2c3e50] mb-6">
             Our Multi-Modal Approach
           </h1>
         </div>
@@ -211,15 +211,15 @@ export default function MethodologySection() {
                 
                 <div className="p-8 pt-0">
                   <div className="flex justify-between items-center mb-4">
-                    <h3 className="text-xl font-semibold text-[#2c3e50]">
+                    <h3 className="text-sm font-semibold text-[#2c3e50]">
                       {method.title}
                     </h3>
-                    <span className="text-sm text-[#6c757d] font-normal">
+                    <span className="text-xs text-[#6c757d] font-normal">
                       {method.badge}
                     </span>
                   </div>
                   
-                  <p className="text-[#6c757d] leading-relaxed text-[0.95rem]">
+                  <p className="text-[#6c757d] leading-relaxed text-sm">
                     {method.description}
                   </p>
                 </div>
@@ -250,15 +250,15 @@ export default function MethodologySection() {
                 
                 <div className="p-8 pt-0">
                   <div className="flex justify-between items-center mb-4">
-                    <h3 className="text-xl font-semibold text-[#2c3e50]">
+                    <h3 className="text-sm font-semibold text-[#2c3e50]">
                       {method.title}
                     </h3>
-                    <span className="text-sm text-[#6c757d] font-normal">
+                    <span className="text-xs text-[#6c757d] font-normal">
                       {method.badge}
                     </span>
                   </div>
                   
-                  <p className="text-[#6c757d] leading-relaxed text-[0.95rem]">
+                  <p className="text-[#6c757d] leading-relaxed text-sm">
                     {method.description}
                   </p>
                 </div>
