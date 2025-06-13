@@ -68,7 +68,7 @@ export default function HowItWorksSection() {
                   </div>
                   
                   {/* Step Number */}
-                  <div className="flex items-center justify-center w-8 h-8 bg-primary rounded-full mb-4 mx-auto">
+                  <div className="flex items-center justify-center w-8 h-8 rounded-full mb-4 mx-auto" style={{ backgroundColor: '#b8b8b8' }}>
                     <span className="text-white font-semibold text-sm">{step.id}</span>
                   </div>
                   
