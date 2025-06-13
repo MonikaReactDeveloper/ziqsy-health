@@ -183,13 +183,13 @@
   --border: 220 13% 91%;
   --input: 220 13% 91%;
 
-  --primary: 25 20% 65%;             /* #a89e94 – warm neutral brown */
+  --primary: 210 25% 70%;            /* #8db4d8 – neutral light blue */
   --primary-foreground: 0 0% 100%;   /* Pure white text */
 
-  --secondary: 220 8% 85%;           /* #d4d6d8 – cool neutral gray */
+  --secondary: 210 15% 85%;          /* #d4dde6 – light blue gray */
   --secondary-foreground: 0 0% 0%;   /* Pure black text */
 
-  --accent: 35 15% 80%;              /* #cfc9c1 – beige neutral */
+  --accent: 205 20% 80%;             /* #c1d4e0 – soft blue accent */
   --accent-foreground: 0 0% 0%;      /* Pure black text */
 
   --destructive: 0 84% 60%;
