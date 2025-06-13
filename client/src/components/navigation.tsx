@@ -6,14 +6,38 @@ import { Menu } from "lucide-react";
 export default function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [isDarkBackground, setIsDarkBackground] = useState(true);
 
   useEffect(() => {
     const handleScroll = () => {
       const isScrolled = window.scrollY > 20;
       setScrolled(isScrolled);
+
+      // Detect background brightness
+      const scrollY = window.scrollY;
+      const viewportHeight = window.innerHeight;
+      
+      // Define section boundaries and their background colors
+      const sections = [
+        { start: 0, end: viewportHeight, isDark: true }, // Hero section
+        { start: viewportHeight, end: viewportHeight * 2, isDark: false }, // Features section
+        { start: viewportHeight * 2, end: viewportHeight * 3, isDark: false }, // How it works
+        { start: viewportHeight * 3, end: viewportHeight * 4, isDark: false }, // Methodology
+        { start: viewportHeight * 4, end: viewportHeight * 5, isDark: false }, // Why Ziqsy
+        { start: viewportHeight * 5, end: viewportHeight * 6, isDark: false }, // Blog
+        { start: viewportHeight * 6, end: viewportHeight * 7, isDark: false }, // Early access
+      ];
+
+      // Find current section
+      const currentSection = sections.find(section => 
+        scrollY >= section.start && scrollY < section.end
+      );
+
+      setIsDarkBackground(currentSection?.isDark ?? true);
     };
 
     window.addEventListener('scroll', handleScroll);
+    handleScroll(); // Initialize on mount
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
@@ -29,21 +53,21 @@ export default function Navigation() {
     <div className="hidden md:flex items-center space-x-8">
       <button
         onClick={() => scrollToSection("features")}
-        className="text-white hover:text-white/80 px-3 py-2 rounded-md transition-colors"
+        className={`${isDarkBackground ? 'text-white hover:text-white/80' : 'text-black hover:text-black/80'} px-3 py-2 rounded-md transition-colors`}
         style={{ fontSize: '0.901rem' }}
       >
         Features
       </button>
       <button
         onClick={() => scrollToSection("methodology")}
-        className="text-white hover:text-white/80 px-3 py-2 rounded-md transition-colors"
+        className={`${isDarkBackground ? 'text-white hover:text-white/80' : 'text-black hover:text-black/80'} px-3 py-2 rounded-md transition-colors`}
         style={{ fontSize: '0.901rem' }}
       >
         Why Ziqsy?
       </button>
       <button
         onClick={() => scrollToSection("blog")}
-        className="text-white hover:text-white/80 px-3 py-2 rounded-md transition-colors"
+        className={`${isDarkBackground ? 'text-white hover:text-white/80' : 'text-black hover:text-black/80'} px-3 py-2 rounded-md transition-colors`}
         style={{ fontSize: '0.901rem' }}
       >
         Health Insights
@@ -110,35 +134,35 @@ export default function Navigation() {
           <div className="flex items-center">
             <button 
               onClick={() => scrollToSection("hero")}
-              className="text-2xl font-bold text-white font-serif-modern flex items-center transition-colors hover:opacity-80"
+              className={`text-2xl font-bold ${isDarkBackground ? 'text-white' : 'text-black'} font-serif-modern flex items-center transition-colors hover:opacity-80`}
             >
               <span>Z</span><span className="relative inline-block w-2.5 h-5">
                 <svg className="absolute inset-0 w-full h-full" viewBox="0 0 12 24" fill="none">
                   {/* DNA double helix with more pronounced twisting */}
                   <path d="M2 0 Q6 3 10 6 Q6 9 2 12 Q6 15 10 18 Q6 21 2 24" 
-                        stroke="#ffffff" strokeWidth="1.2" fill="none" strokeLinecap="round"/>
+                        stroke={isDarkBackground ? "#ffffff" : "#000000"} strokeWidth="1.2" fill="none" strokeLinecap="round"/>
                   <path d="M10 0 Q6 3 2 6 Q6 9 10 12 Q6 15 2 18 Q6 21 10 24" 
-                        stroke="#ffffff" strokeWidth="1.2" fill="none" strokeLinecap="round"/>
+                        stroke={isDarkBackground ? "#ffffff" : "#000000"} strokeWidth="1.2" fill="none" strokeLinecap="round"/>
                   {/* Base pair rungs with slight curves */}
-                  <path d="M4 3 Q6 2.8 8 3" stroke="#ffffff" strokeWidth="0.8" opacity="0.8" fill="none"/>
-                  <path d="M6 6 Q6 5.8 6 6" stroke="#ffffff" strokeWidth="0.8" opacity="0.8" fill="none"/>
-                  <path d="M4 9 Q6 9.2 8 9" stroke="#ffffff" strokeWidth="0.8" opacity="0.8" fill="none"/>
-                  <path d="M6 12 Q6 11.8 6 12" stroke="#ffffff" strokeWidth="0.8" opacity="0.8" fill="none"/>
-                  <path d="M4 15 Q6 14.8 8 15" stroke="#ffffff" strokeWidth="0.8" opacity="0.8" fill="none"/>
-                  <path d="M6 18 Q6 18.2 6 18" stroke="#ffffff" strokeWidth="0.8" opacity="0.8" fill="none"/>
-                  <path d="M4 21 Q6 21.2 8 21" stroke="#ffffff" strokeWidth="0.8" opacity="0.8" fill="none"/>
+                  <path d="M4 3 Q6 2.8 8 3" stroke={isDarkBackground ? "#ffffff" : "#000000"} strokeWidth="0.8" opacity="0.8" fill="none"/>
+                  <path d="M6 6 Q6 5.8 6 6" stroke={isDarkBackground ? "#ffffff" : "#000000"} strokeWidth="0.8" opacity="0.8" fill="none"/>
+                  <path d="M4 9 Q6 9.2 8 9" stroke={isDarkBackground ? "#ffffff" : "#000000"} strokeWidth="0.8" opacity="0.8" fill="none"/>
+                  <path d="M6 12 Q6 11.8 6 12" stroke={isDarkBackground ? "#ffffff" : "#000000"} strokeWidth="0.8" opacity="0.8" fill="none"/>
+                  <path d="M4 15 Q6 14.8 8 15" stroke={isDarkBackground ? "#ffffff" : "#000000"} strokeWidth="0.8" opacity="0.8" fill="none"/>
+                  <path d="M6 18 Q6 18.2 6 18" stroke={isDarkBackground ? "#ffffff" : "#000000"} strokeWidth="0.8" opacity="0.8" fill="none"/>
+                  <path d="M4 21 Q6 21.2 8 21" stroke={isDarkBackground ? "#ffffff" : "#000000"} strokeWidth="0.8" opacity="0.8" fill="none"/>
                   {/* Junction points */}
-                  <circle cx="4" cy="3" r="0.4" fill="#ffffff"/>
-                  <circle cx="8" cy="3" r="0.4" fill="#ffffff"/>
-                  <circle cx="6" cy="6" r="0.4" fill="#ffffff"/>
-                  <circle cx="4" cy="9" r="0.4" fill="#ffffff"/>
-                  <circle cx="8" cy="9" r="0.4" fill="#ffffff"/>
-                  <circle cx="6" cy="12" r="0.4" fill="#ffffff"/>
-                  <circle cx="4" cy="15" r="0.4" fill="#ffffff"/>
-                  <circle cx="8" cy="15" r="0.4" fill="#ffffff"/>
-                  <circle cx="6" cy="18" r="0.4" fill="#ffffff"/>
-                  <circle cx="4" cy="21" r="0.4" fill="#ffffff"/>
-                  <circle cx="8" cy="21" r="0.4" fill="#ffffff"/>
+                  <circle cx="4" cy="3" r="0.4" fill={isDarkBackground ? "#ffffff" : "#000000"}/>
+                  <circle cx="8" cy="3" r="0.4" fill={isDarkBackground ? "#ffffff" : "#000000"}/>
+                  <circle cx="6" cy="6" r="0.4" fill={isDarkBackground ? "#ffffff" : "#000000"}/>
+                  <circle cx="4" cy="9" r="0.4" fill={isDarkBackground ? "#ffffff" : "#000000"}/>
+                  <circle cx="8" cy="9" r="0.4" fill={isDarkBackground ? "#ffffff" : "#000000"}/>
+                  <circle cx="6" cy="12" r="0.4" fill={isDarkBackground ? "#ffffff" : "#000000"}/>
+                  <circle cx="4" cy="15" r="0.4" fill={isDarkBackground ? "#ffffff" : "#000000"}/>
+                  <circle cx="8" cy="15" r="0.4" fill={isDarkBackground ? "#ffffff" : "#000000"}/>
+                  <circle cx="6" cy="18" r="0.4" fill={isDarkBackground ? "#ffffff" : "#000000"}/>
+                  <circle cx="4" cy="21" r="0.4" fill={isDarkBackground ? "#ffffff" : "#000000"}/>
+                  <circle cx="8" cy="21" r="0.4" fill={isDarkBackground ? "#ffffff" : "#000000"}/>
                 </svg>
               </span><span>QSY</span>
             </button>
@@ -173,7 +197,7 @@ export default function Navigation() {
             <Sheet open={isOpen} onOpenChange={setIsOpen}>
               <SheetTrigger asChild>
                 <Button variant="ghost" size="icon">
-                  <Menu className="h-6 w-6 text-white transition-colors" />
+                  <Menu className={`h-6 w-6 ${isDarkBackground ? 'text-white' : 'text-black'} transition-colors`} />
                 </Button>
               </SheetTrigger>
               <SheetContent side="right" className="w-[300px] sm:w-[400px]">
