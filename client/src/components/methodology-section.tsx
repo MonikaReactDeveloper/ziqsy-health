@@ -1,152 +1,191 @@
-import { Card, CardContent } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
-import { Clock, TestTube, Eye, Leaf, Dna, Calendar } from "lucide-react";
 import { motion } from "framer-motion";
-import bloodTestImage from "@assets/blood-test-5601437_1280.jpg";
-import eyeImage from "@assets/eye-2681783_1280.jpg";
-import microscopeImage from "@assets/microscope-385364_1280.jpg";
-import dnaImage from "@assets/dna-6517209_1280.jpg";
-import tasksImage from "@assets/tasks-4026398_1280.jpg";
+import { useEffect, useRef, useState } from "react";
 
 const methodologies = [
   {
-    icon: TestTube,
     title: "Biomarker Analysis",
     description: "Advanced blood and metabolic testing for sharper, smarter health insights",
-    badge: "Free & Paid Tests",
-    bgImage: bloodTestImage
+    badge: "Free & Paid Tests"
   },
   {
-    icon: Eye,
-    title: "Visual Analysis",
-    description: "Advanced imaging and visual assessment for health pattern recognition",
-    badge: "AI-Powered",
-    bgImage: eyeImage
-  },
-  {
-    icon: Leaf,
     title: "Traditional Medicine",
     description: "Ayurveda and TCM principles integrated with modern science",
-    badge: "Holistic",
-    bgImage: microscopeImage
+    badge: "Holistic"
   },
   {
-    icon: Dna,
-    title: "Genetic Profiling",
-    description: "DNA analysis and pharmacogenomics for personalized treatment paths",
-    badge: "Precision Medicine",
-    bgImage: dnaImage
-  },
-  {
-    icon: Calendar,
     title: "Smart Scheduling",
     description: "Ziqsy handles test scheduling, tracks results, and updates your health plan with no effort or input needed from you",
-    badge: "Automated",
-    bgImage: tasksImage
+    badge: "Automated"
+  },
+  {
+    title: "Visual Analysis", 
+    description: "Advanced imaging and visual assessment for health pattern recognition",
+    badge: "AI-Powered"
+  },
+  {
+    title: "Genetic Profiling",
+    description: "DNA analysis and pharmacogenomics for personalized treatment paths", 
+    badge: "Precision Medicine"
   }
 ];
 
 const benefits = [
   "No manual tracking or reminders",
-  "Auto-updating plans that fit your schedule",
-  "Goal progress shown with clear scores", 
+  "Auto-updating plans that fit your schedule", 
+  "Goal progress shown with clear scores",
   "Effortless test booking and results",
   "Lifestyle plans adapt automatically"
 ];
 
 export default function MethodologySection() {
+  const [visibleCards, setVisibleCards] = useState<number[]>([]);
+  const cardRefs = useRef<(HTMLDivElement | null)[]>([]);
+
+  useEffect(() => {
+    const observerOptions = {
+      threshold: 0.2,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const cardIndex = cardRefs.current.indexOf(entry.target as HTMLDivElement);
+          if (cardIndex !== -1 && !visibleCards.includes(cardIndex)) {
+            setTimeout(() => {
+              setVisibleCards(prev => [...prev, cardIndex]);
+            }, cardIndex * 200);
+          }
+        }
+      });
+    }, observerOptions);
+
+    cardRefs.current.forEach(ref => {
+      if (ref) observer.observe(ref);
+    });
+
+    return () => observer.disconnect();
+  }, [visibleCards]);
+
   return (
-    <section id="methodology" className="full-width-bg section-spacing relative" style={{ background: '#f5f4f2' }}>
-      
-      <div className="container relative z-20">
+    <section id="methodology" className="full-width-bg section-spacing relative" style={{ background: '#f8f9fa' }}>
+      <div className="container mx-auto px-8 py-16" style={{ maxWidth: '1400px', minHeight: 'calc(100vh - 4rem)' }}>
+        
+        {/* Header */}
+        <div className="text-center mb-12">
+          <h1 className="text-3xl md:text-4xl font-light text-[#2c3e50] mb-6">
+            Our Multi-Modal Approach
+          </h1>
+        </div>
 
-
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8 lg:gap-12 mb-8 md:mb-12 lg:mb-16">
-          {/* Methodologies */}
-          <motion.div
-            initial={{ opacity: 0, x: -20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8 }}
-            viewport={{ once: true }}
-            className="order-1 lg:order-1"
-          >
-            <h3 className="text-black mb-6 md:mb-8 lg:mb-12 flex items-center text-xl font-light">
-              <TestTube className="mr-3 h-5 w-5 md:h-6 md:w-6 text-primary flex-shrink-0" />
-              <span className="leading-tight">Our Multi-Modal Approach</span>
-            </h3>
-            <div className="flex flex-col gap-4 md:gap-6">
-              {methodologies.map((method, index) => (
-                <motion.div
-                  key={method.title}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.6, delay: index * 0.1 }}
-                  viewport={{ once: true }}
-                >
-                  <Card className="bg-white shadow-sm hover:shadow-md transition-all border-0 overflow-hidden">
-                    <CardContent className="p-0">
-                      <div className="flex items-stretch">
-                        <div className="bg-primary/10 p-4 md:p-6 flex items-center justify-center min-w-[60px] md:min-w-[80px]">
-                          <method.icon className="h-5 w-5 md:h-6 md:w-6 text-primary" />
-                        </div>
-                        <div className="flex-1 p-4 md:p-6">
-                          <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-3">
-                            <h4 className="text-black text-lg font-light leading-tight">
-                              {method.title}
-                            </h4>
-                            <span className="text-sm font-light text-primary/80 uppercase tracking-wide self-start">
-                              {method.badge}
-                            </span>
-                          </div>
-                          <p className="text-black/70 text-sm font-light leading-relaxed">
-                            {method.description}
-                          </p>
-                        </div>
-                      </div>
-                    </CardContent>
-                  </Card>
-                </motion.div>
-              ))}
-            </div>
-          </motion.div>
-
-          {/* Benefits */}
-          <motion.div
-            initial={{ opacity: 0, x: 20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-            viewport={{ once: true }}
-            className="order-2 lg:order-2"
-          >
-            <h3 className="text-black mb-6 md:mb-8 lg:mb-12 flex items-center text-lg md:text-xl">
-              <Clock className="mr-3 h-5 w-5 md:h-6 md:w-6 text-secondary flex-shrink-0" />
-              <span className="leading-tight">Effortless Health Management</span>
-            </h3>
-            <Card className="bg-white border-0 shadow-lg">
-              <CardContent className="p-4 md:p-6 lg:p-8">
-                <div className="flex flex-col gap-4 md:gap-6">
-                  {benefits.map((benefit, index) => (
-                    <motion.div
-                      key={benefit}
-                      initial={{ opacity: 0, x: 20 }}
-                      whileInView={{ opacity: 1, x: 0 }}
-                      transition={{ duration: 0.6, delay: index * 0.1 }}
-                      viewport={{ once: true }}
-                      className="flex items-start gap-3 md:gap-4"
-                    >
-                      <div className="bg-primary rounded-full w-2 h-2 mt-2 flex-shrink-0"></div>
-                      <p className="text-black leading-relaxed text-sm md:text-base">
-                        {benefit}
-                      </p>
-                    </motion.div>
-                  ))}
+        {/* Cards Grid */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+          
+          {/* Left Column */}
+          <div className="flex flex-col gap-8">
+            {methodologies.slice(0, 3).map((method, index) => (
+              <motion.div
+                key={method.title}
+                ref={el => cardRefs.current[index] = el}
+                initial={{ opacity: 0, x: -100 }}
+                animate={visibleCards.includes(index) ? { opacity: 1, x: 0 } : {}}
+                transition={{ duration: 0.8, ease: "easeOut" }}
+                className="bg-white rounded-3xl p-8 border border-[#e9ecef] shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1 relative overflow-hidden"
+              >
+                <div 
+                  className="absolute top-0 left-0 right-0 h-px"
+                  style={{ background: 'linear-gradient(90deg, transparent, rgba(0,0,0,0.1), transparent)' }}
+                />
+                
+                <div className="flex justify-between items-center mb-4">
+                  <h3 className="text-xl font-semibold text-[#2c3e50]">
+                    {method.title}
+                  </h3>
+                  <span className="text-sm text-[#6c757d] font-normal">
+                    {method.badge}
+                  </span>
                 </div>
                 
+                <p className="text-[#6c757d] leading-relaxed text-[0.95rem]">
+                  {method.description}
+                </p>
+              </motion.div>
+            ))}
+          </div>
 
-              </CardContent>
-            </Card>
-          </motion.div>
+          {/* Right Column */}
+          <div className="flex flex-col gap-8 lg:mt-16">
+            {methodologies.slice(3, 5).map((method, index) => (
+              <motion.div
+                key={method.title}
+                ref={el => cardRefs.current[index + 3] = el}
+                initial={{ opacity: 0, x: 100 }}
+                animate={visibleCards.includes(index + 3) ? { opacity: 1, x: 0 } : {}}
+                transition={{ duration: 0.8, ease: "easeOut" }}
+                className="bg-white rounded-3xl p-8 border border-[#e9ecef] shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1 relative overflow-hidden"
+              >
+                <div 
+                  className="absolute top-0 left-0 right-0 h-px"
+                  style={{ background: 'linear-gradient(90deg, transparent, rgba(0,0,0,0.1), transparent)' }}
+                />
+                
+                <div className="flex justify-between items-center mb-4">
+                  <h3 className="text-xl font-semibold text-[#2c3e50]">
+                    {method.title}
+                  </h3>
+                  <span className="text-sm text-[#6c757d] font-normal">
+                    {method.badge}
+                  </span>
+                </div>
+                
+                <p className="text-[#6c757d] leading-relaxed text-[0.95rem]">
+                  {method.description}
+                </p>
+              </motion.div>
+            ))}
+          </div>
         </div>
+
+        {/* Effortless Health Management Section */}
+        <motion.div 
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.3 }}
+          viewport={{ once: true }}
+          className="bg-white rounded-3xl overflow-hidden border border-[#e9ecef] shadow-sm grid grid-cols-1 lg:grid-cols-[300px_1fr] mt-12"
+        >
+          {/* Header Section */}
+          <div className="bg-[#f8f9fa] flex items-center justify-center p-8 border-r border-[#e9ecef]">
+            <h2 className="text-2xl font-semibold text-[#2c3e50] text-center">
+              Effortless Health Management
+            </h2>
+          </div>
+
+          {/* Content Section */}
+          <div className="bg-white p-8 flex flex-col justify-center">
+            <ul className="space-y-4">
+              {benefits.map((benefit, index) => (
+                <motion.li
+                  key={benefit}
+                  initial={{ opacity: 0, x: 20 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  transition={{ duration: 0.6, delay: index * 0.1 }}
+                  viewport={{ once: true }}
+                  className="text-[#2c3e50] text-base pl-6 relative"
+                >
+                  <span 
+                    className="absolute left-0 text-[#6c757d] text-xl"
+                    style={{ fontSize: '1.2rem' }}
+                  >
+                    ●
+                  </span>
+                  {benefit}
+                </motion.li>
+              ))}
+            </ul>
+          </div>
+        </motion.div>
+
       </div>
     </section>
   );
