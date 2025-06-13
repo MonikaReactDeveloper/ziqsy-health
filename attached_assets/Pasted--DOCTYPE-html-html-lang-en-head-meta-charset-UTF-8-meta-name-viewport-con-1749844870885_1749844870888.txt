@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Modal Health Approach</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f8f9fa;
+            min-height: 100vh;
+            padding: 2rem;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            min-height: calc(100vh - 4rem);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .header h1 {
+            color: #2c3e50;
+            font-size: 2.5rem;
+            font-weight: 300;
+            text-shadow: none;
+        }
+
+        .main-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            min-height: calc(100% - 120px);
+        }
+
+        .cards-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            align-items: start;
+        }
+
+        .left-column, .right-column {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .right-column {
+            margin-top: 4rem;
+        }
+
+        .card {
+            background: #ffffff;
+            backdrop-filter: blur(20px);
+            border-radius: 24px;
+            padding: 2rem;
+            border: 1px solid #e9ecef;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(0,0,0,0.1), transparent);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            background: #ffffff;
+        }
+
+        .card-image {
+            margin: -2rem -2rem 1.5rem -2rem;
+        }
+
+        .lab-visual, .traditional-visual, .scheduling-visual, .visual-visual, .genetic-visual {
+            height: 180px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, #d4b896 0%, #c7a882 100%);
+        }
+
+        .lab-visual::before, .traditional-visual::before, .scheduling-visual::before, .visual-visual::before, .genetic-visual::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, rgba(255,255,255,0.1) 25%, transparent 25%, transparent 75%, rgba(255,255,255,0.1) 75%);
+            background-size: 20px 20px;
+            opacity: 0.3;
+        }
+
+        .test-tubes {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 15px;
+            z-index: 2;
+        }
+
+        .tube {
+            width: 12px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 0 0 6px 6px;
+            position: relative;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        .tube::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            border-radius: 0 0 6px 6px;
+            transition: height 0.3s ease;
+        }
+
+        .tube-1::before {
+            height: 75%;
+            background: #a68b5b;
+            animation-delay: 0s;
+        }
+
+        .tube-2::before {
+            height: 60%;
+            background: #b8956d;
+            animation-delay: 0.2s;
+        }
+
+        .tube-3::before {
+            height: 85%;
+            background: #a68b5b;
+            animation-delay: 0.4s;
+        }
+
+        .tube-4::before {
+            height: 70%;
+            background: #c7a882;
+            animation-delay: 0.6s;
+        }
+
+        .tube-5::before {
+            height: 90%;
+            background: #a68b5b;
+            animation-delay: 0.8s;
+        }
+
+        .yin-yang {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(90deg, rgba(255,255,255,0.9) 50%, rgba(166,139,91,0.8) 50%);
+            position: relative;
+            animation: rotate 4s linear infinite;
+            margin-bottom: 15px;
+            z-index: 2;
+        }
+
+        .yin-yang::before {
+            content: '';
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background: rgba(166,139,91,0.8);
+        }
+
+        .yin-yang::after {
+            content: '';
+            position: absolute;
+            top: 22.5px;
+            left: 22.5px;
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.9);
+        }
+
+        .calendar-icon {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 4px;
+            margin-bottom: 15px;
+            z-index: 2;
+        }
+
+        .calendar-day {
+            width: 12px;
+            height: 12px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 2px;
+            animation: blink 1.5s ease-in-out infinite;
+        }
+
+        .calendar-day:nth-child(1) { animation-delay: 0s; }
+        .calendar-day:nth-child(2) { animation-delay: 0.2s; }
+        .calendar-day:nth-child(3) { animation-delay: 0.4s; }
+        .calendar-day:nth-child(4) { animation-delay: 0.6s; }
+        .calendar-day:nth-child(5) { animation-delay: 0.8s; }
+        .calendar-day:nth-child(6) { animation-delay: 1s; }
+
+        .eye-icon {
+            width: 50px;
+            height: 30px;
+            border: 3px solid rgba(255, 255, 255, 0.9);
+            border-radius: 50px;
+            position: relative;
+            margin-bottom: 15px;
+            z-index: 2;
+        }
+
+        .eye-icon::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 12px;
+            height: 12px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 50%;
+            animation: scan 2s ease-in-out infinite;
+        }
+
+        .dna-helix {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+            margin-bottom: 15px;
+            z-index: 2;
+        }
+
+        .dna-strand {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .dna-base {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.9);
+            animation: glow 2s ease-in-out infinite;
+        }
+
+        .dna-base:nth-child(odd) { animation-delay: 0s; }
+        .dna-base:nth-child(even) { animation-delay: 1s; }
+
+        .dna-connector {
+            width: 20px;
+            height: 2px;
+            background: rgba(255, 255, 255, 0.6);
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 1; }
+        }
+
+        @keyframes scan {
+            0%, 100% { transform: translate(-50%, -50%) translateX(-15px); }
+            50% { transform: translate(-50%, -50%) translateX(15px); }
+        }
+
+        @keyframes glow {
+            0%, 100% { opacity: 0.4; }
+            50% { opacity: 1; }
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .card-title {
+            color: #2c3e50;
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .card-tag {
+            color: #6c757d;
+            font-size: 0.85rem;
+            font-weight: 400;
+        }
+
+        .card-content {
+            color: #6c757d;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        .effortless-section {
+            grid-column: unset;
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            gap: 0;
+            padding: 0;
+            overflow: hidden;
+            margin-top: 3rem;
+            width: 100%;
+        }
+
+        .effortless-header {
+            background: #f8f9fa;
+            backdrop-filter: blur(20px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            border-right: 1px solid #e9ecef;
+        }
+
+        .effortless-header h2 {
+            color: #2c3e50;
+            font-size: 1.5rem;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        .effortless-content {
+            background: #ffffff;
+            backdrop-filter: blur(15px);
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .feature-list {
+            list-style: none;
+            space-y: 1rem;
+        }
+
+        .feature-item {
+            color: #2c3e50;
+            font-size: 1rem;
+            margin-bottom: 1rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .feature-item::before {
+            content: '●';
+            position: absolute;
+            left: 0;
+            color: #6c757d;
+            font-size: 1.2rem;
+        }
+
+        @media (max-width: 768px) {
+            .cards-section {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            
+            .right-column {
+                margin-top: 0;
+            }
+            
+            .effortless-section {
+                grid-template-columns: 1fr;
+            }
+            
+            .card {
+                padding: 1.5rem;
+            }
+            
+            .card-image {
+                margin: -1.5rem -1.5rem 1.5rem -1.5rem;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+        }
+
+        @keyframes slideInLeft {
+            0% { 
+                opacity: 0;
+                transform: translateX(-100px) translateY(0px);
+            }
+            100% { 
+                opacity: 1;
+                transform: translateX(0px) translateY(0px);
+            }
+        }
+
+        @keyframes slideInRight {
+            0% { 
+                opacity: 0;
+                transform: translateX(100px) translateY(0px);
+            }
+            100% { 
+                opacity: 1;
+                transform: translateX(0px) translateY(0px);
+            }
+        }
+
+        .left-column .card, .right-column .card {
+            opacity: 0;
+        }
+
+        .left-column .card.animate {
+            animation: slideInLeft 0.8s ease-out forwards;
+        }
+
+        .right-column .card.animate {
+            animation: slideInRight 0.8s ease-out forwards;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Our Multi-Modal Approach</h1>
+        </div>
+        
+        <div class="main-grid">
+            <div class="cards-section">
+                <div class="left-column">
+                    <div class="card">
+                        <div class="card-image">
+                            <div class="lab-visual">
+                                <div class="test-tubes">
+                                    <div class="tube tube-1"></div>
+                                    <div class="tube tube-2"></div>
+                                    <div class="tube tube-3"></div>
+                                    <div class="tube tube-4"></div>
+                                    <div class="tube tube-5"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-header">
+                            <div class="card-title">Biomarker Analysis</div>
+                            <div class="card-tag">Free & Paid Tests</div>
+                        </div>
+                        <div class="card-content">
+                            Advanced blood and metabolic testing for sharper, smarter health insights
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-image">
+                            <div class="traditional-visual">
+                                <div class="yin-yang"></div>
+                            </div>
+                        </div>
+                        <div class="card-header">
+                            <div class="card-title">Traditional Medicine</div>
+                            <div class="card-tag">Holistic</div>
+                        </div>
+                        <div class="card-content">
+                            Ayurveda and TCM principles integrated with modern science
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-image">
+                            <div class="scheduling-visual">
+                                <div class="calendar-icon">
+                                    <div class="calendar-day"></div>
+                                    <div class="calendar-day"></div>
+                                    <div class="calendar-day"></div>
+                                    <div class="calendar-day"></div>
+                                    <div class="calendar-day"></div>
+                                    <div class="calendar-day"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-header">
+                            <div class="card-title">Smart Scheduling</div>
+                            <div class="card-tag">Automated</div>
+                        </div>
+                        <div class="card-content">
+                            Ziggy handles test scheduling, tracks results, and updates your health plan with no effort or input needed from you
+                        </div>
+                    </div>
+                </div>
+
+                <div class="right-column">
+                    <div class="card">
+                        <div class="card-image">
+                            <div class="visual-visual">
+                                <div class="eye-icon"></div>
+                            </div>
+                        </div>
+                        <div class="card-header">
+                            <div class="card-title">Visual Analysis</div>
+                            <div class="card-tag">AI-Powered</div>
+                        </div>
+                        <div class="card-content">
+                            Advanced imaging and visual assessment for health pattern recognition
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-image">
+                            <div class="genetic-visual">
+                                <div class="dna-helix">
+                                    <div class="dna-strand">
+                                        <div class="dna-base"></div>
+                                        <div class="dna-connector"></div>
+                                        <div class="dna-base"></div>
+                                    </div>
+                                    <div class="dna-strand">
+                                        <div class="dna-base"></div>
+                                        <div class="dna-connector"></div>
+                                        <div class="dna-base"></div>
+                                    </div>
+                                    <div class="dna-strand">
+                                        <div class="dna-base"></div>
+                                        <div class="dna-connector"></div>
+                                        <div class="dna-base"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-header">
+                            <div class="card-title">Genetic Profiling</div>
+                            <div class="card-tag">Precision Medicine</div>
+                        </div>
+                        <div class="card-content">
+                            DNA analysis and pharmacogenomics for personalized treatment paths
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card effortless-section">
+                <div class="effortless-header">
+                    <h2>Effortless Health Management</h2>
+                </div>
+                <div class="effortless-content">
+                    <ul class="feature-list">
+                        <li class="feature-item">No manual tracking or reminders</li>
+                        <li class="feature-item">Auto-updating plans that fit your schedule</li>
+                        <li class="feature-item">Goal progress shown with clear scores</li>
+                        <li class="feature-item">Effortless test booking and results</li>
+                        <li class="feature-item">Lifestyle plans adapt automatically</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Intersection Observer for scroll-triggered animations
+        const observerOptions = {
+            threshold: 0.2,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting && !entry.target.classList.contains('animate')) {
+                    // Add staggered delay for each card
+                    const delay = index * 200; // 200ms between each card
+                    setTimeout(() => {
+                        entry.target.classList.add('animate');
+                    }, delay);
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards in both columns
+        document.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('.left-column .card, .right-column .card');
+            cards.forEach(card => {
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>
