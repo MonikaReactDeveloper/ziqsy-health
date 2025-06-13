@@ -1,28 +1,34 @@
 import { motion } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
+import { TestTube, Eye, Leaf, Dna, Calendar } from "lucide-react";
 
 const methodologies = [
   {
+    icon: TestTube,
     title: "Biomarker Analysis",
     description: "Advanced blood and metabolic testing for sharper, smarter health insights",
     badge: "Free & Paid Tests"
   },
   {
+    icon: Leaf,
     title: "Traditional Medicine",
     description: "Ayurveda and TCM principles integrated with modern science",
     badge: "Holistic"
   },
   {
+    icon: Calendar,
     title: "Smart Scheduling",
     description: "Ziqsy handles test scheduling, tracks results, and updates your health plan with no effort or input needed from you",
     badge: "Automated"
   },
   {
+    icon: Eye,
     title: "Visual Analysis", 
     description: "Advanced imaging and visual assessment for health pattern recognition",
     badge: "AI-Powered"
   },
   {
+    icon: Dna,
     title: "Genetic Profiling",
     description: "DNA analysis and pharmacogenomics for personalized treatment paths", 
     badge: "Precision Medicine"
@@ -97,10 +103,15 @@ export default function MethodologySection() {
                   style={{ background: 'linear-gradient(90deg, transparent, rgba(0,0,0,0.1), transparent)' }}
                 />
                 
-                <div className="flex justify-between items-center mb-4">
-                  <h3 className="text-xl font-semibold text-[#2c3e50]">
-                    {method.title}
-                  </h3>
+                <div className="flex justify-between items-start mb-4">
+                  <div className="flex items-center gap-3">
+                    <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+                      <method.icon className="w-6 h-6 text-primary" />
+                    </div>
+                    <h3 className="text-xl font-semibold text-[#2c3e50]">
+                      {method.title}
+                    </h3>
+                  </div>
                   <span className="text-sm text-[#6c757d] font-normal">
                     {method.badge}
                   </span>
@@ -129,10 +140,15 @@ export default function MethodologySection() {
                   style={{ background: 'linear-gradient(90deg, transparent, rgba(0,0,0,0.1), transparent)' }}
                 />
                 
-                <div className="flex justify-between items-center mb-4">
-                  <h3 className="text-xl font-semibold text-[#2c3e50]">
-                    {method.title}
-                  </h3>
+                <div className="flex justify-between items-start mb-4">
+                  <div className="flex items-center gap-3">
+                    <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+                      <method.icon className="w-6 h-6 text-primary" />
+                    </div>
+                    <h3 className="text-xl font-semibold text-[#2c3e50]">
+                      {method.title}
+                    </h3>
+                  </div>
                   <span className="text-sm text-[#6c757d] font-normal">
                     {method.badge}
                   </span>
