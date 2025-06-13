@@ -69,7 +69,7 @@ export default function HeroSection() {
         </blockquote>
       </div>
       
-      <div className="absolute left-4 md:left-8 z-10 max-w-2xl" style={{ top: '8vh' }}>
+      <div className="absolute left-4 md:left-8 z-10 max-w-2xl" style={{ top: '23vh' }}>
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
