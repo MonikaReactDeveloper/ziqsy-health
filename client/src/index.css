@@ -277,13 +277,31 @@
   background: linear-gradient(0deg, rgba(240, 246, 251, 0.8) 0%, transparent 100%);
 }
 
+/* Methodology section transitions */
+#methodology.section-transition-top::before {
+  background: linear-gradient(180deg, rgba(248, 251, 253, 0.8) 0%, transparent 100%);
+}
+
+#methodology.section-transition-bottom::after {
+  background: linear-gradient(0deg, rgba(240, 246, 251, 0.8) 0%, transparent 100%);
+}
+
 /* Blog section transitions */
 #blog.section-transition-top::before {
-  background: linear-gradient(180deg, rgba(240, 246, 251, 0.8) 0%, transparent 100%);
+  background: linear-gradient(180deg, rgba(232, 241, 248, 0.8) 0%, transparent 100%);
 }
 
 #blog.section-transition-bottom::after {
   background: linear-gradient(0deg, rgba(221, 234, 245, 0.8) 0%, transparent 100%);
+}
+
+/* Early access section transitions */
+#early-access.section-transition-top::before {
+  background: linear-gradient(180deg, rgba(221, 234, 245, 0.8) 0%, transparent 100%);
+}
+
+#early-access.section-transition-bottom::after {
+  background: linear-gradient(0deg, rgba(240, 246, 251, 0.8) 0%, transparent 100%);
 }
 
 /* Base transition styles */

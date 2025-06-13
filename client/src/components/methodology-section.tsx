@@ -181,7 +181,7 @@ export default function MethodologySection() {
   }, []);
 
   return (
-    <section id="methodology" className="full-width-bg section-spacing relative" style={{ background: '#f5f4f2' }}>
+    <section id="methodology" className="full-width-bg section-spacing section-transition-top section-transition-bottom relative" style={{ background: 'linear-gradient(135deg, #f8fbfd 0%, #f0f6fb 50%, #e8f1f8 100%)' }}>
       <div className="container mx-auto px-8 py-16" style={{ maxWidth: '1400px', minHeight: 'calc(100vh - 4rem)' }}>
         
         {/* Header */}
