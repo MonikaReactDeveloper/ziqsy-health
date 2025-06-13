@@ -84,7 +84,7 @@ export default function EarlyAccessSection() {
               transition={{ duration: 0.8 }}
               viewport={{ once: true }}
             >
-              <Card className="shadow-lg border-0" style={{ background: '#3a3835' }}>
+              <Card className="shadow-lg border-0" style={{ background: 'linear-gradient(135deg, #6b9bc7 0%, #8db4d8 50%, #9dc1e0 100%)' }}>
                 <CardContent className="p-4 md:p-6 lg:p-8">
                   <div className="text-center mb-6 md:mb-8 lg:mb-12">
                     <h3 className="text-white mb-4 md:mb-6 text-lg md:text-xl font-light leading-tight">

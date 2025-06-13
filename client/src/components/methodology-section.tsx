@@ -288,7 +288,7 @@ export default function MethodologySection() {
           className="bg-white rounded-3xl overflow-hidden border border-[#e9ecef] shadow-sm grid grid-cols-1 lg:grid-cols-[300px_1fr] mt-12"
         >
           {/* Header Section */}
-          <div className="bg-[#f5f4f2] flex items-center justify-center p-8 border-r border-[#e9ecef]">
+          <div className="bg-[#e8f1f8] flex items-center justify-center p-8 border-r border-[#e9ecef]">
             <h2 className="text-sm font-semibold text-[#2c3e50] text-center">
               Effortless Health Management
             </h2>

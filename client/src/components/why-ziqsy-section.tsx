@@ -27,7 +27,7 @@ export default function WhyZiqsySection() {
       ref={sectionRef}
       className="full-width-bg section-spacing relative min-h-screen"
       style={{ 
-        background: '#f5f4f2',
+        background: 'linear-gradient(135deg, #e8f1f8 0%, #f0f6fb 50%, #f8fbfd 100%)',
         padding: '3vw'
       }}
     >
@@ -51,7 +51,7 @@ export default function WhyZiqsySection() {
           <div 
             className="absolute -top-1/2 -left-1/2 w-[200%] h-[200%] pointer-events-none group-hover:opacity-80 transition-opacity duration-300 why-ziqsy-float"
             style={{
-              background: 'radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%)'
+              background: 'radial-gradient(circle, rgba(141, 180, 216, 0.1) 0%, transparent 70%)'
             }}
           />
           
