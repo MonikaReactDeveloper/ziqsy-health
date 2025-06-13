@@ -54,17 +54,16 @@ export default function HeroSection() {
           }}
         >
           <span className="block lg:hidden">
-            "Continuously optimize your entire body - biomarkers,<br />
-            DNA, appearance, nutrition, fitness, therapies & beauty,<br />
-            with an adaptive plan that evolves as<br />
-            you do"
+            "Continuously optimize your entire body -<br />
+            biomarkers, DNA, appearance, nutrition, fitness,<br />
+            therapies & beauty, with an adaptive<br />
+            plan that evolves as you do"
           </span>
           <span className="hidden lg:block">
-            "Continuously optimize your entire body<br />
-            - biomarkers, DNA, appearance, nutrition,<br />
-            fitness, therapies & beauty, with<br />
-            an adaptive plan that evolves<br />
-            as you do"
+            "Continuously optimize your entire body -<br />
+            biomarkers, DNA, appearance, nutrition, fitness,<br />
+            therapies & beauty, with an adaptive<br />
+            plan that evolves as you do"
           </span>
         </blockquote>
       </div>
