@@ -44,7 +44,7 @@ const benefits = [
 
 // Visual Components
 const LabVisual = () => (
-  <div className="h-[120px] flex flex-col items-center justify-center relative overflow-hidden bg-white">
+  <div className="h-[120px] flex flex-col items-center relative overflow-hidden bg-white" style={{ paddingTop: '2%' }}>
     <div className="absolute inset-0 opacity-30" style={{
       background: 'linear-gradient(45deg, rgba(255,255,255,0.1) 25%, transparent 25%, transparent 75%, rgba(255,255,255,0.1) 75%)',
       backgroundSize: '20px 20px'
@@ -68,7 +68,7 @@ const LabVisual = () => (
 );
 
 const TraditionalVisual = () => (
-  <div className="h-[120px] flex flex-col items-center justify-center relative overflow-hidden bg-white">
+  <div className="h-[120px] flex flex-col items-center relative overflow-hidden bg-white" style={{ paddingTop: '2%' }}>
     <div className="absolute inset-0 opacity-30" style={{
       background: 'linear-gradient(45deg, rgba(255,255,255,0.1) 25%, transparent 25%, transparent 75%, rgba(255,255,255,0.1) 75%)',
       backgroundSize: '20px 20px'
@@ -84,7 +84,7 @@ const TraditionalVisual = () => (
 );
 
 const SchedulingVisual = () => (
-  <div className="h-[120px] flex flex-col items-center justify-center relative overflow-hidden bg-white">
+  <div className="h-[120px] flex flex-col items-center relative overflow-hidden bg-white" style={{ paddingTop: '2%' }}>
     <div className="absolute inset-0 opacity-30" style={{
       background: 'linear-gradient(45deg, rgba(255,255,255,0.1) 25%, transparent 25%, transparent 75%, rgba(255,255,255,0.1) 75%)',
       backgroundSize: '20px 20px'
@@ -102,7 +102,7 @@ const SchedulingVisual = () => (
 );
 
 const VisualAnalysisVisual = () => (
-  <div className="h-[120px] flex flex-col items-center justify-center relative overflow-hidden bg-white">
+  <div className="h-[120px] flex flex-col items-center relative overflow-hidden bg-white" style={{ paddingTop: '2%' }}>
     <div className="absolute inset-0 opacity-30" style={{
       background: 'linear-gradient(45deg, rgba(255,255,255,0.1) 25%, transparent 25%, transparent 75%, rgba(255,255,255,0.1) 75%)',
       backgroundSize: '20px 20px'
@@ -116,7 +116,7 @@ const VisualAnalysisVisual = () => (
 );
 
 const GeneticVisual = () => (
-  <div className="h-[120px] flex flex-col items-center justify-center relative overflow-hidden bg-white">
+  <div className="h-[120px] flex flex-col items-center relative overflow-hidden bg-white" style={{ paddingTop: '2%' }}>
     <div className="absolute inset-0 opacity-30" style={{
       background: 'linear-gradient(45deg, rgba(255,255,255,0.1) 25%, transparent 25%, transparent 75%, rgba(255,255,255,0.1) 75%)',
       backgroundSize: '20px 20px'
