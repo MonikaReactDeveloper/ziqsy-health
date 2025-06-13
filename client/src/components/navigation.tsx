@@ -20,12 +20,13 @@ export default function Navigation() {
       // Define section boundaries and their background colors
       const sections = [
         { start: 0, end: viewportHeight, isDark: true }, // Hero section
-        { start: viewportHeight, end: viewportHeight * 2, isDark: false }, // Features section
-        { start: viewportHeight * 2, end: viewportHeight * 3, isDark: false }, // How it works
-        { start: viewportHeight * 3, end: viewportHeight * 4, isDark: true }, // Methodology (dark background)
+        { start: viewportHeight, end: viewportHeight * 2, isDark: false }, // How it Works
+        { start: viewportHeight * 2, end: viewportHeight * 3, isDark: false }, // Segment Selector
+        { start: viewportHeight * 3, end: viewportHeight * 4, isDark: false }, // Features
         { start: viewportHeight * 4, end: viewportHeight * 5, isDark: false }, // Why Ziqsy
-        { start: viewportHeight * 5, end: viewportHeight * 6, isDark: false }, // Blog
-        { start: viewportHeight * 6, end: viewportHeight * 7, isDark: false }, // Early access
+        { start: viewportHeight * 5, end: viewportHeight * 6, isDark: false }, // Methodology (multi model approach)
+        { start: viewportHeight * 6, end: viewportHeight * 7, isDark: false }, // Blog
+        { start: viewportHeight * 7, end: viewportHeight * 8, isDark: false }, // Early access
       ];
 
       // Find current section
