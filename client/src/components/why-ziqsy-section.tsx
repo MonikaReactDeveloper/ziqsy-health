@@ -85,7 +85,7 @@ export default function WhyZiqsySection() {
             initial={{ opacity: 0, x: 100 }}
             animate={isVisible ? { opacity: 1, x: 0 } : {}}
             transition={{ duration: 1, ease: "easeOut", delay: 0.6 }}
-            className="text-base md:text-lg font-light italic mb-9 max-w-full transition-all duration-300 group-hover:translate-x-[10px] z-10 relative"
+            className="text-base md:text-lg font-light italic mb-12 max-w-full transition-all duration-300 group-hover:translate-x-[10px] z-10 relative"
             style={{
               color: '#000000',
               lineHeight: 1.6
