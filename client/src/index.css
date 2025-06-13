@@ -234,74 +234,74 @@
 
 /* Features section transitions */
 #features.section-transition-top::before {
-  background: linear-gradient(180deg, rgba(232, 241, 248, 0.8) 0%, transparent 100%);
+  background: linear-gradient(180deg, rgba(232, 241, 248, 0.3) 0%, rgba(232, 241, 248, 0.15) 50%, transparent 100%);
 }
 
 #features.section-transition-bottom::after {
-  background: linear-gradient(0deg, rgba(240, 246, 251, 0.8) 0%, transparent 100%);
+  background: linear-gradient(0deg, rgba(240, 246, 251, 0.3) 0%, rgba(240, 246, 251, 0.15) 50%, transparent 100%);
 }
 
 /* Why Ziqsy section transitions */
 #why-ziqsy.section-transition-top::before {
-  background: linear-gradient(180deg, rgba(240, 246, 251, 0.8) 0%, transparent 100%);
+  background: linear-gradient(180deg, rgba(240, 246, 251, 0.3) 0%, rgba(240, 246, 251, 0.15) 50%, transparent 100%);
 }
 
 #why-ziqsy.section-transition-bottom::after {
-  background: linear-gradient(0deg, rgba(232, 241, 248, 0.8) 0%, transparent 100%);
+  background: linear-gradient(0deg, rgba(232, 241, 248, 0.3) 0%, rgba(232, 241, 248, 0.15) 50%, transparent 100%);
 }
 
 /* Segment selector transitions */
 #segment-selector.section-transition-top::before {
-  background: linear-gradient(180deg, rgba(248, 251, 253, 0.8) 0%, transparent 100%);
+  background: linear-gradient(180deg, rgba(248, 251, 253, 0.3) 0%, rgba(248, 251, 253, 0.15) 50%, transparent 100%);
 }
 
 #segment-selector.section-transition-bottom::after {
-  background: linear-gradient(0deg, rgba(240, 246, 251, 0.8) 0%, transparent 100%);
+  background: linear-gradient(0deg, rgba(240, 246, 251, 0.3) 0%, rgba(240, 246, 251, 0.15) 50%, transparent 100%);
 }
 
 /* How it works transitions */
 #how-it-works.section-transition-top::before {
-  background: linear-gradient(180deg, rgba(240, 246, 251, 0.8) 0%, transparent 100%);
+  background: linear-gradient(180deg, rgba(240, 246, 251, 0.3) 0%, rgba(240, 246, 251, 0.15) 50%, transparent 100%);
 }
 
 #how-it-works.section-transition-bottom::after {
-  background: linear-gradient(0deg, rgba(232, 241, 248, 0.8) 0%, transparent 100%);
+  background: linear-gradient(0deg, rgba(232, 241, 248, 0.3) 0%, rgba(232, 241, 248, 0.15) 50%, transparent 100%);
 }
 
 /* Video section transitions */
 #videos.section-transition-top::before {
-  background: linear-gradient(180deg, rgba(232, 241, 248, 0.8) 0%, transparent 100%);
+  background: linear-gradient(180deg, rgba(232, 241, 248, 0.3) 0%, rgba(232, 241, 248, 0.15) 50%, transparent 100%);
 }
 
 #videos.section-transition-bottom::after {
-  background: linear-gradient(0deg, rgba(240, 246, 251, 0.8) 0%, transparent 100%);
+  background: linear-gradient(0deg, rgba(240, 246, 251, 0.3) 0%, rgba(240, 246, 251, 0.15) 50%, transparent 100%);
 }
 
 /* Methodology section transitions */
 #methodology.section-transition-top::before {
-  background: linear-gradient(180deg, rgba(248, 251, 253, 0.8) 0%, transparent 100%);
+  background: linear-gradient(180deg, rgba(248, 251, 253, 0.3) 0%, rgba(248, 251, 253, 0.15) 50%, transparent 100%);
 }
 
 #methodology.section-transition-bottom::after {
-  background: linear-gradient(0deg, rgba(240, 246, 251, 0.8) 0%, transparent 100%);
+  background: linear-gradient(0deg, rgba(240, 246, 251, 0.3) 0%, rgba(240, 246, 251, 0.15) 50%, transparent 100%);
 }
 
 /* Blog section transitions */
 #blog.section-transition-top::before {
-  background: linear-gradient(180deg, rgba(232, 241, 248, 0.8) 0%, transparent 100%);
+  background: linear-gradient(180deg, rgba(232, 241, 248, 0.3) 0%, rgba(232, 241, 248, 0.15) 50%, transparent 100%);
 }
 
 #blog.section-transition-bottom::after {
-  background: linear-gradient(0deg, rgba(221, 234, 245, 0.8) 0%, transparent 100%);
+  background: linear-gradient(0deg, rgba(221, 234, 245, 0.3) 0%, rgba(221, 234, 245, 0.15) 50%, transparent 100%);
 }
 
 /* Early access section transitions */
 #early-access.section-transition-top::before {
-  background: linear-gradient(180deg, rgba(221, 234, 245, 0.8) 0%, transparent 100%);
+  background: linear-gradient(180deg, rgba(221, 234, 245, 0.3) 0%, rgba(221, 234, 245, 0.15) 50%, transparent 100%);
 }
 
 #early-access.section-transition-bottom::after {
-  background: linear-gradient(0deg, rgba(240, 246, 251, 0.8) 0%, transparent 100%);
+  background: linear-gradient(0deg, rgba(240, 246, 251, 0.3) 0%, rgba(240, 246, 251, 0.15) 50%, transparent 100%);
 }
 
 /* Base transition styles */
@@ -311,9 +311,10 @@
   position: absolute;
   left: 0;
   right: 0;
-  height: 80px;
+  height: 120px;
   pointer-events: none;
   z-index: 1;
+  mix-blend-mode: multiply;
 }
 
 .section-transition-top::before {
