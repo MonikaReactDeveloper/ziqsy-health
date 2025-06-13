@@ -49,6 +49,15 @@
     border-radius: 2px;
   }
   
+  @keyframes scan {
+    0%, 100% { 
+      transform: translate(-50%, -50%) translateX(-15px); 
+    }
+    50% { 
+      transform: translate(-50%, -50%) translateX(15px); 
+    }
+  }
+  
   .scrollbar-thumb-gray-300::-webkit-scrollbar-track {
     background-color: transparent;
   }
