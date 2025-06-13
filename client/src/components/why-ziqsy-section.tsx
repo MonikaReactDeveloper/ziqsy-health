@@ -72,13 +72,6 @@ export default function WhyZiqsySection() {
           animate={isVisible ? { opacity: 1, x: 0 } : {}}
           transition={{ duration: 1, ease: "easeOut", delay: 0.3 }}
           className="w-[55.5%] flex flex-col justify-center items-start p-[6vw_5vw] text-left relative overflow-hidden cursor-pointer group why-ziqsy-card why-ziqsy-right"
-          style={{
-            background: 'white',
-            borderRadius: '25px',
-            boxShadow: '0 8px 32px rgba(0, 0, 0, 0.1)',
-            border: '1px solid rgba(255, 255, 255, 0.2)',
-            transition: 'all 0.4s cubic-bezier(0.4, 0, 0.2, 1)'
-          }}
         >
           {/* Floating background effect */}
           <div 
