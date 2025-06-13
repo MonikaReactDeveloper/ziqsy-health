@@ -69,32 +69,26 @@ export default function HeroSection() {
         </blockquote>
       </div>
       
-      <div className="absolute inset-x-0 z-10" style={{ top: '200px' }}>
-        <div className="container">
-          <motion.div 
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            className="text-center max-w-6xl mx-auto"
-          >
-            <h1 
-            className="text-4xl md:text-5xl lg:text-6xl leading-tight"
-            style={{ 
-              color: '#ffffff', 
-              marginBottom: '1.5rem', 
-              textShadow: '2px 2px 8px rgba(0,0,0,0.8)',
-              fontWeight: '200',
-              fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif',
-              letterSpacing: '-0.025em'
-            }}
-          >
-            The World's First AI-Powered Personal Health Intelligence System
-          </h1>
-
-
-
-          </motion.div>
-        </div>
+      <div className="absolute top-8 left-4 md:left-8 z-10 max-w-2xl">
+        <motion.div 
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+        >
+          <h1 
+          className="text-3xl md:text-4xl lg:text-5xl leading-tight text-left"
+          style={{ 
+            color: '#ffffff', 
+            marginBottom: '1.5rem', 
+            textShadow: '2px 2px 8px rgba(0,0,0,0.8)',
+            fontWeight: '200',
+            fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif',
+            letterSpacing: '-0.025em'
+          }}
+        >
+          The World's First AI-Powered Personal Health Intelligence System
+        </h1>
+        </motion.div>
       </div>
     </section>
   );
