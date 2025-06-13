@@ -71,18 +71,16 @@ export default function HeroSection() {
           transition={{ duration: 0.8 }}
         >
           <h1 
-          className="text-4xl md:text-5xl lg:text-6xl leading-tight text-left"
+          className="text-4xl md:text-5xl lg:text-6xl leading-tight text-left font-normal"
           style={{ 
             color: '#ffffff', 
             marginBottom: '1.5rem', 
             textShadow: '2px 2px 8px rgba(0,0,0,0.8)',
-            fontWeight: '400',
             fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif',
             letterSpacing: '-0.025em'
           }}
         >
-            <span className="block lg:inline">The World's First AI-Powered</span>{' '}
-            <span className="block lg:inline whitespace-nowrap">Personal Health Intelligence System</span>
+          The World's First AI-Powered Personal Health Intelligence System
         </h1>
         </motion.div>
       </div>
