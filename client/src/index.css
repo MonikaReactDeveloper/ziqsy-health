@@ -84,9 +84,9 @@
     font-size: 0.875rem !important;
   }
   
-  /* Ash black footer background */
+  /* Light blue footer background */
   .footer-ash-black {
-    background-color: #1a1a1a !important;
+    background: linear-gradient(135deg, #5a8ab8 0%, #6b9bc7 50%, #7ca5d0 100%) !important;
   }
 }
 
