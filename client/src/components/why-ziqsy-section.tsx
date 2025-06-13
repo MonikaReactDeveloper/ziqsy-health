@@ -24,8 +24,9 @@ export default function WhyZiqsySection() {
 
   return (
     <section 
+      id="why-ziqsy"
       ref={sectionRef}
-      className="full-width-bg section-spacing relative min-h-screen"
+      className="full-width-bg section-spacing section-transition-top section-transition-bottom relative min-h-screen"
       style={{ 
         background: 'linear-gradient(135deg, #e8f1f8 0%, #f0f6fb 50%, #f8fbfd 100%)',
         padding: '3vw'

@@ -103,7 +103,7 @@ export default function BlogSection() {
     }
   }, []);
   return (
-    <section id="blog" className="full-width-bg section-spacing relative" style={{ background: 'linear-gradient(135deg, #f0f6fb 0%, #e8f1f8 50%, #ddeaf5 100%)', marginTop: '-10vh' }}>
+    <section id="blog" className="full-width-bg section-spacing section-transition-top section-transition-bottom relative" style={{ background: 'linear-gradient(135deg, #f0f6fb 0%, #e8f1f8 50%, #ddeaf5 100%)', marginTop: '-10vh' }}>
       
       <div className="container relative z-20">
         <motion.div 
