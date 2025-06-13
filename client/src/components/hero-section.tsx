@@ -18,7 +18,6 @@ export default function HeroSection() {
       <video
         className="absolute inset-0 w-full h-full object-cover"
         style={{
-          filter: 'blur(1px) brightness(0.8)',
           transform: 'scale(1.05)'
         }}
         autoPlay
@@ -29,12 +28,6 @@ export default function HeroSection() {
         <source src={heroVideo} type="video/mp4" />
         Your browser does not support the video tag.
       </video>
-      
-      {/* Dark overlay */}
-      <div 
-        className="absolute inset-0 bg-black"
-        style={{ opacity: 0.2 }}
-      />
 
       
       {/* Quote - responsive positioning */}
