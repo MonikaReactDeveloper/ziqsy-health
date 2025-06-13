@@ -1,6 +1,6 @@
 import { Play } from "lucide-react";
 import { motion } from "framer-motion";
-import heroImage from "@assets/diet-695723_1280_1749587759462.jpg";
+import heroVideo from "@assets/171116-844787898_small_1749825067910.mp4";
 
 export default function HeroSection() {
   const scrollToSection = (sectionId: string) => {
@@ -15,17 +15,20 @@ export default function HeroSection() {
       id="hero"
       className="full-width-bg section-spacing min-h-screen relative overflow-hidden"
     >
-      <div 
-        className="absolute inset-0"
+      <video
+        className="absolute inset-0 w-full h-full object-cover"
         style={{
-          backgroundImage: `url(${heroImage})`,
-          backgroundSize: 'cover',
-          backgroundPosition: 'center',
-          backgroundAttachment: 'fixed',
           filter: 'blur(1px) brightness(0.8)',
           transform: 'scale(1.05)'
         }}
-      />
+        autoPlay
+        muted
+        loop
+        playsInline
+      >
+        <source src={heroVideo} type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
       
       {/* Dark overlay */}
       <div 
