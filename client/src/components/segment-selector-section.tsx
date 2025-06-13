@@ -45,8 +45,8 @@ export default function SegmentSelectorSection() {
   return (
     <section 
       id="segment-selector" 
-      className="full-width-bg section-spacing section-transition-top section-transition-bottom" 
-      style={{ background: 'linear-gradient(135deg, #e8f1f8 0%, #f0f6fb 50%, #f8fbfd 100%)' }}
+      className="full-width-bg section-spacing" 
+      style={{ background: '#f5f4f2' }}
     >
       <div className="container">
         <motion.div 

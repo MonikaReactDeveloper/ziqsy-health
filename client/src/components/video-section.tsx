@@ -15,8 +15,8 @@ export default function VideoSection() {
   return (
     <section 
       id="videos" 
-      className="full-width-bg section-spacing section-transition-top section-transition-bottom relative"
-      style={{ background: 'linear-gradient(135deg, #e8f1f8 0%, #f0f6fb 50%, #f8fbfd 100%)' }}
+      className="full-width-bg section-spacing relative"
+      style={{ background: '#f5f4f2' }}
     >
       <div className="container">
         <motion.div 
