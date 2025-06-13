@@ -29,6 +29,15 @@ export default function HeroSection() {
         Your browser does not support the video tag.
       </video>
 
+      {/* Pink overlay */}
+      <div 
+        className="absolute inset-0 w-full h-full"
+        style={{
+          background: 'rgba(255, 192, 203, 0.15)',
+          mixBlendMode: 'multiply'
+        }}
+      />
+
       
       {/* Quote - responsive positioning */}
       <div className="absolute bottom-4 right-4 md:bottom-8 md:right-8 z-20 max-w-[280px] md:max-w-xs lg:max-w-sm text-right">
