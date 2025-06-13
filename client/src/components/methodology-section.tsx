@@ -150,29 +150,35 @@ export default function MethodologySection() {
 
   useEffect(() => {
     const observerOptions = {
-      threshold: 0.2,
-      rootMargin: '0px 0px -50px 0px'
+      threshold: 0.15,
+      rootMargin: '0px 0px -100px 0px'
     };
 
     const observer = new IntersectionObserver((entries) => {
+      const newVisibleIndices: number[] = [];
+      
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           const cardIndex = cardRefs.current.indexOf(entry.target as HTMLDivElement);
-          if (cardIndex !== -1 && !visibleCards.includes(cardIndex)) {
-            setTimeout(() => {
-              setVisibleCards(prev => [...prev, cardIndex]);
-            }, cardIndex * 200);
+          if (cardIndex !== -1) {
+            newVisibleIndices.push(cardIndex);
           }
         }
       });
+
+      if (newVisibleIndices.length > 0) {
+        setVisibleCards(prev => {
+          const updated = [...new Set([...prev, ...newVisibleIndices])];
+          return updated;
+        });
+      }
     }, observerOptions);
 
-    cardRefs.current.forEach(ref => {
-      if (ref) observer.observe(ref);
-    });
+    const currentRefs = cardRefs.current.filter(ref => ref !== null);
+    currentRefs.forEach(ref => observer.observe(ref));
 
     return () => observer.disconnect();
-  }, [visibleCards]);
+  }, []);
 
   return (
     <section id="methodology" className="full-width-bg section-spacing relative" style={{ background: '#f5f4f2' }}>
@@ -194,9 +200,9 @@ export default function MethodologySection() {
               <motion.div
                 key={method.title}
                 ref={el => cardRefs.current[index] = el}
-                initial={{ opacity: 0, x: -100 }}
-                animate={visibleCards.includes(index) ? { opacity: 1, x: 0 } : {}}
-                transition={{ duration: 0.8, ease: "easeOut" }}
+                initial={{ opacity: 0, x: -50, y: 20 }}
+                animate={visibleCards.includes(index) ? { opacity: 1, x: 0, y: 0 } : { opacity: 0, x: -50, y: 20 }}
+                transition={{ duration: 0.6, ease: [0.25, 0.46, 0.45, 0.94], delay: index * 0.1 }}
                 className="bg-white rounded-3xl border border-[#e9ecef] shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1 relative overflow-hidden"
               >
                 <div 
@@ -236,9 +242,9 @@ export default function MethodologySection() {
               <motion.div
                 key={method.title}
                 ref={el => cardRefs.current[index + 3] = el}
-                initial={{ opacity: 0, x: 100 }}
-                animate={visibleCards.includes(index + 3) ? { opacity: 1, x: 0 } : {}}
-                transition={{ duration: 0.8, ease: "easeOut" }}
+                initial={{ opacity: 0, x: 50, y: 20 }}
+                animate={visibleCards.includes(index + 3) ? { opacity: 1, x: 0, y: 0 } : { opacity: 0, x: 50, y: 20 }}
+                transition={{ duration: 0.6, ease: [0.25, 0.46, 0.45, 0.94], delay: (index + 3) * 0.1 }}
                 className="bg-white rounded-3xl border border-[#e9ecef] shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1 relative overflow-hidden"
               >
                 <div 
