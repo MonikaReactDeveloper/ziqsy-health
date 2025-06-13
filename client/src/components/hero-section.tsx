@@ -1,6 +1,6 @@
 import { Play } from "lucide-react";
 import { motion } from "framer-motion";
-import heroVideo from "@assets/171116-844787898_small_1749825067910.mp4";
+import heroVideo from "@assets/171116-844787898_small (online-video-cutter.com)_1749825677434.mp4";
 
 export default function HeroSection() {
   const scrollToSection = (sectionId: string) => {
