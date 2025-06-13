@@ -57,7 +57,7 @@ const LabVisual = () => (
               className="absolute bottom-0 left-0 right-0 rounded-b-lg transition-all duration-300"
               style={{ 
                 height: `${height}%`, 
-                background: i % 2 === 0 ? '#8B5A3C' : i === 1 ? '#A0522D' : i === 2 ? '#CD853F' : '#DEB887'
+                background: i % 2 === 0 ? '#6B7280' : i === 1 ? '#9CA3AF' : i === 2 ? '#D1D5DB' : '#E5E7EB'
               }}
             />
           </div>
@@ -74,10 +74,10 @@ const TraditionalVisual = () => (
       backgroundSize: '20px 20px'
     }} />
     <div className="w-12 h-12 rounded-full relative z-10 animate-spin mx-auto" style={{
-      background: 'linear-gradient(90deg, #000000 50%, #8B5A3C 50%)',
+      background: 'linear-gradient(90deg, #374151 50%, #6B7280 50%)',
       animationDuration: '4s'
     }}>
-      <div className="absolute top-1/4 left-1/4 w-1/2 h-1/2 rounded-full bg-[#8B5A3C]" />
+      <div className="absolute top-1/4 left-1/4 w-1/2 h-1/2 rounded-full bg-[#6B7280]" />
       <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-1/4 h-1/4 rounded-full bg-white" />
     </div>
   </div>
@@ -93,7 +93,7 @@ const SchedulingVisual = () => (
       {[0, 0.2, 0.4, 0.6, 0.8, 1].map((delay, i) => (
         <div 
           key={i}
-          className="w-3 h-3 bg-[#8B5A3C] rounded-sm animate-pulse"
+          className="w-3 h-3 bg-[#6B7280] rounded-sm animate-pulse"
           style={{ animationDelay: `${delay}s`, animationDuration: '1.5s' }}
         />
       ))}
@@ -107,8 +107,8 @@ const VisualAnalysisVisual = () => (
       background: 'linear-gradient(45deg, rgba(255,255,255,0.1) 25%, transparent 25%, transparent 75%, rgba(255,255,255,0.1) 75%)',
       backgroundSize: '20px 20px'
     }} />
-    <div className="w-12 h-8 border-2 border-[#8B5A3C] rounded-full relative z-10">
-      <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-3 h-3 bg-[#8B5A3C] rounded-full" style={{
+    <div className="w-12 h-8 border-2 border-[#6B7280] rounded-full relative z-10">
+      <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-3 h-3 bg-[#6B7280] rounded-full" style={{
         animation: 'scan 2s ease-in-out infinite'
       }} />
     </div>
@@ -124,9 +124,9 @@ const GeneticVisual = () => (
     <div className="flex flex-col gap-1 z-10">
       {[0, 1, 0].map((delay, i) => (
         <div key={i} className="flex items-center gap-1">
-          <div className="w-2 h-2 rounded-full bg-[#8B5A3C] animate-pulse" style={{ animationDelay: `${delay}s`, animationDuration: '2s' }} />
-          <div className="w-5 h-0.5 bg-[#A0522D]" />
-          <div className="w-2 h-2 rounded-full bg-[#8B5A3C] animate-pulse" style={{ animationDelay: `${1 - delay}s`, animationDuration: '2s' }} />
+          <div className="w-2 h-2 rounded-full bg-[#6B7280] animate-pulse" style={{ animationDelay: `${delay}s`, animationDuration: '2s' }} />
+          <div className="w-5 h-0.5 bg-[#9CA3AF]" />
+          <div className="w-2 h-2 rounded-full bg-[#6B7280] animate-pulse" style={{ animationDelay: `${1 - delay}s`, animationDuration: '2s' }} />
         </div>
       ))}
     </div>
