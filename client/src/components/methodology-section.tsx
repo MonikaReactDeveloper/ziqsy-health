@@ -276,8 +276,8 @@ export default function MethodologySection() {
           className="bg-white rounded-3xl overflow-hidden border border-[#e9ecef] shadow-sm grid grid-cols-1 lg:grid-cols-[300px_1fr] mt-12"
         >
           {/* Header Section */}
-          <div className="bg-[#f8f9fa] flex items-center justify-center p-8 border-r border-[#e9ecef]">
-            <h2 className="text-2xl font-semibold text-[#2c3e50] text-center">
+          <div className="bg-[#f5f4f2] flex items-center justify-center p-8 border-r border-[#e9ecef]">
+            <h2 className="text-sm font-semibold text-[#2c3e50] text-center">
               Effortless Health Management
             </h2>
           </div>
@@ -292,11 +292,10 @@ export default function MethodologySection() {
                   whileInView={{ opacity: 1, x: 0 }}
                   transition={{ duration: 0.6, delay: index * 0.1 }}
                   viewport={{ once: true }}
-                  className="text-[#2c3e50] text-base pl-6 relative"
+                  className="text-[#2c3e50] text-sm pl-6 relative"
                 >
                   <span 
-                    className="absolute left-0 text-[#6c757d] text-xl"
-                    style={{ fontSize: '1.2rem' }}
+                    className="absolute left-0 text-[#6c757d] text-sm"
                   >
                     ●
                   </span>
