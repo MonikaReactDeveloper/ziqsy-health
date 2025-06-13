@@ -101,6 +101,8 @@ RESTful API endpoints:
 
 Changelog:
 - June 13, 2025. Initial setup
+- June 13, 2025. Implemented neutral light blue color theme across entire website
+- June 13, 2025. Added background-sensitive navigation that adapts text color based on section backgrounds
 
 ## User Preferences
 

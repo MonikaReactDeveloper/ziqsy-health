@@ -22,7 +22,7 @@ export default function Navigation() {
         { start: 0, end: viewportHeight, isDark: true }, // Hero section
         { start: viewportHeight, end: viewportHeight * 2, isDark: false }, // Features section
         { start: viewportHeight * 2, end: viewportHeight * 3, isDark: false }, // How it works
-        { start: viewportHeight * 3, end: viewportHeight * 4, isDark: false }, // Methodology
+        { start: viewportHeight * 3, end: viewportHeight * 4, isDark: true }, // Methodology (dark background)
         { start: viewportHeight * 4, end: viewportHeight * 5, isDark: false }, // Why Ziqsy
         { start: viewportHeight * 5, end: viewportHeight * 6, isDark: false }, // Blog
         { start: viewportHeight * 6, end: viewportHeight * 7, isDark: false }, // Early access
