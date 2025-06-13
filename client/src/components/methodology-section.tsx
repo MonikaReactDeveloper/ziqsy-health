@@ -44,7 +44,7 @@ const benefits = [
 
 // Visual Components
 const LabVisual = () => (
-  <div className="h-[120px] flex flex-col items-center justify-center relative overflow-hidden bg-gradient-to-br from-[#d4b896] to-[#c7a882]">
+  <div className="h-[120px] flex flex-col items-center justify-center relative overflow-hidden bg-white">
     <div className="absolute inset-0 opacity-30" style={{
       background: 'linear-gradient(45deg, rgba(255,255,255,0.1) 25%, transparent 25%, transparent 75%, rgba(255,255,255,0.1) 75%)',
       backgroundSize: '20px 20px'
@@ -52,12 +52,12 @@ const LabVisual = () => (
     <div className="flex gap-2 z-10">
       {[75, 60, 85, 70, 90].map((height, i) => (
         <div key={i} className="relative">
-          <div className="w-3 h-10 bg-white/90 rounded-b-lg relative animate-pulse" style={{ animationDelay: `${i * 0.2}s` }}>
+          <div className="w-3 h-10 bg-gray-200 rounded-b-lg relative animate-pulse" style={{ animationDelay: `${i * 0.2}s` }}>
             <div 
               className="absolute bottom-0 left-0 right-0 rounded-b-lg transition-all duration-300"
               style={{ 
                 height: `${height}%`, 
-                background: i % 2 === 0 ? '#a68b5b' : i === 1 ? '#b8956d' : '#c7a882'
+                background: i % 2 === 0 ? '#8B5A3C' : i === 1 ? '#A0522D' : i === 2 ? '#CD853F' : '#DEB887'
               }}
             />
           </div>
@@ -68,23 +68,23 @@ const LabVisual = () => (
 );
 
 const TraditionalVisual = () => (
-  <div className="h-[120px] flex flex-col items-center justify-center relative overflow-hidden bg-gradient-to-br from-[#d4b896] to-[#c7a882]">
+  <div className="h-[120px] flex flex-col items-center justify-center relative overflow-hidden bg-white">
     <div className="absolute inset-0 opacity-30" style={{
       background: 'linear-gradient(45deg, rgba(255,255,255,0.1) 25%, transparent 25%, transparent 75%, rgba(255,255,255,0.1) 75%)',
       backgroundSize: '20px 20px'
     }} />
     <div className="w-12 h-12 rounded-full relative z-10 animate-spin mx-auto" style={{
-      background: 'linear-gradient(90deg, rgba(255,255,255,0.9) 50%, rgba(166,139,91,0.8) 50%)',
+      background: 'linear-gradient(90deg, #000000 50%, #8B5A3C 50%)',
       animationDuration: '4s'
     }}>
-      <div className="absolute top-1/4 left-1/4 w-1/2 h-1/2 rounded-full bg-[#a68b5b]/80" />
-      <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-1/4 h-1/4 rounded-full bg-white/90" />
+      <div className="absolute top-1/4 left-1/4 w-1/2 h-1/2 rounded-full bg-[#8B5A3C]" />
+      <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-1/4 h-1/4 rounded-full bg-white" />
     </div>
   </div>
 );
 
 const SchedulingVisual = () => (
-  <div className="h-[120px] flex flex-col items-center justify-center relative overflow-hidden bg-gradient-to-br from-[#d4b896] to-[#c7a882]">
+  <div className="h-[120px] flex flex-col items-center justify-center relative overflow-hidden bg-white">
     <div className="absolute inset-0 opacity-30" style={{
       background: 'linear-gradient(45deg, rgba(255,255,255,0.1) 25%, transparent 25%, transparent 75%, rgba(255,255,255,0.1) 75%)',
       backgroundSize: '20px 20px'
@@ -93,7 +93,7 @@ const SchedulingVisual = () => (
       {[0, 0.2, 0.4, 0.6, 0.8, 1].map((delay, i) => (
         <div 
           key={i}
-          className="w-3 h-3 bg-white/90 rounded-sm animate-pulse"
+          className="w-3 h-3 bg-[#8B5A3C] rounded-sm animate-pulse"
           style={{ animationDelay: `${delay}s`, animationDuration: '1.5s' }}
         />
       ))}
@@ -102,13 +102,13 @@ const SchedulingVisual = () => (
 );
 
 const VisualAnalysisVisual = () => (
-  <div className="h-[120px] flex flex-col items-center justify-center relative overflow-hidden bg-gradient-to-br from-[#d4b896] to-[#c7a882]">
+  <div className="h-[120px] flex flex-col items-center justify-center relative overflow-hidden bg-white">
     <div className="absolute inset-0 opacity-30" style={{
       background: 'linear-gradient(45deg, rgba(255,255,255,0.1) 25%, transparent 25%, transparent 75%, rgba(255,255,255,0.1) 75%)',
       backgroundSize: '20px 20px'
     }} />
-    <div className="w-12 h-8 border-2 border-white/90 rounded-full relative z-10">
-      <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-3 h-3 bg-white/90 rounded-full" style={{
+    <div className="w-12 h-8 border-2 border-[#8B5A3C] rounded-full relative z-10">
+      <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-3 h-3 bg-[#8B5A3C] rounded-full" style={{
         animation: 'scan 2s ease-in-out infinite'
       }} />
     </div>
@@ -116,7 +116,7 @@ const VisualAnalysisVisual = () => (
 );
 
 const GeneticVisual = () => (
-  <div className="h-[120px] flex flex-col items-center justify-center relative overflow-hidden bg-gradient-to-br from-[#d4b896] to-[#c7a882]">
+  <div className="h-[120px] flex flex-col items-center justify-center relative overflow-hidden bg-white">
     <div className="absolute inset-0 opacity-30" style={{
       background: 'linear-gradient(45deg, rgba(255,255,255,0.1) 25%, transparent 25%, transparent 75%, rgba(255,255,255,0.1) 75%)',
       backgroundSize: '20px 20px'
@@ -124,9 +124,9 @@ const GeneticVisual = () => (
     <div className="flex flex-col gap-1 z-10">
       {[0, 1, 0].map((delay, i) => (
         <div key={i} className="flex items-center gap-1">
-          <div className="w-2 h-2 rounded-full bg-white/90 animate-pulse" style={{ animationDelay: `${delay}s`, animationDuration: '2s' }} />
-          <div className="w-5 h-0.5 bg-white/60" />
-          <div className="w-2 h-2 rounded-full bg-white/90 animate-pulse" style={{ animationDelay: `${1 - delay}s`, animationDuration: '2s' }} />
+          <div className="w-2 h-2 rounded-full bg-[#8B5A3C] animate-pulse" style={{ animationDelay: `${delay}s`, animationDuration: '2s' }} />
+          <div className="w-5 h-0.5 bg-[#A0522D]" />
+          <div className="w-2 h-2 rounded-full bg-[#8B5A3C] animate-pulse" style={{ animationDelay: `${1 - delay}s`, animationDuration: '2s' }} />
         </div>
       ))}
     </div>
