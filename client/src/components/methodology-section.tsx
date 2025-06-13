@@ -73,12 +73,12 @@ const TraditionalVisual = () => (
       background: 'linear-gradient(45deg, rgba(255,255,255,0.1) 25%, transparent 25%, transparent 75%, rgba(255,255,255,0.1) 75%)',
       backgroundSize: '20px 20px'
     }} />
-    <div className="w-16 h-16 rounded-full relative z-10 animate-spin" style={{
+    <div className="w-12 h-12 rounded-full relative z-10 animate-spin" style={{
       background: 'linear-gradient(90deg, rgba(255,255,255,0.9) 50%, rgba(166,139,91,0.8) 50%)',
       animationDuration: '4s'
     }}>
       <div className="absolute top-1/4 left-1/4 w-1/2 h-1/2 rounded-full bg-[#a68b5b]/80" />
-      <div className="absolute top-1/4 left-1/4 w-1/4 h-1/4 rounded-full bg-white/90" />
+      <div className="absolute top-3/8 left-3/8 w-1/4 h-1/4 rounded-full bg-white/90" />
     </div>
   </div>
 );
