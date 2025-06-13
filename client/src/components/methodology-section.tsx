@@ -185,8 +185,8 @@ export default function MethodologySection() {
       <div className="container mx-auto px-8 py-16" style={{ maxWidth: '1400px', minHeight: 'calc(100vh - 4rem)' }}>
         
         {/* Header */}
-        <div className="text-center mb-12">
-          <h1 className="text-2xl md:text-3xl font-light text-[#2c3e50] mb-6">
+        <div className="text-center mb-20">
+          <h1 className="text-3xl md:text-4xl font-light text-[#2c3e50] mb-6">
             Our Multi-Modal Approach
           </h1>
         </div>
