@@ -32,10 +32,10 @@ export default function HowItWorksSection() {
   return (
     <section 
       id="how-it-works" 
-      className="full-width-bg section-spacing py-20" 
+      className="full-width-bg py-20" // Adjusted padding
       style={{ background: '#f5f4f2' }}
     >
-      <div className="container">
+      <div className="container mx-auto px-4 max-w-7xl"> {/* Adjusted container for better responsiveness */}
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -49,290 +49,38 @@ export default function HowItWorksSection() {
         </motion.div>
 
         <div className="max-w-6xl mx-auto">
-          {/* Desktop Layout - Exact replica of example image */}
-          <div className="hidden md:block relative" style={{ minHeight: '600px' }}>
 
-            {/* Content Grid - 2x2 layout for text content */}
-            <div className="grid grid-cols-2 gap-x-24 gap-y-16 px-16 py-12">
-
-              {/* Step 1 Content - Top Left */}
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.1 }}
-                viewport={{ once: true }}
-                className="text-center pt-16"
-              >
-                <h3 className="text-lg font-medium mb-3 text-black">
-                  {steps[0].title}
-                </h3>
-                <p className="text-sm text-gray-600 leading-relaxed">
-                  {steps[0].description}
-                </p>
-              </motion.div>
-
-              {/* Step 2 Content - Top Right */}
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.2 }}
-                viewport={{ once: true }}
-                className="text-center pt-16"
-              >
-                <h3 className="text-lg font-medium mb-3 text-black">
-                  {steps[1].title}
-                </h3>
-                <p className="text-sm text-gray-600 leading-relaxed">
-                  {steps[1].description}
-                </p>
-              </motion.div>
-
-              {/* Step 3 Content - Bottom Left */}
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.3 }}
-                viewport={{ once: true }}
-                className="text-center pb-16"
-              >
-                <h3 className="text-lg font-medium mb-3 text-black">
-                  {steps[2].title}
-                </h3>
-                <p className="text-sm text-gray-600 leading-relaxed">
-                  {steps[2].description}
-                </p>
-              </motion.div>
-
-              {/* Step 4 Content - Bottom Right */}
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.4 }}
-                viewport={{ once: true }}
-                className="text-center pb-16"
-              >
-                <h3 className="text-lg font-medium mb-3 text-black">
-                  {steps[3].title}
-                </h3>
-                <p className="text-sm text-gray-600 leading-relaxed">
-                  {steps[3].description}
-                </p>
-              </motion.div>
-
-            </div>
-
-            {/* Connecting Lines - Rectangular Grid */}
-            <svg className="absolute inset-0 w-full h-full pointer-events-none" style={{ zIndex: 2 }}>
-              {/* Top horizontal line */}
-              <line 
-                x1="20%" y1="15%" 
-                x2="80%" y2="15%" 
-                stroke="#d1d5db" 
-                strokeWidth="2" 
-                strokeDasharray="6,6"
-              />
-              {/* Bottom horizontal line */}
-              <line 
-                x1="20%" y1="85%" 
-                x2="80%" y2="85%" 
-                stroke="#d1d5db" 
-                strokeWidth="2" 
-                strokeDasharray="6,6"
-              />
-              {/* Left vertical line */}
-              <line 
-                x1="20%" y1="15%" 
-                x2="20%" y2="85%" 
-                stroke="#d1d5db" 
-                strokeWidth="2" 
-                strokeDasharray="6,6"
-              />
-              {/* Right vertical line */}
-              <line 
-                x1="80%" y1="15%" 
-                x2="80%" y2="85%" 
-                stroke="#d1d5db" 
-                strokeWidth="2" 
-                strokeDasharray="6,6"
-              />
-            </svg>
-
-            {/* Circles positioned at the corners of the grid */}
-
-            {/* Step 1 Circle - Top Left Corner */}
-            <motion.div
-              initial={{ opacity: 0, scale: 0.8 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.6, delay: 0.1 }}
-              viewport={{ once: true }}
-              className="absolute z-10"
-              style={{ 
-                top: '10%', 
-                left: '15%',
-                transform: 'translate(-50%, -50%)'
-              }}
-            >
-              <div className="relative">
-                <div 
-                  className="w-17 h-17 rounded-full flex items-center justify-center shadow-lg relative"
-                  style={{ 
-                    backgroundColor: '#b8b8b8',
-                    border: '3px solid #d1d5db',
-                    width: '68px',
-                    height: '68px'
-                  }}
-                >
-                  <Upload className="w-7 h-7 text-white" />
-                </div>
-                {/* Step Number */}
-                <div 
-                  className="absolute -bottom-1 -right-1 w-6 h-6 rounded-full flex items-center justify-center text-white font-bold text-xs shadow-md"
-                  style={{ backgroundColor: '#b8b8b8', border: '2px solid #d1d5db' }}
-                >
-                  1
-                </div>
-              </div>
-            </motion.div>
-
-            {/* Step 2 Circle - Top Right Corner */}
-            <motion.div
-              initial={{ opacity: 0, scale: 0.8 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.6, delay: 0.2 }}
-              viewport={{ once: true }}
-              className="absolute z-10"
-              style={{ 
-                top: '10%', 
-                right: '15%',
-                transform: 'translate(50%, -50%)'
-              }}
-            >
-              <div className="relative">
-                <div 
-                  className="w-17 h-17 rounded-full flex items-center justify-center shadow-lg relative"
-                  style={{ 
-                    backgroundColor: '#b8b8b8',
-                    border: '3px solid #d1d5db',
-                    width: '68px',
-                    height: '68px'
-                  }}
-                >
-                  <Brain className="w-7 h-7 text-white" />
-                </div>
-                <div 
-                  className="absolute -bottom-1 -right-1 w-6 h-6 rounded-full flex items-center justify-center text-white font-bold text-xs shadow-md"
-                  style={{ backgroundColor: '#b8b8b8', border: '2px solid #d1d5db' }}
-                >
-                  2
-                </div>
-              </div>
-            </motion.div>
-
-            {/* Step 3 Circle - Bottom Left Corner */}
-            <motion.div
-              initial={{ opacity: 0, scale: 0.8 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.6, delay: 0.3 }}
-              viewport={{ once: true }}
-              className="absolute z-10"
-              style={{ 
-                bottom: '10%', 
-                left: '15%',
-                transform: 'translate(-50%, 50%)'
-              }}
-            >
-              <div className="relative">
-                <div 
-                  className="w-17 h-17 rounded-full flex items-center justify-center shadow-lg relative"
-                  style={{ 
-                    backgroundColor: '#b8b8b8',
-                    border: '3px solid #d1d5db',
-                    width: '68px',
-                    height: '68px'
-                  }}
-                >
-                  <TrendingUp className="w-7 h-7 text-white" />
-                </div>
-                <div 
-                  className="absolute -bottom-1 -right-1 w-6 h-6 rounded-full flex items-center justify-center text-white font-bold text-xs shadow-md"
-                  style={{ backgroundColor: '#b8b8b8', border: '2px solid #d1d5db' }}
-                >
-                  3
-                </div>
-              </div>
-            </motion.div>
-
-            {/* Step 4 Circle - Bottom Right Corner */}
-            <motion.div
-              initial={{ opacity: 0, scale: 0.8 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.6, delay: 0.4 }}
-              viewport={{ once: true }}
-              className="absolute z-10"
-              style={{ 
-                bottom: '10%', 
-                right: '15%',
-                transform: 'translate(50%, 50%)'
-              }}
-            >
-              <div className="relative">
-                <div 
-                  className="w-17 h-17 rounded-full flex items-center justify-center shadow-lg relative"
-                  style={{ 
-                    backgroundColor: '#b8b8b8',
-                    border: '3px solid #d1d5db',
-                    width: '68px',
-                    height: '68px'
-                  }}
-                >
-                  <Target className="w-7 h-7 text-white" />
-                </div>
-                <div 
-                  className="absolute -bottom-1 -right-1 w-6 h-6 rounded-full flex items-center justify-center text-white font-bold text-xs shadow-md"
-                  style={{ backgroundColor: '#b8b8b8', border: '2px solid #d1d5db' }}
-                >
-                  4
-                </div>
-              </div>
-            </motion.div>
-
-          </div>
-
-          {/* Mobile Layout - Vertical Stack */}
-          <div className="md:hidden space-y-8">
+          {/* Step Cards in a flexible layout */}
+          <div className="flex flex-col md:flex-row justify-center items-stretch gap-8"> {/* Changed to flexbox for dynamic layout */}
             {steps.map((step, index) => (
               <motion.div
                 key={step.id}
-                initial={{ opacity: 0, scale: 0.8 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                transition={{ duration: 0.6, delay: index * 0.1 }}
-                viewport={{ once: true }}
-                className="flex flex-col items-center text-center"
+                initial={{ opacity: 0, y: 50 }} // Increased y for more noticeable slide-in
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.7, delay: index * 0.15, ease: "easeOut" }} // Adjusted transition for smoother, staggered effect
+                viewport={{ once: true, amount: 0.5 }} // Trigger when 50% in view
+                className="relative flex-1 min-w-[280px] max-w-[320px]" // Added flex sizing for responsiveness
+                whileHover={{ scale: 1.03, boxShadow: "0 10px 20px rgba(0,0,0,0.1)" }} // Hover effect for card
               >
-                <div className="relative mb-6">
-                  <div 
-                    className="w-17 h-17 rounded-full flex items-center justify-center shadow-lg relative"
-                    style={{ 
-                      backgroundColor: '#b8b8b8',
-                      border: '3px solid #d1d5db',
-                      width: '68px',
-                      height: '68px'
-                    }}
+                <div className="bg-white rounded-xl p-6 shadow-lg transition-all border-0 h-full flex flex-col items-center text-center"> {/* Changed to rounded-xl, shadow-lg, added flex for centering content */}
+                  {/* Step Icon */}
+                  <motion.div // Wrapped icon div in motion.div for hover effect
+                    className="flex items-center justify-center w-16 h-16 bg-primary/10 rounded-full mb-4" 
+                    whileHover={{ rotate: 10, scale: 1.1 }} // Hover effect for icon
                   >
-                    <step.icon className="w-7 h-7 text-white" />
+                    <step.icon className="w-8 h-8 text-primary" /> 
+                  </motion.div>
+
+                  {/* Step Number */}
+                  <div className="flex items-center justify-center w-8 h-8 rounded-full mb-4" style={{ backgroundColor: '#b8b8b8' }}>
+                    <span className="text-white font-semibold text-sm">{step.id}</span>
                   </div>
-                  <div 
-                    className="absolute -bottom-1 -right-1 w-6 h-6 rounded-full flex items-center justify-center text-white font-bold text-xs shadow-md"
-                    style={{ backgroundColor: '#b8b8b8', border: '2px solid #d1d5db' }}
-                  >
-                    {step.id}
-                  </div>
-                </div>
-                <div className="max-w-xs">
-                  <h3 className="text-lg font-medium mb-3 text-black">
+
+                  {/* Content */}
+                  <h3 className="text-lg font-semibold text-black mb-3"> {/* Adjusted font weight */}
                     {step.title}
                   </h3>
-                  <p className="text-sm text-gray-600 leading-relaxed">
+                  <p className="text-sm font-light text-gray-700 leading-relaxed"> {/* Adjusted text color */}
                     {step.description}
                   </p>
                 </div>
@@ -345,4 +93,3 @@ export default function HowItWorksSection() {
     </section>
   );
 }
-
