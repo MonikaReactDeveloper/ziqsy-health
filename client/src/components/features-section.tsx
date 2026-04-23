@@ -19,7 +19,7 @@ const features = [
     subtitle: "5,000 Years of Healing Knowledge + Cutting-Edge Science",
     description: "The only platform combining proven traditional medicine (Ayurveda, TCM) with advanced AI and genetic analysis for unprecedented personalization.",
     color: "text-primary bg-primary/10",
-    bgImage: handsImage,
+    bgImage: "/modernai.jpeg",
     textColor: "text-white"
   },
   {
@@ -28,7 +28,7 @@ const features = [
     subtitle: "DNA-Guided Personalization",
     description: "Health recommendations based on YOUR unique genetics and heritage, not population averages. Finally, protocols that work with your biology.",
     color: "text-secondary bg-secondary/10",
-    bgImage: dnaImage,
+    bgImage: "/dna.png",
     textColor: "text-white"
   },
   {
@@ -55,7 +55,7 @@ const features = [
     subtitle: "Predict & Prevent Before Symptoms Appear",
     description: "AI monitors your body's data to predict health risks months or years early — enabling true prevention.",
     color: "text-secondary bg-secondary/10",
-    bgImage: doctorImage,
+    bgImage: "/ai.jpg",
     textColor: "text-white"
   },
   {
@@ -64,7 +64,7 @@ const features = [
     subtitle: "Optimized Interventions, Zero Dangerous Interactions",
     description: "Automatically screens supplements, medications & therapies for safety while maximizing beneficial synergies.",
     color: "text-accent bg-accent/10",
-    bgImage: labImage,
+    bgImage: "/safety.jpg",
     textColor: "text-white"
   },
   {
@@ -73,7 +73,7 @@ const features = [
     subtitle: "Plans That Grow Smarter Over Time",
     description: "Unlike static protocols, your health strategy evolves with new data — ensuring continuous optimization and better results.",
     color: "text-primary bg-primary/10",
-    bgImage: trackerImage,
+    bgImage: "/health-evalution.jpg",
     textColor: "text-white"
   },
   {
@@ -82,7 +82,7 @@ const features = [
     subtitle: "Premium Health with Minimal Time Investment",
     description: "Automated research, testing & optimization saves 10+ hours weekly while delivering superior health outcomes.",
     color: "text-secondary bg-secondary/10",
-    bgImage: mobileImage,
+    bgImage: "/why-ziqsy.jpg",
     textColor: "text-white"
   }
 ];
@@ -175,17 +175,19 @@ export default function FeaturesSection() {
                     onMouseLeave={() => setHoveredIndex(null)}
                   >
                     <Card className="shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 border-0 h-full overflow-hidden relative">
-                      <div 
-                        className="absolute inset-0 bg-cover bg-center"
-                        style={{ 
-                          backgroundImage: index === 3 || index === 5 
-                            ? `linear-gradient(rgba(0,0,0,0.32), rgba(0,0,0,0.48)), url(${feature.bgImage})`
-                            : index === 6
-                            ? `linear-gradient(rgba(0,0,0,0.03), rgba(0,0,0,0.03)), url(${feature.bgImage})`
-                            : `url(${feature.bgImage})`,
-                          filter: 'blur(0.5px)',
-                        }}
-                      />
+                    <div 
+  className="absolute inset-0 bg-cover bg-center transition-opacity duration-300"
+  style={{ 
+    backgroundImage: index === 3 || index === 5 
+      ? `linear-gradient(rgba(0,0,0,0.32), rgba(0,0,0,0.48)), url(${feature.bgImage})`
+      : index === 6
+      ? `linear-gradient(rgba(0,0,0,0.03), rgba(0,0,0,0.03)), url(${feature.bgImage})`
+      : `url(${feature.bgImage})`,
+    filter: 'blur(0.5px)',
+    opacity: isHovered ?.85 : 1,   // 👈 THIS is the key line
+  }}
+/>
+
                       {(index === 3 || index === 5) && <div className="absolute inset-0 bg-black/22" />}
                       <CardContent className="p-4 h-full flex flex-col relative z-10">
                         {/* Icon section - always at top */}

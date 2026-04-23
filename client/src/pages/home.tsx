@@ -16,11 +16,11 @@ export default function Home() {
       <HeroSection />
       <HowItWorksSection />
       <SegmentSelectorSection />
-      <FeaturesSection />
+      {/* <FeaturesSection /> */}
       <WhyZiqsySection />
       <MethodologySection />
       <BlogSection />
-      <EarlyAccessSection />
+      {/* <EarlyAccessSection /> */}
       <Footer />
     </div>
   );

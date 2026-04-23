@@ -6,12 +6,16 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import Home from "@/pages/home";
 import Article from "@/pages/article";
 import NotFound from "@/pages/not-found";
+import Join from "./pages/join";
+import ArticleDetail from "./pages/article-detail";
 
 function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
-      <Route path="/article/:id" component={Article} />
+        <Route path="/joinus" component={Join} />
+      <Route path="/article" component={Article} />
+        <Route path="/articledetail" component={ArticleDetail} />
       <Route component={NotFound} />
     </Switch>
   );
